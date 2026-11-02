@@ -1,0 +1,48 @@
+# secrets
+.env
+*.json.key
+*service-account*.json
+pipeline/keys/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node
+frontend/node_modules/
+frontend/dist/
+
+# backend runtime files (users, logs)
+backend/storage/
+
+# pipeline working files
+data/cache/
+data/parity/
+pipeline/run_log.txt
+pipeline/done.txt
+pipeline/failed.txt
+pipeline/cities.txt
+pipeline/diagnose_report.csv
+
+# Large files NOT sent to GitHub / Render:
+# rasters (need TiTiler, not on Render free) and the download release (zips, GeoTIFFs)
+data/processed/cities/*/rasters/
+data/processed/cities/*/water_bodies.prev.geojson
+data/processed/cities/*/wb_period_stats.csv
+data/release/
+*.tif
+*.zip
+
+# data/processed (cities.geojson, water bodies, monthly tables) IS committed:
+# the backend on Render reads it.
+
+# Not needed on Render (kept only on this computer)
+frontend/
+pipeline/
+docs/
+deploy/
+data/raw/
+docker-compose.yml
+netlify.toml

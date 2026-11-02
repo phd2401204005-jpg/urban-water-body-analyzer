@@ -1,0 +1,2 @@
+city_id,name,state,has_inventory,has_stats,n_water_bodies,n_months,first_month,last_month,pct_rows_ok,pct_rows_low_coverage,months_no_images,chla_p50,chla_p99,turbidity_p50,turbidity_p99,tsm_p50,tsm_p99,cdom_p50,cdom_p99,cyano_p50,cyano_p99,secchi_p50,secchi_p99,tsi_p50,tsi_p99,wtemp_p50,wtemp_p99
+warangal,Warangal,Andhra Pradesh,True,True,1,93,2019-01,2026-09,80.6,10.8,8,66.348,124.521,15.058,123.628,23.015,149.571,6.931,17.695,202.887,1563.37,0.449,0.774,71.693,77.65,32.477,40.537

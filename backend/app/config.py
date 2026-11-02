@@ -1,0 +1,55 @@
+"""Settings from environment variables (backend/.env)."""
+from __future__ import annotations
+
+import os
+from datetime import timedelta
+from pathlib import Path
+
+BACKEND_DIR = Path(__file__).resolve().parent.parent
+
+
+def _bool(name: str, default: bool = False) -> bool:
+    return os.environ.get(name, str(default)).strip().lower() in ("1", "true", "yes", "on")
+
+
+def _list(name: str, default: str = "") -> list[str]:
+    return [x.strip().lower() for x in os.environ.get(name, default).split(",") if x.strip()]
+
+
+def _path(name: str, default: str) -> Path:
+    p = Path(os.environ.get(name, default))
+    return p if p.is_absolute() else (BACKEND_DIR / p).resolve()
+
+
+class Config:
+    SECRET_KEY = os.environ.get("SECRET_KEY", "")
+
+    GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
+    IIT_DOMAINS = _list("IIT_DOMAINS", "iiti.ac.in")
+    ADMIN_EMAILS = _list("ADMIN_EMAILS")
+    REQUIRE_LOGIN_TO_VIEW = _bool("REQUIRE_LOGIN_TO_VIEW", True)
+    PUBLIC_WB_CSV = _bool("PUBLIC_WB_CSV", False)
+    ENABLE_DEV_LOGIN = _bool("ENABLE_DEV_LOGIN", False)
+
+    DATA_DIR = _path("DATA_DIR", "../data/processed")
+    RELEASE_DIR = _path("RELEASE_DIR", "../data/release")
+    RELEASE_VERSION = os.environ.get("RELEASE_VERSION", "v1.0")
+    STORAGE_DIR = _path("STORAGE_DIR", "./storage")
+    PARAMETERS_FILE = _path("PARAMETERS_FILE", "../shared/parameters.json")
+
+    TITILER_PUBLIC_URL = os.environ.get("TITILER_PUBLIC_URL", "/titiler").rstrip("/")
+    TITILER_DATA_ROOT = os.environ.get("TITILER_DATA_ROOT", "/data/processed").rstrip("/")
+
+    USE_X_ACCEL = _bool("USE_X_ACCEL", False)
+    X_ACCEL_PREFIX = os.environ.get("X_ACCEL_PREFIX", "/protected-release")
+
+    SESSION_COOKIE_HTTPONLY = True
+    SESSION_COOKIE_SAMESITE = "Lax"
+    SESSION_COOKIE_SECURE = _bool("SESSION_COOKIE_SECURE", False)
+    SESSION_COOKIE_NAME = "uwba_session"
+    PERMANENT_SESSION_LIFETIME = timedelta(hours=int(os.environ.get("SESSION_HOURS", "8")))
+
+    SITE_CONTACT_EMAIL = os.environ.get("SITE_CONTACT_EMAIL", "")
+    CUSTOM_EXPORT_MAX_ROWS = int(os.environ.get("CUSTOM_EXPORT_MAX_ROWS", "500000"))
+    RATELIMIT_STORAGE_URI = os.environ.get("RATELIMIT_STORAGE_URI", "memory://")
+    RATELIMIT_HEADERS_ENABLED = True

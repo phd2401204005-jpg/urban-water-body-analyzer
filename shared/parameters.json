@@ -1,0 +1,85 @@
+{
+  "_note": "Single source of truth for water quality parameters. Limits are INDICATIVE (copied from the GEE app v8). Change them here only after approval; backend and frontend read this file.",
+  "parameters": [
+    {
+      "band": "chla",
+      "label": "Chlorophyll-a",
+      "unit": "mg/m3",
+      "high_bad": true,
+      "good": 10,
+      "warn": 30,
+      "method": "NDCI, Mishra and Mishra (2012)",
+      "formula": "NDCI = (B5 - B4) / (B5 + B4); Chl-a = 14.039 + 86.115 x NDCI + 194.325 x NDCI^2"
+    },
+    {
+      "band": "turbidity",
+      "label": "Turbidity",
+      "unit": "NTU",
+      "high_bad": true,
+      "good": 5,
+      "warn": 25,
+      "method": "Dogliotti et al. (2015)",
+      "formula": "r = min(B4, 0.15); Turbidity = 228.1 x r / (1 - r / 0.1641)"
+    },
+    {
+      "band": "tsm",
+      "label": "Total Suspended Matter",
+      "unit": "g/m3",
+      "high_bad": true,
+      "good": 25,
+      "warn": 50,
+      "method": "Nechad et al. (2010)",
+      "formula": "r = min(B4, 0.15); TSM = 355.85 x r / (1 - r / 0.1728)"
+    },
+    {
+      "band": "cdom",
+      "label": "CDOM (approx.)",
+      "unit": "mg/L",
+      "high_bad": true,
+      "good": 5,
+      "warn": 20,
+      "method": "Band ratio",
+      "formula": "CDOM = 537 x exp(-2.93 x B3 / B4)"
+    },
+    {
+      "band": "cyano",
+      "label": "Cyanobacteria",
+      "unit": "10^3 cells/mL",
+      "high_bad": true,
+      "good": 20,
+      "warn": 100,
+      "method": "Band ratio",
+      "formula": "Cyano = 115530.31 x (B3 x B4 / B2)^2.38"
+    },
+    {
+      "band": "secchi",
+      "label": "Secchi Depth (Chl-a based)",
+      "unit": "m",
+      "high_bad": false,
+      "good": 2,
+      "warn": 1,
+      "method": "Inverted Carlson TSI (not independent of Chl-a)",
+      "formula": "Secchi = exp((60 - TSI) / 14.41)"
+    },
+    {
+      "band": "tsi",
+      "label": "Trophic State Index",
+      "unit": "index",
+      "high_bad": true,
+      "good": 50,
+      "warn": 70,
+      "method": "Carlson (1977)",
+      "formula": "TSI = 30.6 + 9.81 x ln(max(Chl-a, 0.1))"
+    },
+    {
+      "band": "wtemp",
+      "label": "Water Temperature (MODIS)",
+      "unit": "deg C",
+      "high_bad": true,
+      "good": 30,
+      "warn": 35,
+      "method": "MODIS MOD11A2 LST Day, 1 km (low confidence for small water bodies)",
+      "formula": "LST = DN x 0.02 - 273.15, monthly mean, bilinear resampled"
+    }
+  ]
+}
