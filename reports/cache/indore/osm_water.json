@@ -1,0 +1,708 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T11:37:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 118791785,
+  "center": {
+    "lat": 22.8021363,
+    "lon": 75.7831764
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial"
+  }
+},
+{
+  "type": "way",
+  "id": 118791998,
+  "center": {
+    "lat": 22.8445396,
+    "lon": 75.8135605
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial"
+  }
+},
+{
+  "type": "way",
+  "id": 118793218,
+  "center": {
+    "lat": 22.8015033,
+    "lon": 75.9175551
+  },
+  "tags": {
+    "name": "Local Water body",
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 118793243,
+  "center": {
+    "lat": 22.6553758,
+    "lon": 75.8954918
+  },
+  "tags": {
+    "name": "Limbodi Pond",
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 118827178,
+  "center": {
+    "lat": 22.6155955,
+    "lon": 75.8230018
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial"
+  }
+},
+{
+  "type": "way",
+  "id": 191608975,
+  "center": {
+    "lat": 22.7570811,
+    "lon": 75.8715135
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 191775256,
+  "center": {
+    "lat": 22.7107726,
+    "lon": 75.8966930
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 191828912,
+  "center": {
+    "lat": 22.6761341,
+    "lon": 75.8617742
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Pipaliya Pala",
+    "natural": "water",
+    "tourism": "picnic_site",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 191972275,
+  "center": {
+    "lat": 22.7661754,
+    "lon": 75.8301314
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 191972289,
+  "center": {
+    "lat": 22.6639982,
+    "lon": 75.7978586
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 191992769,
+  "center": {
+    "lat": 22.7006787,
+    "lon": 75.8193135
+  },
+  "tags": {
+    "name": "Sirpur Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 191992770,
+  "center": {
+    "lat": 22.6980772,
+    "lon": 75.8093870
+  },
+  "tags": {
+    "name": "Sirpur Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 192125733,
+  "center": {
+    "lat": 22.6634362,
+    "lon": 75.8309778
+  },
+  "tags": {
+    "addr:city": "Indore",
+    "name": "Foota Talab",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 320858347,
+  "center": {
+    "lat": 22.7331512,
+    "lon": 75.9034069
+  },
+  "tags": {
+    "name": "Khajrana Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 320916738,
+  "center": {
+    "lat": 22.7835234,
+    "lon": 75.9103564
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 492669777,
+  "center": {
+    "lat": 22.6979193,
+    "lon": 75.8924439
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 492670031,
+  "center": {
+    "lat": 22.6981131,
+    "lon": 75.8951886
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 626199840,
+  "center": {
+    "lat": 22.8095882,
+    "lon": 75.8402351
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 641933302,
+  "center": {
+    "lat": 22.6807733,
+    "lon": 75.8790139
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661665276,
+  "center": {
+    "lat": 22.7675292,
+    "lon": 75.8782426
+  },
+  "tags": {
+    "is_in": "kabeet khedi",
+    "natural": "water",
+    "note": "area greater_than_20_square_meter,  stagnation:reason = domestic sewage,  stagnation:type = permanent",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 673778527,
+  "center": {
+    "lat": 22.7516601,
+    "lon": 75.9216979
+  },
+  "tags": {
+    "area": "five_to_20_square_meter",
+    "is_in": "BCM Paradise",
+    "natural": "water",
+    "stagnation:reason": "Sewage Pipe Leakage",
+    "stagnation:type": "permanent",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 673791903,
+  "center": {
+    "lat": 22.7638701,
+    "lon": 75.9148219
+  },
+  "tags": {
+    "area": "greater_than_20_square_meter",
+    "is_in": "Balaji Heights",
+    "natural": "water",
+    "stagnation:reason": "Drainage",
+    "stagnation:type": "permanent",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 674176717,
+  "center": {
+    "lat": 22.6885056,
+    "lon": 75.8838638
+  },
+  "tags": {
+    "is_in": "Shivaji Colony",
+    "natural": "water",
+    "stagnation:reason": "Drainage System Damaged",
+    "stagnation:type": "seasonal",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 674176718,
+  "center": {
+    "lat": 22.6905521,
+    "lon": 75.8900725
+  },
+  "tags": {
+    "is_in": "Triveni Nagar",
+    "natural": "water",
+    "stagnation:reason": "Leakage In Pipe",
+    "stagnation:type": "permanent",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 691622774,
+  "center": {
+    "lat": 22.7939802,
+    "lon": 75.8455780
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 696392361,
+  "center": {
+    "lat": 22.6635955,
+    "lon": 75.7951016
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 699363052,
+  "center": {
+    "lat": 22.7518679,
+    "lon": 75.8036872
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 699363053,
+  "center": {
+    "lat": 22.7520373,
+    "lon": 75.8047709
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 700726171,
+  "center": {
+    "lat": 22.6652196,
+    "lon": 75.8020733
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 727399273,
+  "center": {
+    "lat": 22.6895351,
+    "lon": 75.9380579
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 905651627,
+  "center": {
+    "lat": 22.6475742,
+    "lon": 75.8998175
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 988229594,
+  "center": {
+    "lat": 22.6169004,
+    "lon": 75.9248418
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 988582377,
+  "center": {
+    "lat": 22.6165103,
+    "lon": 75.7951798
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1026681117,
+  "center": {
+    "lat": 22.7084676,
+    "lon": 75.9073692
+  },
+  "tags": {
+    "name": "Pipliyahana Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1026691864,
+  "center": {
+    "lat": 22.6645799,
+    "lon": 75.8706845
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1026691869,
+  "center": {
+    "lat": 22.6822093,
+    "lon": 75.8808130
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1026694533,
+  "center": {
+    "lat": 22.6881820,
+    "lon": 75.8773130
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1032551478,
+  "center": {
+    "lat": 22.6698097,
+    "lon": 75.8392124
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1032551479,
+  "center": {
+    "lat": 22.6786078,
+    "lon": 75.8463540
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1032551480,
+  "center": {
+    "lat": 22.6874131,
+    "lon": 75.8486617
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1032551481,
+  "center": {
+    "lat": 22.6873699,
+    "lon": 75.8573231
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1033380021,
+  "center": {
+    "lat": 22.6936931,
+    "lon": 75.8505376
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1033380022,
+  "center": {
+    "lat": 22.6967680,
+    "lon": 75.8490097
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1033380023,
+  "center": {
+    "lat": 22.7022589,
+    "lon": 75.8494726
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 1181783412,
+  "center": {
+    "lat": 22.6862053,
+    "lon": 75.8368852
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Lotus Lake",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1380924220,
+  "center": {
+    "lat": 22.6445851,
+    "lon": 75.7898340
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1381630897,
+  "center": {
+    "lat": 22.8172422,
+    "lon": 75.9136123
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1381630898,
+  "center": {
+    "lat": 22.8188893,
+    "lon": 75.9116073
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1381630899,
+  "center": {
+    "lat": 22.8173957,
+    "lon": 75.9112384
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1464595119,
+  "center": {
+    "lat": 22.7873822,
+    "lon": 75.8365292
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1544839029,
+  "center": {
+    "lat": 22.8360191,
+    "lon": 75.9389835
+  },
+  "tags": {
+    "name": "Local Water Body",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1567008608,
+  "center": {
+    "lat": 22.8428369,
+    "lon": 75.8529665
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1567011328,
+  "center": {
+    "lat": 22.8425922,
+    "lon": 75.8527337
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "relation",
+  "id": 1635907,
+  "center": {
+    "lat": 22.6549949,
+    "lon": 75.8727208
+  },
+  "tags": {
+    "addr:city": "indore",
+    "addr:postcode": "452001",
+    "name": "Bilawali Lake",
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "water": "lake",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 9736003,
+  "center": {
+    "lat": 22.6672258,
+    "lon": 75.8026862
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

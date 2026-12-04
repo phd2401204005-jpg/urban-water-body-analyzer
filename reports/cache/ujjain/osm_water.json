@@ -1,0 +1,174 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T13:41:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 161275854,
+  "center": {
+    "lat": 23.1671207,
+    "lon": 75.8056084
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 461760969,
+  "center": {
+    "lat": 23.1665659,
+    "lon": 75.7900109
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 461760970,
+  "center": {
+    "lat": 23.1659469,
+    "lon": 75.7885811
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Do taalaab",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 461760971,
+  "center": {
+    "lat": 23.1660768,
+    "lon": 75.7896147
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 461760999,
+  "center": {
+    "lat": 23.1846762,
+    "lon": 75.7660399
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 461761001,
+  "center": {
+    "lat": 23.1810731,
+    "lon": 75.7670082
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 777146597,
+  "center": {
+    "lat": 23.1767246,
+    "lon": 75.7700395
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 924768683,
+  "center": {
+    "lat": 23.2105512,
+    "lon": 75.7797218
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 924769925,
+  "center": {
+    "lat": 23.2030562,
+    "lon": 75.7812161
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1162958992,
+  "center": {
+    "lat": 23.1832275,
+    "lon": 75.7679035
+  },
+  "tags": {
+    "content": "water",
+    "man_made": "storage_tank",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 1763462,
+  "center": {
+    "lat": 23.1779231,
+    "lon": 75.7747435
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "16",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2155867,
+  "center": {
+    "lat": 23.1645188,
+    "lon": 75.8052993
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "17",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2456893,
+  "center": {
+    "lat": 23.1873379,
+    "lon": 75.7744965
+  },
+  "tags": {
+    "name": "Shipra",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+}
+
+  ]
+}

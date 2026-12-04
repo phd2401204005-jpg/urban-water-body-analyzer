@@ -1,0 +1,20 @@
+{
+ "tstnd5fem": {
+  "county": "Ajmer Tehsil",
+  "state_district": "Ajmer",
+  "state": "Rajasthan",
+  "ISO3166-2-lvl4": "IN-RJ",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tstn6xf1n": {
+  "city": "Ajmer",
+  "county": "Ajmer Tehsil",
+  "state_district": "Ajmer",
+  "state": "Rajasthan",
+  "ISO3166-2-lvl4": "IN-RJ",
+  "postcode": "305001",
+  "country": "India",
+  "country_code": "in"
+ }
+}

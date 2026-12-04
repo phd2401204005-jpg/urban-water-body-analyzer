@@ -1,0 +1,44 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T13:33:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 884660749,
+  "center": {
+    "lat": 11.3643780,
+    "lon": 77.6978501
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "kaniravuthar kulam",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 884661473,
+  "center": {
+    "lat": 11.3623002,
+    "lon": 77.6974323
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "kaniravuthar kulam",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "lake"
+  }
+}
+
+  ]
+}

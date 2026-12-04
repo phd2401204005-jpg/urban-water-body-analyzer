@@ -1,0 +1,72 @@
+{
+ "tsjgu5ggk": {
+  "city_district": "Ujjain",
+  "city": "Ujjain",
+  "county": "Ujjain NagarTahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456001",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsjguryp7": {
+  "residential": "Indira Nagar, Ujjain",
+  "city_district": "Ujjain",
+  "city": "Ujjain",
+  "county": "Ujjain NagarTahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456001",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsjguqhmw": {
+  "suburb": "Freeganj",
+  "city_district": "Ujjain",
+  "city": "Ujjain",
+  "county": "Ujjain NagarTahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456001",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsjgtnghe": {
+  "road": "Dewas - Ujjain Highway",
+  "city_district": "Ujjain",
+  "county": "Kothimahal Tahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456010",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsjgubzwy": {
+  "city_district": "Ujjain",
+  "county": "Kothimahal Tahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456001",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsjgu95x3": {
+  "road": "Sanwer Road",
+  "neighbourhood": "Vidyapati Nagar",
+  "suburb": "Freeganj",
+  "city_district": "Ujjain",
+  "city": "Ujjain",
+  "county": "Ujjain NagarTahsil",
+  "state_district": "Ujjain",
+  "state": "Madhya Pradesh",
+  "ISO3166-2-lvl4": "IN-MP",
+  "postcode": "456001",
+  "country": "India",
+  "country_code": "in"
+ }
+}

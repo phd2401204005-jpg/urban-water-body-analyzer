@@ -1,0 +1,98 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T13:37:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 441919342,
+  "center": {
+    "lat": 10.5760740,
+    "lon": 72.6460104
+  },
+  "tags": {
+    "natural": "water",
+    "source": "Bing",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 441919343,
+  "center": {
+    "lat": 10.5684501,
+    "lon": 72.6435455
+  },
+  "tags": {
+    "natural": "water",
+    "source": "Bing",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 611355556,
+  "center": {
+    "lat": 10.5596779,
+    "lon": 72.6403855
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 611356319,
+  "center": {
+    "lat": 10.5607830,
+    "lon": 72.6450203
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 611356320,
+  "center": {
+    "lat": 10.5609893,
+    "lon": 72.6448395
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 929552162,
+  "center": {
+    "lat": 10.5680118,
+    "lon": 72.6391479
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 929552163,
+  "center": {
+    "lat": 10.5675647,
+    "lon": 72.6401340
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+}
+
+  ]
+}

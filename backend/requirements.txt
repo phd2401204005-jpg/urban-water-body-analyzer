@@ -8,3 +8,8 @@ Flask-Limiter>=3.8.0
 python-dotenv>=1.0.1
 gunicorn>=23.0.0; sys_platform != "win32"
 waitress>=3.0.0
+# city reports (reports/generate_city.py)
+numpy>=1.26
+matplotlib>=3.8
+Pillow>=10.0
+python-docx>=1.1

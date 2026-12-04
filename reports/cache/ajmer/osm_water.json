@@ -1,0 +1,98 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T13:34:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 89795909,
+  "center": {
+    "lat": 26.4442975,
+    "lon": 74.6529402
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 89795930,
+  "center": {
+    "lat": 26.4539257,
+    "lon": 74.6442020
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 89797746,
+  "center": {
+    "lat": 26.4867484,
+    "lon": 74.6239544
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 563243799,
+  "center": {
+    "lat": 26.4469179,
+    "lon": 74.6296736
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 870942441,
+  "center": {
+    "lat": 26.4678391,
+    "lon": 74.6319287
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370926846,
+  "center": {
+    "lat": 26.4696600,
+    "lon": 74.6085346
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "relation",
+  "id": 2522792,
+  "center": {
+    "lat": 26.4778717,
+    "lon": 74.6227338
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Ana Sagar",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q4750496",
+    "wikipedia": "en:Ana Sagar Lake"
+  }
+}
+
+  ]
+}

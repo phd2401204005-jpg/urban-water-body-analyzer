@@ -1,0 +1,11936 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T04:19:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 23633592,
+  "center": {
+    "lat": 13.0311084,
+    "lon": 80.1499163
+  },
+  "tags": {
+    "name": "Porur Lake",
+    "natural": "water",
+    "water": "lake",
+    "wikidata": "Q5185746",
+    "wikipedia": "en:Porur Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 23648227,
+  "center": {
+    "lat": 12.9344597,
+    "lon": 80.1183343
+  },
+  "tags": {
+    "name": "Kadaperi Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 23648228,
+  "center": {
+    "lat": 12.9215384,
+    "lon": 80.1076135
+  },
+  "tags": {
+    "name": "Irumbuliyur Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 23648229,
+  "center": {
+    "lat": 12.9337340,
+    "lon": 80.1361542
+  },
+  "tags": {
+    "name": "Chitlapakkam Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 23648233,
+  "center": {
+    "lat": 12.9538832,
+    "lon": 80.1235554
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Tiruneermalai Eri",
+    "name:en": "Thiruneermalai Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 23804000,
+  "center": {
+    "lat": 13.1033995,
+    "lon": 80.2175350
+  },
+  "tags": {
+    "name": "ICF Lake",
+    "natural": "water",
+    "water": "reservoir",
+    "wikidata": "Q56276877",
+    "wikipedia": "en:ICF Lake (Chennai)"
+  }
+},
+{
+  "type": "way",
+  "id": 23885099,
+  "center": {
+    "lat": 13.0857922,
+    "lon": 80.2786618
+  },
+  "tags": {
+    "name": "Kandaswami Muthukumaraswami Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 24270420,
+  "center": {
+    "lat": 13.0334367,
+    "lon": 80.2686807
+  },
+  "tags": {
+    "alt_name": "Kapaleeswar Tank",
+    "name": "Kapaleeshwara Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 24270487,
+  "center": {
+    "lat": 13.0314245,
+    "lon": 80.2710182
+  },
+  "tags": {
+    "alt_name": "Chitrakulam Tank",
+    "name": "Athikesvara Perumal Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 25391800,
+  "center": {
+    "lat": 13.1063301,
+    "lon": 80.1423361
+  },
+  "tags": {
+    "name": "Ambattur Lake",
+    "natural": "water",
+    "water": "reservoir",
+    "wikidata": "Q4741174",
+    "wikipedia": "en:Ambattur Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25394157,
+  "center": {
+    "lat": 13.1649637,
+    "lon": 80.1631528
+  },
+  "tags": {
+    "name": "Puzhal Lake",
+    "natural": "water",
+    "water": "reservoir",
+    "wikidata": "Q1340242",
+    "wikimedia_commons": "Category:Puzhal Lake",
+    "wikipedia": "en:Puzhal Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25394523,
+  "center": {
+    "lat": 13.2237988,
+    "lon": 80.1405057
+  },
+  "tags": {
+    "name": "Sholavaram Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 25450412,
+  "center": {
+    "lat": 13.2455570,
+    "lon": 80.3313979
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 25453624,
+  "center": {
+    "lat": 13.0079247,
+    "lon": 80.0507832
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Chembarambakkam Lake",
+    "name:hi": "चेम्बरामबक्क्म",
+    "name:ml": "ചെമ്പരമ്പാക്കം തടാകം",
+    "name:ta": "செம்பரம்பாக்கம் ஏரி",
+    "natural": "water",
+    "water": "reservoir",
+    "wikidata": "Q3524627",
+    "wikimedia_commons": "Category:Chembarambakkam Lake",
+    "wikipedia": "en:Chembarambakkam Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25474612,
+  "center": {
+    "lat": 13.1235262,
+    "lon": 80.1814033
+  },
+  "tags": {
+    "name": "Korattur Lake",
+    "natural": "water",
+    "water": "lake",
+    "wikidata": "Q17067756",
+    "wikipedia": "en:Korattur Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25474749,
+  "center": {
+    "lat": 13.1407617,
+    "lon": 80.2106863
+  },
+  "tags": {
+    "name": "Retteri Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 25504265,
+  "center": {
+    "lat": 12.9882439,
+    "lon": 80.2115030
+  },
+  "tags": {
+    "name": "Velachery Lake",
+    "name:ta": "வேளச்சேரி ஏரி",
+    "natural": "water",
+    "tidal": "no",
+    "water": "lake",
+    "wikidata": "Q7352533",
+    "wikipedia": "en:Velachery Lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25724261,
+  "center": {
+    "lat": 12.9862922,
+    "lon": 80.1966839
+  },
+  "tags": {
+    "name": "Adambakkam Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 25724278,
+  "center": {
+    "lat": 12.9844606,
+    "lon": 80.1878689
+  },
+  "tags": {
+    "alt_name": "Nanganallur Temple Tank",
+    "name": "Pannachiamman Koil Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 25725027,
+  "center": {
+    "lat": 12.9613673,
+    "lon": 80.1909225
+  },
+  "tags": {
+    "alt_name": "Karthikeyapuram Lake",
+    "name": "Madipakkam Lake",
+    "name:ta": "மடிப்பாக்கம் ஏரி",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 25726316,
+  "center": {
+    "lat": 12.9685658,
+    "lon": 80.2021207
+  },
+  "tags": {
+    "name": "Puzhuthivakkam Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 26188360,
+  "center": {
+    "lat": 12.9041470,
+    "lon": 80.0373390
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 26433707,
+  "center": {
+    "lat": 12.9336624,
+    "lon": 80.1534105
+  },
+  "tags": {
+    "name": "Sembakkam lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 26800736,
+  "center": {
+    "lat": 13.1520729,
+    "lon": 80.2139929
+  },
+  "tags": {
+    "name": "Retteri Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 27203001,
+  "center": {
+    "lat": 13.0341066,
+    "lon": 80.2250760
+  },
+  "tags": {
+    "name": "Ellaiamman Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 27771449,
+  "center": {
+    "lat": 13.0529846,
+    "lon": 80.2142641
+  },
+  "tags": {
+    "name": "Vadapalani Murugan Temple Pond",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 28260258,
+  "center": {
+    "lat": 12.9304605,
+    "lon": 80.1856076
+  },
+  "tags": {
+    "name": "Vadakkapattu Lake",
+    "name:ta": "மேடவாக்கம் ஏரி",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 28260431,
+  "center": {
+    "lat": 12.9393675,
+    "lon": 80.1670410
+  },
+  "tags": {
+    "name": "Nanmangalam Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 28260577,
+  "center": {
+    "lat": 12.9161679,
+    "lon": 80.1322388
+  },
+  "tags": {
+    "name": "Selaiyur Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28261148,
+  "center": {
+    "lat": 12.9141182,
+    "lon": 80.1111709
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "Balaji Nagar Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28309481,
+  "center": {
+    "lat": 12.9692931,
+    "lon": 80.1718276
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 28309498,
+  "center": {
+    "lat": 12.9695943,
+    "lon": 80.1685403
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28309593,
+  "center": {
+    "lat": 12.9681347,
+    "lon": 80.1678879
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28309687,
+  "center": {
+    "lat": 12.9735338,
+    "lon": 80.1687634
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "name": "Tirisulam Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28310149,
+  "center": {
+    "lat": 12.9785688,
+    "lon": 80.1722953
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28310161,
+  "center": {
+    "lat": 12.9802165,
+    "lon": 80.1725528
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 29047592,
+  "center": {
+    "lat": 12.9855689,
+    "lon": 80.2614273
+  },
+  "tags": {
+    "name": "Marundeeshwara Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 29241216,
+  "center": {
+    "lat": 13.0600384,
+    "lon": 80.2419083
+  },
+  "tags": {
+    "name": "Agathishwara Perumal Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 29246065,
+  "center": {
+    "lat": 13.1694948,
+    "lon": 80.2526376
+  },
+  "tags": {
+    "name": "Periyathoppu Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 30037018,
+  "center": {
+    "lat": 12.9908274,
+    "lon": 80.2403937
+  },
+  "tags": {
+    "name": "Oxidation Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 30037019,
+  "center": {
+    "lat": 12.9890143,
+    "lon": 80.2401114
+  },
+  "tags": {
+    "name": "Oxidation Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 30078793,
+  "center": {
+    "lat": 13.1467823,
+    "lon": 80.0969107
+  },
+  "tags": {
+    "name": "Kovilpadagai Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 30118530,
+  "center": {
+    "lat": 12.9497354,
+    "lon": 80.1313528
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 30424450,
+  "center": {
+    "lat": 12.8964834,
+    "lon": 80.1887616
+  },
+  "tags": {
+    "name": "Perumbakkam Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 30606822,
+  "center": {
+    "lat": 12.9857913,
+    "lon": 80.2207530
+  },
+  "tags": {
+    "name": "Velachery Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 30609167,
+  "center": {
+    "lat": 12.9790221,
+    "lon": 80.2359082
+  },
+  "tags": {
+    "name": "Kallu Kuttai Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 30624441,
+  "center": {
+    "lat": 13.0665346,
+    "lon": 80.1615122
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 30625195,
+  "center": {
+    "lat": 13.0519893,
+    "lon": 80.1643174
+  },
+  "tags": {
+    "name": "Alappakkam Madhuravoyal Eri",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 30738635,
+  "center": {
+    "lat": 13.2076355,
+    "lon": 80.3048247
+  },
+  "tags": {
+    "name": "ETPS Flyash Pond",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 30738642,
+  "center": {
+    "lat": 13.2117048,
+    "lon": 80.2991298
+  },
+  "tags": {
+    "name": "ETPS Flyash Pond",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 30746879,
+  "center": {
+    "lat": 12.9458111,
+    "lon": 80.1547352
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 30978033,
+  "center": {
+    "lat": 13.0946675,
+    "lon": 80.2558023
+  },
+  "tags": {
+    "name": "Kandasamy Koil Tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 31020934,
+  "center": {
+    "lat": 13.1624663,
+    "lon": 80.2498001
+  },
+  "tags": {
+    "name": "Periyathoppu Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 31243200,
+  "center": {
+    "lat": 12.9977317,
+    "lon": 80.0942051
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 32017928,
+  "center": {
+    "lat": 13.1415311,
+    "lon": 80.0456237
+  },
+  "tags": {
+    "name": "Palavedu Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 32253842,
+  "center": {
+    "lat": 12.9015317,
+    "lon": 80.0864592
+  },
+  "tags": {
+    "name": "New Perungalathur Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 32306856,
+  "center": {
+    "lat": 13.0383112,
+    "lon": 80.2493334
+  },
+  "tags": {
+    "name": "Balasubramani Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 32945537,
+  "center": {
+    "lat": 13.0378198,
+    "lon": 80.1735943
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 32995619,
+  "center": {
+    "lat": 13.2232486,
+    "lon": 80.3232862
+  },
+  "tags": {
+    "name": "Thamarai Kulam",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 33069045,
+  "center": {
+    "lat": 13.2145225,
+    "lon": 80.3171951
+  },
+  "tags": {
+    "name": "ETPS Oxidation Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 33071135,
+  "center": {
+    "lat": 13.1615152,
+    "lon": 80.3003355
+  },
+  "tags": {
+    "name": "Thyagarajaswami Koil Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 33630146,
+  "center": {
+    "lat": 13.0510270,
+    "lon": 80.0964553
+  },
+  "tags": {
+    "name": "Temple Tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 33630325,
+  "center": {
+    "lat": 13.0483388,
+    "lon": 80.1021545
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 34483988,
+  "center": {
+    "lat": 13.1646874,
+    "lon": 80.1492722
+  },
+  "tags": {
+    "natural": "water",
+    "source": "Landsat"
+  }
+},
+{
+  "type": "way",
+  "id": 34483989,
+  "center": {
+    "lat": 13.1619422,
+    "lon": 80.0734762
+  },
+  "tags": {
+    "name": "Mittanamalli Lake",
+    "natural": "water",
+    "source": "Landsat",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 34483999,
+  "center": {
+    "lat": 13.1377398,
+    "lon": 80.1198520
+  },
+  "tags": {
+    "natural": "water",
+    "source": "Landsat"
+  }
+},
+{
+  "type": "way",
+  "id": 34484000,
+  "center": {
+    "lat": 13.1824543,
+    "lon": 80.1526153
+  },
+  "tags": {
+    "name": "Konimedu Lake",
+    "natural": "water",
+    "source": "Landsat",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 34484007,
+  "center": {
+    "lat": 13.1686367,
+    "lon": 80.1168621
+  },
+  "tags": {
+    "natural": "water",
+    "source": "Landsat"
+  }
+},
+{
+  "type": "way",
+  "id": 34484008,
+  "center": {
+    "lat": 13.1619966,
+    "lon": 80.1072145
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Vellanur Lake",
+    "natural": "water",
+    "source": "Landsat;local knowledge",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 34618168,
+  "center": {
+    "lat": 13.1018659,
+    "lon": 80.1287157
+  },
+  "tags": {
+    "name": "Ayapakkam Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 35475053,
+  "center": {
+    "lat": 13.0247592,
+    "lon": 80.2224859
+  },
+  "tags": {
+    "barrier": "wall",
+    "name": "Karaneeswarar Temple Tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 35475132,
+  "center": {
+    "lat": 13.0223868,
+    "lon": 80.2173036
+  },
+  "tags": {
+    "name": "Prasanna Venkatesa Perumal Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 47109361,
+  "center": {
+    "lat": 13.0933942,
+    "lon": 80.2873848
+  },
+  "tags": {
+    "name": "Kachaleeswara Temple Reservoir",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 47109373,
+  "center": {
+    "lat": 13.0978790,
+    "lon": 80.2900360
+  },
+  "tags": {
+    "name": "Malligeshwarar Temple Reservoir",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 47415291,
+  "center": {
+    "lat": 13.1001576,
+    "lon": 80.2779169
+  },
+  "tags": {
+    "alt_name": "Krishnappa Tank",
+    "fixme": "Please confirm if this temple pond is also called Krishnappa Tank?",
+    "name": "Kondithope Kasi Viswanathar Koil",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 47571166,
+  "center": {
+    "lat": 13.0616759,
+    "lon": 80.2725411
+  },
+  "tags": {
+    "name": "Thiruvateeswaran Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 47572261,
+  "center": {
+    "lat": 12.9188621,
+    "lon": 80.1508020
+  },
+  "tags": {
+    "name": "Rajakilpakkam Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 47572610,
+  "center": {
+    "lat": 12.8938797,
+    "lon": 80.1495781
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 47572658,
+  "center": {
+    "lat": 12.8871485,
+    "lon": 80.1772160
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 48057021,
+  "center": {
+    "lat": 13.0851598,
+    "lon": 80.2542844
+  },
+  "tags": {
+    "name": "Gangadeeshwarar Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 48737652,
+  "center": {
+    "lat": 13.1054624,
+    "lon": 80.2383389
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 48738675,
+  "center": {
+    "lat": 13.0978298,
+    "lon": 80.2264722
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 82874933,
+  "center": {
+    "lat": 12.9129973,
+    "lon": 80.2001602
+  },
+  "tags": {
+    "name": "Nesavalar Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 82883558,
+  "center": {
+    "lat": 12.9178028,
+    "lon": 80.1837776
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 82883604,
+  "center": {
+    "lat": 12.9090690,
+    "lon": 80.1709087
+  },
+  "tags": {
+    "name": "Chitrerari Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 83075012,
+  "center": {
+    "lat": 13.0750684,
+    "lon": 80.2784097
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 84099124,
+  "center": {
+    "lat": 12.9637856,
+    "lon": 80.1974717
+  },
+  "tags": {
+    "name": "Madippakkam Village Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 86251016,
+  "center": {
+    "lat": 12.9726283,
+    "lon": 80.1327660
+  },
+  "tags": {
+    "name": "Sooriamman Koil pond",
+    "natural": "water",
+    "tourism": "attraction",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 95639899,
+  "center": {
+    "lat": 13.0932100,
+    "lon": 80.0953113
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 95639903,
+  "center": {
+    "lat": 13.0781151,
+    "lon": 80.0864180
+  },
+  "tags": {
+    "name": "Banaveduthottam Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 95639912,
+  "center": {
+    "lat": 13.1164224,
+    "lon": 80.0658102
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 95639925,
+  "center": {
+    "lat": 13.0451533,
+    "lon": 80.0619316
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 95639930,
+  "center": {
+    "lat": 13.1160212,
+    "lon": 80.0560661
+  },
+  "tags": {
+    "name": "Thandurai Lake",
+    "natural": "water",
+    "salt": "no",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 95668360,
+  "center": {
+    "lat": 13.1282577,
+    "lon": 80.2129191
+  },
+  "tags": {
+    "name": "Kolathur Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 95772858,
+  "center": {
+    "lat": 12.9408843,
+    "lon": 80.1190628
+  },
+  "tags": {
+    "name": "Alleri Tank",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 96944704,
+  "center": {
+    "lat": 13.0689874,
+    "lon": 80.1283976
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 96944715,
+  "center": {
+    "lat": 12.9823324,
+    "lon": 80.1347134
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 96944720,
+  "center": {
+    "lat": 13.0978287,
+    "lon": 80.0886461
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 96944723,
+  "center": {
+    "lat": 13.0838916,
+    "lon": 80.1072473
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 96944724,
+  "center": {
+    "lat": 13.1003286,
+    "lon": 79.9926239
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 97686736,
+  "center": {
+    "lat": 13.1699699,
+    "lon": 80.3008677
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 98315664,
+  "center": {
+    "lat": 13.2106140,
+    "lon": 80.1759435
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 98315669,
+  "center": {
+    "lat": 13.2008861,
+    "lon": 80.2527498
+  },
+  "tags": {
+    "name": "Kadapakkam Tank",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 98315691,
+  "center": {
+    "lat": 13.2060076,
+    "lon": 80.2401816
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 98357297,
+  "center": {
+    "lat": 12.8979788,
+    "lon": 80.1601043
+  },
+  "tags": {
+    "name": "Dhenupureeswarar Tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 98357340,
+  "center": {
+    "lat": 12.8901967,
+    "lon": 80.2255961
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 98357524,
+  "center": {
+    "lat": 12.9009779,
+    "lon": 80.1941528
+  },
+  "tags": {
+    "name": "Perumbakkam Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 98357649,
+  "center": {
+    "lat": 12.8987797,
+    "lon": 80.1654597
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 98639499,
+  "center": {
+    "lat": 12.9777660,
+    "lon": 80.2361236
+  },
+  "tags": {
+    "name": "Kallu Kuttai Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 102459218,
+  "center": {
+    "lat": 13.0848468,
+    "lon": 80.1236207
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Kolladi Lake",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 102459224,
+  "center": {
+    "lat": 13.0848181,
+    "lon": 80.1498851
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 102459233,
+  "center": {
+    "lat": 13.1160788,
+    "lon": 80.1409692
+  },
+  "tags": {
+    "name": "Ambattur Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 102547877,
+  "center": {
+    "lat": 13.0965483,
+    "lon": 80.1871738
+  },
+  "tags": {
+    "name": "Thiruvalleswar Temple Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 102574448,
+  "center": {
+    "lat": 13.1066948,
+    "lon": 80.1782423
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 102574453,
+  "center": {
+    "lat": 13.0718993,
+    "lon": 80.1250303
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 102575796,
+  "center": {
+    "lat": 13.0448789,
+    "lon": 80.1433224
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 102577046,
+  "center": {
+    "lat": 13.0516807,
+    "lon": 80.0626681
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 102577052,
+  "center": {
+    "lat": 13.0545234,
+    "lon": 80.0621541
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 102655659,
+  "center": {
+    "lat": 12.9614841,
+    "lon": 80.0632630
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 102655672,
+  "center": {
+    "lat": 12.9680524,
+    "lon": 80.0510397
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 104651362,
+  "center": {
+    "lat": 13.0743547,
+    "lon": 80.2803911
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651364,
+  "center": {
+    "lat": 13.0721978,
+    "lon": 80.2796635
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651366,
+  "center": {
+    "lat": 13.0731111,
+    "lon": 80.2792800
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651368,
+  "center": {
+    "lat": 13.0722234,
+    "lon": 80.2805503
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651370,
+  "center": {
+    "lat": 13.0736023,
+    "lon": 80.2796688
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651371,
+  "center": {
+    "lat": 13.0739067,
+    "lon": 80.2789885
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651372,
+  "center": {
+    "lat": 13.0746870,
+    "lon": 80.2826338
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651373,
+  "center": {
+    "lat": 13.0729678,
+    "lon": 80.2829280
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 104651376,
+  "center": {
+    "lat": 13.0762321,
+    "lon": 80.2808663
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 111749099,
+  "center": {
+    "lat": 13.0236510,
+    "lon": 80.2695140
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 111767112,
+  "center": {
+    "lat": 13.0169139,
+    "lon": 80.2658775
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 112644675,
+  "center": {
+    "lat": 13.0186029,
+    "lon": 80.2535142
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 112869306,
+  "center": {
+    "lat": 13.0674608,
+    "lon": 80.2275980
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 122063615,
+  "center": {
+    "lat": 13.0353839,
+    "lon": 80.1737485
+  },
+  "tags": {
+    "name": "Alangulam Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 125180715,
+  "center": {
+    "lat": 13.1434773,
+    "lon": 80.2639597
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 125180718,
+  "center": {
+    "lat": 13.1260725,
+    "lon": 80.2660499
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 125180721,
+  "center": {
+    "lat": 13.1243131,
+    "lon": 80.2537292
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 125180729,
+  "center": {
+    "lat": 13.1412182,
+    "lon": 80.2702305
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 125234697,
+  "center": {
+    "lat": 13.1159253,
+    "lon": 80.2621943
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 127012059,
+  "center": {
+    "lat": 13.1178052,
+    "lon": 80.2698845
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127012071,
+  "center": {
+    "lat": 13.1189649,
+    "lon": 80.2704880
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127012072,
+  "center": {
+    "lat": 13.1156502,
+    "lon": 80.2681999
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127464711,
+  "center": {
+    "lat": 13.0388449,
+    "lon": 80.2745452
+  },
+  "tags": {
+    "name": "Virupatcheshwarer Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 127574695,
+  "center": {
+    "lat": 13.0095820,
+    "lon": 80.2232457
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127574706,
+  "center": {
+    "lat": 13.0219128,
+    "lon": 80.2353633
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127574708,
+  "center": {
+    "lat": 13.0227959,
+    "lon": 80.2349713
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 127574716,
+  "center": {
+    "lat": 13.0238907,
+    "lon": 80.2338367
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 131425309,
+  "center": {
+    "lat": 12.9591944,
+    "lon": 80.2295716
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 131425313,
+  "center": {
+    "lat": 12.9548556,
+    "lon": 80.2184361
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 131425321,
+  "center": {
+    "lat": 12.9635571,
+    "lon": 80.2266112
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 131425322,
+  "center": {
+    "lat": 12.9662437,
+    "lon": 80.2388363
+  },
+  "tags": {
+    "alt_name": "Perungudi Lake",
+    "name": "Anna Nedumchalai Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 131961844,
+  "center": {
+    "lat": 12.9683324,
+    "lon": 80.2569592
+  },
+  "tags": {
+    "name": "Thamarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 132192377,
+  "center": {
+    "lat": 12.8890762,
+    "lon": 80.0751027
+  },
+  "tags": {
+    "name": "Vandalur Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 132192387,
+  "center": {
+    "lat": 12.9026601,
+    "lon": 80.0761376
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "tidal": "no",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 132192388,
+  "center": {
+    "lat": 12.9094887,
+    "lon": 80.0864056
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 132195429,
+  "center": {
+    "lat": 12.9875820,
+    "lon": 80.2520341
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 132195432,
+  "center": {
+    "lat": 12.9721690,
+    "lon": 80.2523248
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 132195433,
+  "center": {
+    "lat": 12.9560005,
+    "lon": 80.2495996
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 133600830,
+  "center": {
+    "lat": 13.1675974,
+    "lon": 80.2695441
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 133600831,
+  "center": {
+    "lat": 13.1662238,
+    "lon": 80.2672663
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 138307617,
+  "center": {
+    "lat": 13.1040070,
+    "lon": 80.1822752
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 138307626,
+  "center": {
+    "lat": 13.1251997,
+    "lon": 80.1374976
+  },
+  "tags": {
+    "name": "Araabath Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 138307635,
+  "center": {
+    "lat": 13.0926744,
+    "lon": 80.0658395
+  },
+  "tags": {
+    "name": "Sorancheri Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 138307636,
+  "center": {
+    "lat": 13.1006661,
+    "lon": 80.0998215
+  },
+  "tags": {
+    "natural": "water",
+    "water": "oxbow"
+  }
+},
+{
+  "type": "way",
+  "id": 138307641,
+  "center": {
+    "lat": 13.1108319,
+    "lon": 80.0763692
+  },
+  "tags": {
+    "name": "Pattabiram lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 138307645,
+  "center": {
+    "lat": 13.1259264,
+    "lon": 80.2176116
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 138307646,
+  "center": {
+    "lat": 13.1124068,
+    "lon": 80.2195600
+  },
+  "tags": {
+    "name": "Mariamman Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 138307649,
+  "center": {
+    "lat": 13.1139819,
+    "lon": 80.1205416
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 154089347,
+  "center": {
+    "lat": 12.9347305,
+    "lon": 80.2045746
+  },
+  "tags": {
+    "alt_name": "Pallikaranai Lotus Pond",
+    "name": "Pallikaranai Thamarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 159017372,
+  "center": {
+    "lat": 12.9392728,
+    "lon": 80.1781880
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Ponniamman Temple Pond",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 175799902,
+  "center": {
+    "lat": 12.9622955,
+    "lon": 80.1126129
+  },
+  "tags": {
+    "name": "Temple Tank",
+    "natural": "water",
+    "religion": "hindu",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 177370838,
+  "center": {
+    "lat": 12.9257363,
+    "lon": 80.1578824
+  },
+  "tags": {
+    "name": "Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 178747904,
+  "center": {
+    "lat": 13.0717498,
+    "lon": 80.1158135
+  },
+  "tags": {
+    "name": "Vedhapureeswarar Temple Kulam",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 178751060,
+  "center": {
+    "lat": 13.0143997,
+    "lon": 80.0978080
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 178751066,
+  "center": {
+    "lat": 13.0304810,
+    "lon": 80.1099741
+  },
+  "tags": {
+    "name": "Kamakshi Amman Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 178752249,
+  "center": {
+    "lat": 13.0394670,
+    "lon": 80.0783859
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 197488611,
+  "center": {
+    "lat": 12.9250359,
+    "lon": 80.2069302
+  },
+  "tags": {
+    "name": "Thandukarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 198549437,
+  "center": {
+    "lat": 12.9592396,
+    "lon": 80.1825776
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 203215030,
+  "center": {
+    "lat": 12.9286829,
+    "lon": 80.1981877
+  },
+  "tags": {
+    "name": "Pallikkaranai Eri",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 203215355,
+  "center": {
+    "lat": 12.9388454,
+    "lon": 80.1925966
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 203215356,
+  "center": {
+    "lat": 12.9241756,
+    "lon": 80.1945657
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 203215357,
+  "center": {
+    "lat": 12.9362940,
+    "lon": 80.1909605
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 205879099,
+  "center": {
+    "lat": 12.9913097,
+    "lon": 80.2424745
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 208578468,
+  "center": {
+    "lat": 13.0328555,
+    "lon": 80.2648606
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 208578469,
+  "center": {
+    "lat": 13.0397696,
+    "lon": 80.2724345
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 211423276,
+  "center": {
+    "lat": 13.0376289,
+    "lon": 80.2715357
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "name": "Madhava Perumal Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 211435555,
+  "center": {
+    "lat": 13.0883484,
+    "lon": 80.2742754
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 211638794,
+  "center": {
+    "lat": 13.0210230,
+    "lon": 80.2654544
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 211774108,
+  "center": {
+    "lat": 13.0635460,
+    "lon": 80.2724345
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 211900069,
+  "center": {
+    "lat": 13.0093267,
+    "lon": 80.2480429
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 211900070,
+  "center": {
+    "lat": 13.0149090,
+    "lon": 80.2483040
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 211900075,
+  "center": {
+    "lat": 13.0173908,
+    "lon": 80.2367029
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 214202945,
+  "center": {
+    "lat": 13.0344959,
+    "lon": 80.2256386
+  },
+  "tags": {
+    "barrier": "wall",
+    "landuse": "reservoir",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 214599857,
+  "center": {
+    "lat": 13.0152698,
+    "lon": 80.2272798
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 214698656,
+  "center": {
+    "lat": 13.0764016,
+    "lon": 80.2680027
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217609144,
+  "center": {
+    "lat": 13.0910917,
+    "lon": 80.2772648
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217609145,
+  "center": {
+    "lat": 13.0882791,
+    "lon": 80.2775944
+  },
+  "tags": {
+    "name": "Ekambeshwarar Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217688012,
+  "center": {
+    "lat": 13.0630581,
+    "lon": 80.2430805
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217722050,
+  "center": {
+    "lat": 13.0932055,
+    "lon": 80.2638331
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217802640,
+  "center": {
+    "lat": 13.0738054,
+    "lon": 80.1978847
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217845707,
+  "center": {
+    "lat": 13.0882920,
+    "lon": 80.2775745
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 217849594,
+  "center": {
+    "lat": 13.0886131,
+    "lon": 80.2804671
+  },
+  "tags": {
+    "name": "Chennamalleshwarar Perumal Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217850421,
+  "center": {
+    "lat": 13.1019554,
+    "lon": 80.2721011
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 217906524,
+  "center": {
+    "lat": 13.1185254,
+    "lon": 80.2620412
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217920747,
+  "center": {
+    "lat": 13.1105920,
+    "lon": 80.2266458
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 217920757,
+  "center": {
+    "lat": 13.1191683,
+    "lon": 80.2234440
+  },
+  "tags": {
+    "alt_name": "Haridas Pond",
+    "name": "Thamarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217922857,
+  "center": {
+    "lat": 13.0971569,
+    "lon": 80.2404020
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217928946,
+  "center": {
+    "lat": 13.1071905,
+    "lon": 80.2078227
+  },
+  "tags": {
+    "name": "Damodaran Perumal Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217928947,
+  "center": {
+    "lat": 13.1085060,
+    "lon": 80.2126874
+  },
+  "tags": {
+    "name": "Valayan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217928948,
+  "center": {
+    "lat": 13.1046666,
+    "lon": 80.2067541
+  },
+  "tags": {
+    "name": "Agatheeswaran Koil Street Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217940545,
+  "center": {
+    "lat": 13.1116453,
+    "lon": 80.2311104
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 217955850,
+  "center": {
+    "lat": 13.0913003,
+    "lon": 80.2332928
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 217955854,
+  "center": {
+    "lat": 13.0913478,
+    "lon": 80.2328679
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 218212407,
+  "center": {
+    "lat": 13.1537140,
+    "lon": 80.2966373
+  },
+  "tags": {
+    "name": "Kalyana Varadaraja Perumal Koil Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 218221719,
+  "center": {
+    "lat": 13.0527627,
+    "lon": 80.1985277
+  },
+  "tags": {
+    "name": "Bhaskar Colony Park Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 219560980,
+  "center": {
+    "lat": 13.1102021,
+    "lon": 80.1670331
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 231391877,
+  "center": {
+    "lat": 13.0365302,
+    "lon": 80.1593044
+  },
+  "tags": {
+    "name": "Porur Pond",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 241414216,
+  "center": {
+    "lat": 13.0803074,
+    "lon": 80.2849960
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 278769879,
+  "center": {
+    "lat": 13.0177703,
+    "lon": 80.1582862
+  },
+  "tags": {
+    "name": "Thamarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 288772390,
+  "center": {
+    "lat": 13.0160306,
+    "lon": 80.1557504
+  },
+  "tags": {
+    "name": "Azhwancherry Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 292025239,
+  "center": {
+    "lat": 13.0113530,
+    "lon": 80.1578015
+  },
+  "tags": {
+    "name": "Samiyar kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 355667734,
+  "center": {
+    "lat": 13.0348119,
+    "lon": 80.1923332
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667736,
+  "center": {
+    "lat": 13.0322965,
+    "lon": 80.1938385
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667738,
+  "center": {
+    "lat": 13.0347084,
+    "lon": 80.1932111
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667739,
+  "center": {
+    "lat": 13.0320010,
+    "lon": 80.1937056
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667740,
+  "center": {
+    "lat": 13.0330021,
+    "lon": 80.1938867
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667741,
+  "center": {
+    "lat": 13.0321242,
+    "lon": 80.1927196
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667742,
+  "center": {
+    "lat": 13.0347587,
+    "lon": 80.1928166
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667743,
+  "center": {
+    "lat": 13.0339175,
+    "lon": 80.1940804
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667744,
+  "center": {
+    "lat": 13.0333173,
+    "lon": 80.1927562
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 355667745,
+  "center": {
+    "lat": 13.0333904,
+    "lon": 80.1922521
+  },
+  "tags": {
+    "landuse": "basin",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 367941207,
+  "center": {
+    "lat": 13.0311249,
+    "lon": 80.0370947
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369099870,
+  "center": {
+    "lat": 12.9641209,
+    "lon": 80.1658054
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369099873,
+  "center": {
+    "lat": 12.9612866,
+    "lon": 80.1667013
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 369100833,
+  "center": {
+    "lat": 12.9618388,
+    "lon": 80.1341656
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369464297,
+  "center": {
+    "lat": 12.9569991,
+    "lon": 80.2328155
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 369464311,
+  "center": {
+    "lat": 12.9556805,
+    "lon": 80.2351307
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 369523051,
+  "center": {
+    "lat": 12.9040715,
+    "lon": 80.1987393
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369617031,
+  "center": {
+    "lat": 12.9211283,
+    "lon": 80.1367725
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369617032,
+  "center": {
+    "lat": 12.9172186,
+    "lon": 80.1422227
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369617033,
+  "center": {
+    "lat": 12.9207752,
+    "lon": 80.1394213
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369625991,
+  "center": {
+    "lat": 12.9323396,
+    "lon": 80.2050163
+  },
+  "tags": {
+    "name": "New Colony Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 369625993,
+  "center": {
+    "lat": 12.9302632,
+    "lon": 80.2096720
+  },
+  "tags": {
+    "name": "Naasan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 369625994,
+  "center": {
+    "lat": 12.9322339,
+    "lon": 80.2061564
+  },
+  "tags": {
+    "name": "Kovalan Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 369629984,
+  "center": {
+    "lat": 12.9333036,
+    "lon": 80.2350928
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369648524,
+  "center": {
+    "lat": 12.9531349,
+    "lon": 80.1582388
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 369650944,
+  "center": {
+    "lat": 12.9484223,
+    "lon": 80.1619900
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 371706030,
+  "center": {
+    "lat": 13.0338288,
+    "lon": 80.0481869
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 371706031,
+  "center": {
+    "lat": 13.0333747,
+    "lon": 80.0479797
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 376635749,
+  "center": {
+    "lat": 13.0039805,
+    "lon": 80.2379634
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "name": "Birds Enclosure",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 379699515,
+  "center": {
+    "lat": 13.0108379,
+    "lon": 80.2659956
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 383754562,
+  "center": {
+    "lat": 13.0038408,
+    "lon": 80.0910798
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383833224,
+  "center": {
+    "lat": 13.0394883,
+    "lon": 80.0876841
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383841151,
+  "center": {
+    "lat": 12.9671955,
+    "lon": 80.0834323
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383841152,
+  "center": {
+    "lat": 12.9661339,
+    "lon": 80.0837424
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383842296,
+  "center": {
+    "lat": 12.8975869,
+    "lon": 80.0427380
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383842297,
+  "center": {
+    "lat": 12.9222913,
+    "lon": 80.0258049
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383852845,
+  "center": {
+    "lat": 12.9462858,
+    "lon": 80.0414030
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383854747,
+  "center": {
+    "lat": 12.9391409,
+    "lon": 80.0618235
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383854749,
+  "center": {
+    "lat": 12.9440561,
+    "lon": 80.0718131
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383857979,
+  "center": {
+    "lat": 12.9123315,
+    "lon": 80.0823909
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383857980,
+  "center": {
+    "lat": 12.9035524,
+    "lon": 80.0819063
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383857981,
+  "center": {
+    "lat": 12.9310829,
+    "lon": 80.1015499
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383857982,
+  "center": {
+    "lat": 12.9300090,
+    "lon": 80.1090387
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383857984,
+  "center": {
+    "lat": 12.9146487,
+    "lon": 80.0798835
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383857985,
+  "center": {
+    "lat": 12.9261428,
+    "lon": 80.1038841
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383858409,
+  "center": {
+    "lat": 13.0029314,
+    "lon": 80.1627923
+  },
+  "tags": {
+    "covered": "yes",
+    "layer": "-1",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 383861893,
+  "center": {
+    "lat": 12.8941406,
+    "lon": 80.0831813
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383947586,
+  "center": {
+    "lat": 12.9072364,
+    "lon": 80.0994920
+  },
+  "tags": {
+    "name": "Peerkankaranai lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 383947588,
+  "center": {
+    "lat": 12.9172510,
+    "lon": 80.0836858
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383947590,
+  "center": {
+    "lat": 12.9114616,
+    "lon": 80.0957371
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 383947592,
+  "center": {
+    "lat": 12.9158035,
+    "lon": 80.0858285
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384137770,
+  "center": {
+    "lat": 12.9949630,
+    "lon": 80.0801306
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384202825,
+  "center": {
+    "lat": 12.9182925,
+    "lon": 80.1055947
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384283930,
+  "center": {
+    "lat": 12.9286652,
+    "lon": 80.1043130
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384290646,
+  "center": {
+    "lat": 12.9239014,
+    "lon": 80.0961562
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384312064,
+  "center": {
+    "lat": 12.9414832,
+    "lon": 80.2049564
+  },
+  "tags": {
+    "name": "Ayyan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384312610,
+  "center": {
+    "lat": 12.9447896,
+    "lon": 80.2066313
+  },
+  "tags": {
+    "natural": "wetland",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384364812,
+  "center": {
+    "lat": 12.9353656,
+    "lon": 80.1227058
+  },
+  "tags": {
+    "name": "Kadaperi Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384380354,
+  "center": {
+    "lat": 12.8925641,
+    "lon": 80.2151887
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384380356,
+  "center": {
+    "lat": 12.8935022,
+    "lon": 80.2198041
+  },
+  "tags": {
+    "name": "Classic Farms Lake 1",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384394317,
+  "center": {
+    "lat": 12.8937911,
+    "lon": 80.2456958
+  },
+  "tags": {
+    "name": "Kalappai Keni",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384424974,
+  "center": {
+    "lat": 13.0851201,
+    "lon": 80.1490498
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384437269,
+  "center": {
+    "lat": 12.9622275,
+    "lon": 80.0845932
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384437270,
+  "center": {
+    "lat": 12.9606245,
+    "lon": 80.0751260
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384437271,
+  "center": {
+    "lat": 12.9648755,
+    "lon": 80.0788946
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384437272,
+  "center": {
+    "lat": 12.9670195,
+    "lon": 80.0809313
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384437273,
+  "center": {
+    "lat": 12.9621949,
+    "lon": 80.0704282
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384467380,
+  "center": {
+    "lat": 12.9811720,
+    "lon": 80.0609673
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384467381,
+  "center": {
+    "lat": 12.9783887,
+    "lon": 80.0551703
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384472437,
+  "center": {
+    "lat": 13.0498150,
+    "lon": 80.0722320
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384476259,
+  "center": {
+    "lat": 12.9715560,
+    "lon": 80.1358572
+  },
+  "tags": {
+    "name": "Thirupunanthal Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384479651,
+  "center": {
+    "lat": 13.0247778,
+    "lon": 80.0845391
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479652,
+  "center": {
+    "lat": 13.0247249,
+    "lon": 80.0864668
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384479653,
+  "center": {
+    "lat": 13.0242455,
+    "lon": 80.0866397
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479654,
+  "center": {
+    "lat": 13.0238011,
+    "lon": 80.0872038
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384479655,
+  "center": {
+    "lat": 13.0248723,
+    "lon": 80.0888843
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479656,
+  "center": {
+    "lat": 13.0242315,
+    "lon": 80.0903199
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479657,
+  "center": {
+    "lat": 13.0234956,
+    "lon": 80.0858249
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479658,
+  "center": {
+    "lat": 13.0252553,
+    "lon": 80.0876606
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479659,
+  "center": {
+    "lat": 13.0218659,
+    "lon": 80.0860551
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384479666,
+  "center": {
+    "lat": 13.0200472,
+    "lon": 80.0836532
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384482383,
+  "center": {
+    "lat": 13.0230179,
+    "lon": 80.0819212
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384482386,
+  "center": {
+    "lat": 13.0227022,
+    "lon": 80.0815083
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384530140,
+  "center": {
+    "lat": 12.9670656,
+    "lon": 80.1227944
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384530141,
+  "center": {
+    "lat": 12.9691844,
+    "lon": 80.1231782
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384530143,
+  "center": {
+    "lat": 12.9705813,
+    "lon": 80.1231004
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 384530144,
+  "center": {
+    "lat": 12.9689480,
+    "lon": 80.1221272
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384530145,
+  "center": {
+    "lat": 12.9711852,
+    "lon": 80.1240851
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384535003,
+  "center": {
+    "lat": 12.9088531,
+    "lon": 80.0717529
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384538995,
+  "center": {
+    "lat": 12.8996927,
+    "lon": 80.0432320
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384622645,
+  "center": {
+    "lat": 12.8921991,
+    "lon": 80.1077052
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384623423,
+  "center": {
+    "lat": 12.9141584,
+    "lon": 80.0359330
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 384677584,
+  "center": {
+    "lat": 12.9407337,
+    "lon": 80.0721499
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790300,
+  "center": {
+    "lat": 13.0280599,
+    "lon": 80.0558194
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790301,
+  "center": {
+    "lat": 13.0287666,
+    "lon": 80.0563829
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790302,
+  "center": {
+    "lat": 13.0296511,
+    "lon": 80.0568160
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790303,
+  "center": {
+    "lat": 13.0299967,
+    "lon": 80.0594665
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790304,
+  "center": {
+    "lat": 13.0315370,
+    "lon": 80.0573951
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384790335,
+  "center": {
+    "lat": 13.0428170,
+    "lon": 80.0662979
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384791809,
+  "center": {
+    "lat": 12.8882464,
+    "lon": 80.1281785
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384821563,
+  "center": {
+    "lat": 13.0561463,
+    "lon": 80.0584194
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384821602,
+  "center": {
+    "lat": 13.0656837,
+    "lon": 80.0527728
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384821604,
+  "center": {
+    "lat": 13.0642883,
+    "lon": 80.0552385
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384836620,
+  "center": {
+    "lat": 13.0451709,
+    "lon": 80.0797665
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384836621,
+  "center": {
+    "lat": 13.0292834,
+    "lon": 80.0803082
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384836634,
+  "center": {
+    "lat": 13.0288418,
+    "lon": 80.0851190
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384971176,
+  "center": {
+    "lat": 12.9597647,
+    "lon": 80.0390257
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 384972833,
+  "center": {
+    "lat": 13.2231443,
+    "lon": 80.1977521
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972834,
+  "center": {
+    "lat": 13.2229812,
+    "lon": 80.1977247
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972835,
+  "center": {
+    "lat": 13.2228211,
+    "lon": 80.1976968
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972836,
+  "center": {
+    "lat": 13.2226646,
+    "lon": 80.1976718
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972837,
+  "center": {
+    "lat": 13.2224622,
+    "lon": 80.1976572
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972838,
+  "center": {
+    "lat": 13.2222553,
+    "lon": 80.1976424
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972839,
+  "center": {
+    "lat": 13.2220669,
+    "lon": 80.1976193
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972840,
+  "center": {
+    "lat": 13.2219073,
+    "lon": 80.1976019
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972841,
+  "center": {
+    "lat": 13.2239083,
+    "lon": 80.1978161
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972842,
+  "center": {
+    "lat": 13.2238795,
+    "lon": 80.1979353
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384972862,
+  "center": {
+    "lat": 13.2217527,
+    "lon": 80.1957459
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975433,
+  "center": {
+    "lat": 13.2276420,
+    "lon": 80.1784469
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975750,
+  "center": {
+    "lat": 13.2313470,
+    "lon": 80.1855279
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975751,
+  "center": {
+    "lat": 13.2313262,
+    "lon": 80.1852517
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975752,
+  "center": {
+    "lat": 13.2310415,
+    "lon": 80.1852704
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975753,
+  "center": {
+    "lat": 13.2308274,
+    "lon": 80.1852919
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975754,
+  "center": {
+    "lat": 13.2314279,
+    "lon": 80.1849727
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975755,
+  "center": {
+    "lat": 13.2312818,
+    "lon": 80.1849701
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975756,
+  "center": {
+    "lat": 13.2311590,
+    "lon": 80.1849754
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975757,
+  "center": {
+    "lat": 13.2310076,
+    "lon": 80.1849916
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 384975758,
+  "center": {
+    "lat": 13.2308170,
+    "lon": 80.1850210
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385000408,
+  "center": {
+    "lat": 13.2186531,
+    "lon": 80.2229995
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385002770,
+  "center": {
+    "lat": 13.2284192,
+    "lon": 80.2197419
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385006228,
+  "center": {
+    "lat": 13.2338099,
+    "lon": 80.2133134
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385008764,
+  "center": {
+    "lat": 13.2309287,
+    "lon": 80.2055135
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385008774,
+  "center": {
+    "lat": 13.2195079,
+    "lon": 80.2037164
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385009467,
+  "center": {
+    "lat": 13.2362995,
+    "lon": 80.2071792
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385009468,
+  "center": {
+    "lat": 13.2365006,
+    "lon": 80.2074018
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385009488,
+  "center": {
+    "lat": 13.2289965,
+    "lon": 80.2055162
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385010305,
+  "center": {
+    "lat": 13.2377277,
+    "lon": 80.2147162
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385010306,
+  "center": {
+    "lat": 13.2365893,
+    "lon": 80.2139571
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385010307,
+  "center": {
+    "lat": 13.2372603,
+    "lon": 80.2144667
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385030602,
+  "center": {
+    "lat": 12.9722470,
+    "lon": 80.1668819
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385032247,
+  "center": {
+    "lat": 12.9644893,
+    "lon": 80.1709442
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065000,
+  "center": {
+    "lat": 13.0893501,
+    "lon": 80.0592075
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065002,
+  "center": {
+    "lat": 13.0909854,
+    "lon": 80.0565783
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065003,
+  "center": {
+    "lat": 13.0905195,
+    "lon": 80.0592392
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065004,
+  "center": {
+    "lat": 13.0894921,
+    "lon": 80.0607597
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065005,
+  "center": {
+    "lat": 13.0893191,
+    "lon": 80.0623624
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385065006,
+  "center": {
+    "lat": 13.0901027,
+    "lon": 80.0632461
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385137493,
+  "center": {
+    "lat": 13.2180661,
+    "lon": 80.1614115
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385175925,
+  "center": {
+    "lat": 13.1935607,
+    "lon": 80.0953046
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385229043,
+  "center": {
+    "lat": 13.1878950,
+    "lon": 80.1039087
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385243947,
+  "center": {
+    "lat": 13.0990528,
+    "lon": 80.1241197
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385261394,
+  "center": {
+    "lat": 13.1957069,
+    "lon": 80.1920487
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385262522,
+  "center": {
+    "lat": 13.1621696,
+    "lon": 80.0808239
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385262523,
+  "center": {
+    "lat": 13.1614744,
+    "lon": 80.0817914
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385273227,
+  "center": {
+    "lat": 13.1866212,
+    "lon": 80.1884547
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385273428,
+  "center": {
+    "lat": 13.1546084,
+    "lon": 80.0728300
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385277686,
+  "center": {
+    "lat": 13.1722563,
+    "lon": 80.0737777
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385277919,
+  "center": {
+    "lat": 13.1901970,
+    "lon": 80.1994217
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385287761,
+  "center": {
+    "lat": 13.1931244,
+    "lon": 80.2057005
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385347253,
+  "center": {
+    "lat": 13.0630227,
+    "lon": 80.0452290
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385347255,
+  "center": {
+    "lat": 13.0646714,
+    "lon": 80.0430055
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385347256,
+  "center": {
+    "lat": 13.0608175,
+    "lon": 80.0466292
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385367114,
+  "center": {
+    "lat": 13.0851019,
+    "lon": 80.0753986
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385376054,
+  "center": {
+    "lat": 13.0881184,
+    "lon": 80.1050494
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385380935,
+  "center": {
+    "lat": 13.1338122,
+    "lon": 80.1527387
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385387832,
+  "center": {
+    "lat": 13.1347133,
+    "lon": 80.1352975
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385417118,
+  "center": {
+    "lat": 12.9715388,
+    "lon": 80.0566531
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 385420125,
+  "center": {
+    "lat": 13.1531974,
+    "lon": 80.0663724
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385422795,
+  "center": {
+    "lat": 13.1489661,
+    "lon": 80.0569847
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385422797,
+  "center": {
+    "lat": 13.1515915,
+    "lon": 80.0525118
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385484716,
+  "center": {
+    "lat": 13.1519661,
+    "lon": 80.0624768
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385496639,
+  "center": {
+    "lat": 13.1527353,
+    "lon": 80.0993349
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385496672,
+  "center": {
+    "lat": 13.1446489,
+    "lon": 80.1078103
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385497552,
+  "center": {
+    "lat": 13.1409487,
+    "lon": 80.1080865
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385541519,
+  "center": {
+    "lat": 13.1348107,
+    "lon": 80.1057747
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385542594,
+  "center": {
+    "lat": 13.1389911,
+    "lon": 80.1057258
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385542602,
+  "center": {
+    "lat": 13.1403494,
+    "lon": 80.1056815
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385542605,
+  "center": {
+    "lat": 13.1400765,
+    "lon": 80.1047052
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385543440,
+  "center": {
+    "lat": 13.1440205,
+    "lon": 80.1043525
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385543447,
+  "center": {
+    "lat": 13.1353879,
+    "lon": 80.1049172
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385543453,
+  "center": {
+    "lat": 13.1372738,
+    "lon": 80.1038643
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385545773,
+  "center": {
+    "lat": 13.1386137,
+    "lon": 80.0951579
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385545775,
+  "center": {
+    "lat": 13.1429079,
+    "lon": 80.0904412
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385546795,
+  "center": {
+    "lat": 13.1489332,
+    "lon": 80.1014739
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385608262,
+  "center": {
+    "lat": 13.1611836,
+    "lon": 80.1123379
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385625356,
+  "center": {
+    "lat": 12.9209260,
+    "lon": 80.1566787
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385625844,
+  "center": {
+    "lat": 12.9367476,
+    "lon": 80.1434579
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385698697,
+  "center": {
+    "lat": 13.1167191,
+    "lon": 80.1871842
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385698711,
+  "center": {
+    "lat": 13.1149362,
+    "lon": 80.1881978
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385706159,
+  "center": {
+    "lat": 13.1323114,
+    "lon": 80.1978146
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385706160,
+  "center": {
+    "lat": 13.1329710,
+    "lon": 80.1974833
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385707490,
+  "center": {
+    "lat": 13.0921550,
+    "lon": 80.1486785
+  },
+  "tags": {
+    "name": "Udayar Palayam Nagar Pond - II",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385708533,
+  "center": {
+    "lat": 13.1083300,
+    "lon": 80.1282250
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385708837,
+  "center": {
+    "lat": 13.1067030,
+    "lon": 80.1541509
+  },
+  "tags": {
+    "name": "Zone Office Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385711964,
+  "center": {
+    "lat": 13.1052351,
+    "lon": 80.1555444
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385785249,
+  "center": {
+    "lat": 12.8995780,
+    "lon": 80.1094006
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385786074,
+  "center": {
+    "lat": 12.9000610,
+    "lon": 80.1582853
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385786366,
+  "center": {
+    "lat": 12.9177656,
+    "lon": 80.1636984
+  },
+  "tags": {
+    "name": "Vengaivasal Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 385787493,
+  "center": {
+    "lat": 12.9181794,
+    "lon": 80.2028590
+  },
+  "tags": {
+    "name": "Uthu Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385882919,
+  "center": {
+    "lat": 13.2171059,
+    "lon": 80.1966432
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385885894,
+  "center": {
+    "lat": 13.2076179,
+    "lon": 80.1994396
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 385885895,
+  "center": {
+    "lat": 13.2068213,
+    "lon": 80.2003221
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 385885896,
+  "center": {
+    "lat": 13.2050912,
+    "lon": 80.1998899
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385885897,
+  "center": {
+    "lat": 13.2053339,
+    "lon": 80.1990697
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 385885898,
+  "center": {
+    "lat": 13.2034687,
+    "lon": 80.1995743
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385885900,
+  "center": {
+    "lat": 13.2003686,
+    "lon": 80.1970212
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385885908,
+  "center": {
+    "lat": 13.1984367,
+    "lon": 80.1986314
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385921196,
+  "center": {
+    "lat": 13.2024301,
+    "lon": 80.1945301
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385922220,
+  "center": {
+    "lat": 13.2039002,
+    "lon": 80.1939186
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385922228,
+  "center": {
+    "lat": 13.2127655,
+    "lon": 80.1883181
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 385922229,
+  "center": {
+    "lat": 13.2160425,
+    "lon": 80.1945569
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385960717,
+  "center": {
+    "lat": 13.1998534,
+    "lon": 80.2010353
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 385960719,
+  "center": {
+    "lat": 13.2086405,
+    "lon": 80.2039482
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 386174592,
+  "center": {
+    "lat": 13.1988560,
+    "lon": 80.2215018
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386174593,
+  "center": {
+    "lat": 13.1994810,
+    "lon": 80.2207274
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386174602,
+  "center": {
+    "lat": 13.1980530,
+    "lon": 80.2077113
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386174614,
+  "center": {
+    "lat": 13.2007400,
+    "lon": 80.2135210
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386175569,
+  "center": {
+    "lat": 13.2026265,
+    "lon": 80.2186104
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386175570,
+  "center": {
+    "lat": 13.2026536,
+    "lon": 80.2138240
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386175576,
+  "center": {
+    "lat": 13.2030348,
+    "lon": 80.2107667
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386175577,
+  "center": {
+    "lat": 13.2032543,
+    "lon": 80.2101645
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177015,
+  "center": {
+    "lat": 13.2056732,
+    "lon": 80.2152520
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177016,
+  "center": {
+    "lat": 13.2053801,
+    "lon": 80.2172655
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177017,
+  "center": {
+    "lat": 13.2045186,
+    "lon": 80.2167612
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177018,
+  "center": {
+    "lat": 13.2041787,
+    "lon": 80.2153665
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177029,
+  "center": {
+    "lat": 13.2066461,
+    "lon": 80.2176609
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386177053,
+  "center": {
+    "lat": 13.2085399,
+    "lon": 80.2104951
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386178084,
+  "center": {
+    "lat": 13.2091999,
+    "lon": 80.2104194
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386178092,
+  "center": {
+    "lat": 13.2119120,
+    "lon": 80.2037912
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386178101,
+  "center": {
+    "lat": 13.2126205,
+    "lon": 80.2192310
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386178107,
+  "center": {
+    "lat": 13.2165149,
+    "lon": 80.2005188
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386193730,
+  "center": {
+    "lat": 13.1933493,
+    "lon": 80.2612826
+  },
+  "tags": {
+    "name": "Kamarajapuram Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386240169,
+  "center": {
+    "lat": 13.1651499,
+    "lon": 80.1151450
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241734,
+  "center": {
+    "lat": 13.1631154,
+    "lon": 80.1172318
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241735,
+  "center": {
+    "lat": 13.1633558,
+    "lon": 80.1180605
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241736,
+  "center": {
+    "lat": 13.1623293,
+    "lon": 80.1162125
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241737,
+  "center": {
+    "lat": 13.1634263,
+    "lon": 80.1194660
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241738,
+  "center": {
+    "lat": 13.1640009,
+    "lon": 80.1192541
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241755,
+  "center": {
+    "lat": 13.1622483,
+    "lon": 80.1139272
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241791,
+  "center": {
+    "lat": 13.1564554,
+    "lon": 80.1192327
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241803,
+  "center": {
+    "lat": 13.1584221,
+    "lon": 80.1227168
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386241806,
+  "center": {
+    "lat": 13.1602713,
+    "lon": 80.1191065
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386242730,
+  "center": {
+    "lat": 13.1573852,
+    "lon": 80.1248250
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386242739,
+  "center": {
+    "lat": 13.1627401,
+    "lon": 80.1246230
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386242740,
+  "center": {
+    "lat": 13.1626442,
+    "lon": 80.1244126
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 386393827,
+  "center": {
+    "lat": 13.1440987,
+    "lon": 80.1842812
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 388923026,
+  "center": {
+    "lat": 13.2358270,
+    "lon": 80.2265161
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389023250,
+  "center": {
+    "lat": 13.2312044,
+    "lon": 80.2306303
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389023251,
+  "center": {
+    "lat": 13.2325951,
+    "lon": 80.2299695
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389023987,
+  "center": {
+    "lat": 13.2325616,
+    "lon": 80.2378570
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389024155,
+  "center": {
+    "lat": 13.2207058,
+    "lon": 80.2230120
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389024511,
+  "center": {
+    "lat": 13.2324659,
+    "lon": 80.2313671
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389024516,
+  "center": {
+    "lat": 13.2377844,
+    "lon": 80.2266948
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389024819,
+  "center": {
+    "lat": 12.9406410,
+    "lon": 80.2394006
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 389025497,
+  "center": {
+    "lat": 12.9608532,
+    "lon": 80.2356789
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389025498,
+  "center": {
+    "lat": 12.9589469,
+    "lon": 80.2329822
+  },
+  "tags": {
+    "name": "Kilangal Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427335,
+  "center": {
+    "lat": 12.9416099,
+    "lon": 80.2512653
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427336,
+  "center": {
+    "lat": 12.9411949,
+    "lon": 80.2483379
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427342,
+  "center": {
+    "lat": 12.9516068,
+    "lon": 80.2528995
+  },
+  "tags": {
+    "name": "Mangeni Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427343,
+  "center": {
+    "lat": 12.9487768,
+    "lon": 80.2504917
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427344,
+  "center": {
+    "lat": 12.9487686,
+    "lon": 80.2499193
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389427829,
+  "center": {
+    "lat": 12.9516001,
+    "lon": 80.2459463
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389428126,
+  "center": {
+    "lat": 12.9514667,
+    "lon": 80.2505921
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389428129,
+  "center": {
+    "lat": 12.9476479,
+    "lon": 80.2535735
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 389428130,
+  "center": {
+    "lat": 12.9465834,
+    "lon": 80.2533518
+  },
+  "tags": {
+    "name": "Vannan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 395753069,
+  "center": {
+    "lat": 13.1100197,
+    "lon": 80.0605920
+  },
+  "tags": {
+    "name": "Thandurai Pond Lake",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 428432225,
+  "center": {
+    "lat": 12.9539641,
+    "lon": 80.0398232
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 438356563,
+  "center": {
+    "lat": 12.9204493,
+    "lon": 80.2495206
+  },
+  "tags": {
+    "name": "Periyakeni Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 442874728,
+  "center": {
+    "lat": 12.9081981,
+    "lon": 80.2347715
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 442874729,
+  "center": {
+    "lat": 12.9054706,
+    "lon": 80.2342331
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 442879145,
+  "center": {
+    "lat": 12.9122117,
+    "lon": 80.2336275
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 442879146,
+  "center": {
+    "lat": 12.9099597,
+    "lon": 80.2339458
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 442879147,
+  "center": {
+    "lat": 12.9014276,
+    "lon": 80.2345534
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 459809120,
+  "center": {
+    "lat": 13.0505959,
+    "lon": 80.2506919
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 459809124,
+  "center": {
+    "lat": 13.0514230,
+    "lon": 80.2512715
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 462707034,
+  "center": {
+    "lat": 13.0167222,
+    "lon": 80.1917276
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 469943984,
+  "center": {
+    "lat": 13.1234947,
+    "lon": 80.2659695
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 479690974,
+  "center": {
+    "lat": 12.9406873,
+    "lon": 80.2160049
+  },
+  "tags": {
+    "name": "MF sanskriti",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 479690978,
+  "center": {
+    "lat": 12.9469233,
+    "lon": 80.2112207
+  },
+  "tags": {
+    "name": "Niot",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 480222397,
+  "center": {
+    "lat": 12.9144103,
+    "lon": 80.2297742
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 480348830,
+  "center": {
+    "lat": 12.9114806,
+    "lon": 80.2296601
+  },
+  "tags": {
+    "fixme": "Find name of the pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 482969237,
+  "center": {
+    "lat": 13.0475531,
+    "lon": 80.0992455
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 490995272,
+  "center": {
+    "lat": 12.9323354,
+    "lon": 80.2316534
+  },
+  "tags": {
+    "name": "Chanthira Sekaran Avenue Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 540171888,
+  "center": {
+    "lat": 12.9360242,
+    "lon": 80.1588626
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 540336526,
+  "center": {
+    "lat": 13.1180707,
+    "lon": 80.0799354
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 540377381,
+  "center": {
+    "lat": 13.1202028,
+    "lon": 80.0651507
+  },
+  "tags": {
+    "name": "Pattabiram Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 544501046,
+  "center": {
+    "lat": 12.9562073,
+    "lon": 80.2398313
+  },
+  "tags": {
+    "name": "Perungudi Panchayat Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 554596475,
+  "center": {
+    "lat": 13.0927392,
+    "lon": 80.1762831
+  },
+  "tags": {
+    "name": "Sathya lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 554923682,
+  "center": {
+    "lat": 13.0905954,
+    "lon": 80.2357842
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923683,
+  "center": {
+    "lat": 13.0906917,
+    "lon": 80.2350657
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923684,
+  "center": {
+    "lat": 13.0919878,
+    "lon": 80.2349141
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923685,
+  "center": {
+    "lat": 13.0924788,
+    "lon": 80.2349703
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923686,
+  "center": {
+    "lat": 13.0918240,
+    "lon": 80.2328284
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923687,
+  "center": {
+    "lat": 13.0917743,
+    "lon": 80.2333018
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923688,
+  "center": {
+    "lat": 13.0923896,
+    "lon": 80.2328928
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 554923689,
+  "center": {
+    "lat": 13.0923425,
+    "lon": 80.2333707
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 556414706,
+  "center": {
+    "lat": 13.0092546,
+    "lon": 80.1557843
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 556414712,
+  "center": {
+    "lat": 13.0117523,
+    "lon": 80.1630062
+  },
+  "tags": {
+    "name": "Dharmarajapuram Vannan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 558926037,
+  "center": {
+    "lat": 12.9780207,
+    "lon": 80.2358192
+  },
+  "tags": {
+    "layer": "-1",
+    "name": "Kallu Kuttai Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 558926040,
+  "center": {
+    "lat": 12.9859077,
+    "lon": 80.2233240
+  },
+  "tags": {
+    "name": "Dhandeeshwaram Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 558926042,
+  "center": {
+    "lat": 12.9903325,
+    "lon": 80.2243955
+  },
+  "tags": {
+    "name": "Appalang Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595453143,
+  "center": {
+    "lat": 12.9592241,
+    "lon": 80.2399159
+  },
+  "tags": {
+    "name": "Vembuliamman Koil Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595609706,
+  "center": {
+    "lat": 12.9603476,
+    "lon": 80.0507013
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595611907,
+  "center": {
+    "lat": 12.9738106,
+    "lon": 80.0378514
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615727,
+  "center": {
+    "lat": 12.9261992,
+    "lon": 80.2426480
+  },
+  "tags": {
+    "name": "Kannagi Nagar Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615728,
+  "center": {
+    "lat": 12.9285346,
+    "lon": 80.2361063
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615729,
+  "center": {
+    "lat": 12.9315496,
+    "lon": 80.2355185
+  },
+  "tags": {
+    "name": "Panchavan Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615730,
+  "center": {
+    "lat": 12.9150121,
+    "lon": 80.2345603
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615731,
+  "center": {
+    "lat": 12.9132960,
+    "lon": 80.2273094
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595615732,
+  "center": {
+    "lat": 12.9091693,
+    "lon": 80.2168081
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 595619341,
+  "center": {
+    "lat": 12.9043701,
+    "lon": 80.2158970
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 595619344,
+  "center": {
+    "lat": 12.9020497,
+    "lon": 80.2247156
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595619345,
+  "center": {
+    "lat": 12.9004039,
+    "lon": 80.2245008
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595625973,
+  "center": {
+    "lat": 12.9571750,
+    "lon": 80.2148170
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 595625974,
+  "center": {
+    "lat": 12.9688687,
+    "lon": 80.2171615
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595626698,
+  "center": {
+    "lat": 12.9676602,
+    "lon": 80.2172316
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595626700,
+  "center": {
+    "lat": 12.9659539,
+    "lon": 80.2165567
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595645437,
+  "center": {
+    "lat": 13.0017723,
+    "lon": 80.1481254
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595654755,
+  "center": {
+    "lat": 13.1116126,
+    "lon": 80.2703010
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 597421167,
+  "center": {
+    "lat": 12.9667269,
+    "lon": 80.0699410
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 614283330,
+  "center": {
+    "lat": 13.1292797,
+    "lon": 80.2864019
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 620713310,
+  "center": {
+    "lat": 12.9939228,
+    "lon": 80.0748570
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 620713926,
+  "center": {
+    "lat": 13.1521540,
+    "lon": 80.2812458
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 620713927,
+  "center": {
+    "lat": 13.1513276,
+    "lon": 80.2812219
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 620717220,
+  "center": {
+    "lat": 13.0706590,
+    "lon": 80.2801449
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 620724466,
+  "center": {
+    "lat": 12.9718800,
+    "lon": 80.1741296
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 620725768,
+  "center": {
+    "lat": 12.9431685,
+    "lon": 80.1834765
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 620725775,
+  "center": {
+    "lat": 12.9411590,
+    "lon": 80.1960964
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 620731613,
+  "center": {
+    "lat": 12.9053909,
+    "lon": 80.1391513
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 625552785,
+  "center": {
+    "lat": 12.8912837,
+    "lon": 80.0441144
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 625556027,
+  "center": {
+    "lat": 12.9167804,
+    "lon": 80.0370167
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 625556028,
+  "center": {
+    "lat": 12.9174065,
+    "lon": 80.0380789
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 625556029,
+  "center": {
+    "lat": 12.9178615,
+    "lon": 80.0366572
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 625564658,
+  "center": {
+    "lat": 13.1700928,
+    "lon": 80.2829128
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Madras Fertilizers Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 633624184,
+  "center": {
+    "lat": 12.8908736,
+    "lon": 80.2334744
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 642861359,
+  "center": {
+    "lat": 12.9054254,
+    "lon": 80.0713487
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 643533398,
+  "center": {
+    "lat": 12.9530325,
+    "lon": 80.1121729
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 645717391,
+  "center": {
+    "lat": 12.8964250,
+    "lon": 80.0460445
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 650598579,
+  "center": {
+    "lat": 12.9288691,
+    "lon": 80.2444222
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 650602417,
+  "center": {
+    "lat": 12.9377769,
+    "lon": 80.2432240
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 650602429,
+  "center": {
+    "lat": 12.9516782,
+    "lon": 80.2306722
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 652928123,
+  "center": {
+    "lat": 12.9330076,
+    "lon": 80.0773997
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928124,
+  "center": {
+    "lat": 12.9338219,
+    "lon": 80.0765013
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928125,
+  "center": {
+    "lat": 12.9330888,
+    "lon": 80.0761964
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928126,
+  "center": {
+    "lat": 12.9361979,
+    "lon": 80.0800565
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928127,
+  "center": {
+    "lat": 12.9349850,
+    "lon": 80.0781863
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928129,
+  "center": {
+    "lat": 12.9451477,
+    "lon": 80.0544437
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 652928130,
+  "center": {
+    "lat": 12.9443766,
+    "lon": 80.0543981
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094629,
+  "center": {
+    "lat": 13.1474964,
+    "lon": 80.2355468
+  },
+  "tags": {
+    "name": "Vettamani Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661094630,
+  "center": {
+    "lat": 13.1488186,
+    "lon": 80.2345940
+  },
+  "tags": {
+    "name": "Uppu Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094631,
+  "center": {
+    "lat": 13.1566195,
+    "lon": 80.2691361
+  },
+  "tags": {
+    "name": "Sathankadu Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661094632,
+  "center": {
+    "lat": 13.1699675,
+    "lon": 80.2631796
+  },
+  "tags": {
+    "name": "Harikrishnapuram Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661094633,
+  "center": {
+    "lat": 13.1785888,
+    "lon": 80.3032257
+  },
+  "tags": {
+    "name": "Burma Nagar Reservoir",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094634,
+  "center": {
+    "lat": 13.1613673,
+    "lon": 80.2993200
+  },
+  "tags": {
+    "name": "Vadivudaiyamman Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094635,
+  "center": {
+    "lat": 13.1329284,
+    "lon": 80.2917378
+  },
+  "tags": {
+    "name": "Arunachaleshwarar Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094636,
+  "center": {
+    "lat": 13.1145572,
+    "lon": 80.2917438
+  },
+  "tags": {
+    "name": "Angala Parameshwari Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661094637,
+  "center": {
+    "lat": 13.1014477,
+    "lon": 80.2886886
+  },
+  "tags": {
+    "name": "Sengazhuneer Pillayar Temple Reservoir",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100677,
+  "center": {
+    "lat": 12.9851799,
+    "lon": 80.2409713
+  },
+  "tags": {
+    "name": "Tharamani Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100680,
+  "center": {
+    "lat": 12.9838577,
+    "lon": 80.2207165
+  },
+  "tags": {
+    "name": "Nadar Street Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100681,
+  "center": {
+    "lat": 12.9836022,
+    "lon": 80.2188929
+  },
+  "tags": {
+    "name": "Puliyenkeni Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100682,
+  "center": {
+    "lat": 12.9734803,
+    "lon": 80.2083204
+  },
+  "tags": {
+    "name": "Mandapam Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100683,
+  "center": {
+    "lat": 12.9731804,
+    "lon": 80.2041522
+  },
+  "tags": {
+    "name": "Sada Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100684,
+  "center": {
+    "lat": 12.9718062,
+    "lon": 80.2030002
+  },
+  "tags": {
+    "name": "Gangai Amman Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100685,
+  "center": {
+    "lat": 12.9725080,
+    "lon": 80.2043601
+  },
+  "tags": {
+    "name": "Rettai Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100686,
+  "center": {
+    "lat": 12.9346861,
+    "lon": 80.2411828
+  },
+  "tags": {
+    "name": "Bharatiyar Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661100690,
+  "center": {
+    "lat": 12.9272723,
+    "lon": 80.2295324
+  },
+  "tags": {
+    "name": "Nehru Nagar Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100692,
+  "center": {
+    "lat": 12.9220169,
+    "lon": 80.2069705
+  },
+  "tags": {
+    "name": "Vannan Kuttai",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661100695,
+  "center": {
+    "lat": 12.9197291,
+    "lon": 80.2034867
+  },
+  "tags": {
+    "name": "Palandeyamman Koil Street Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100696,
+  "center": {
+    "lat": 12.9188301,
+    "lon": 80.2012575
+  },
+  "tags": {
+    "name": "Jayachandran Nagar Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100697,
+  "center": {
+    "lat": 12.9276405,
+    "lon": 80.2057482
+  },
+  "tags": {
+    "name": "Varadharajapuram Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661100698,
+  "center": {
+    "lat": 12.9362127,
+    "lon": 80.2015928
+  },
+  "tags": {
+    "name": "Ambal Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661100699,
+  "center": {
+    "lat": 12.9364719,
+    "lon": 80.2040751
+  },
+  "tags": {
+    "name": "Pillaiyar Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117600,
+  "center": {
+    "lat": 13.0992211,
+    "lon": 80.1591005
+  },
+  "tags": {
+    "name": "Township Colony Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117601,
+  "center": {
+    "lat": 13.0923001,
+    "lon": 80.1566047
+  },
+  "tags": {
+    "name": "Reddy Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117602,
+  "center": {
+    "lat": 13.0953070,
+    "lon": 80.1485507
+  },
+  "tags": {
+    "name": "Udayar Palayam Nagar Pond - I",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117603,
+  "center": {
+    "lat": 13.0867177,
+    "lon": 80.1725236
+  },
+  "tags": {
+    "name": "Thenthirupathi Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117604,
+  "center": {
+    "lat": 13.0790890,
+    "lon": 80.1719878
+  },
+  "tags": {
+    "name": "JJ Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661117605,
+  "center": {
+    "lat": 13.0541404,
+    "lon": 80.1753011
+  },
+  "tags": {
+    "name": "Gangai Amman Koil Street Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117606,
+  "center": {
+    "lat": 13.0521363,
+    "lon": 80.1955169
+  },
+  "tags": {
+    "name": "Krishna Nagar Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117607,
+  "center": {
+    "lat": 13.0519116,
+    "lon": 80.1615584
+  },
+  "tags": {
+    "name": "Linga Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117608,
+  "center": {
+    "lat": 12.9998943,
+    "lon": 80.2061954
+  },
+  "tags": {
+    "name": "Siva Subramani Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117609,
+  "center": {
+    "lat": 12.9938437,
+    "lon": 80.2006759
+  },
+  "tags": {
+    "name": "Nandeeshwaran Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117610,
+  "center": {
+    "lat": 12.9699681,
+    "lon": 80.1799171
+  },
+  "tags": {
+    "name": "NGGO Colony Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661117611,
+  "center": {
+    "lat": 12.9545681,
+    "lon": 80.2524134
+  },
+  "tags": {
+    "name": "Thamarai Keni Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117612,
+  "center": {
+    "lat": 12.9527154,
+    "lon": 80.2367817
+  },
+  "tags": {
+    "fixme": "Please confirm the name",
+    "name": "Kannan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117613,
+  "center": {
+    "lat": 12.9522294,
+    "lon": 80.2385311
+  },
+  "tags": {
+    "fixme": "Please confirm the name",
+    "name": "Panichavan Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661117614,
+  "center": {
+    "lat": 12.9617375,
+    "lon": 80.2537788
+  },
+  "tags": {
+    "name": "MGR Nagar Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178353,
+  "center": {
+    "lat": 13.1212388,
+    "lon": 80.2180052
+  },
+  "tags": {
+    "name": "Thiruvedee Amman Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178354,
+  "center": {
+    "lat": 13.1198022,
+    "lon": 80.1897357
+  },
+  "tags": {
+    "name": "Aadikesavaperumal Temple Tank",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178355,
+  "center": {
+    "lat": 13.1219382,
+    "lon": 80.1905115
+  },
+  "tags": {
+    "name": "Thamarai Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178356,
+  "center": {
+    "lat": 13.1239209,
+    "lon": 80.1890729
+  },
+  "tags": {
+    "name": "Seekathamman Koil Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178357,
+  "center": {
+    "lat": 13.1351124,
+    "lon": 80.2226152
+  },
+  "tags": {
+    "name": "Kulappan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178358,
+  "center": {
+    "lat": 13.1413596,
+    "lon": 80.2269491
+  },
+  "tags": {
+    "name": "Thattan Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178359,
+  "center": {
+    "lat": 13.1467893,
+    "lon": 80.2311437
+  },
+  "tags": {
+    "name": "Aathi Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178360,
+  "center": {
+    "lat": 13.1459962,
+    "lon": 80.2290589
+  },
+  "tags": {
+    "name": "Thattankulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178361,
+  "center": {
+    "lat": 13.1334185,
+    "lon": 80.2096387
+  },
+  "tags": {
+    "name": "Samiyar Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178362,
+  "center": {
+    "lat": 13.1487207,
+    "lon": 80.2298196
+  },
+  "tags": {
+    "name": "Swamy Nagar Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178363,
+  "center": {
+    "lat": 13.1520561,
+    "lon": 80.2319889
+  },
+  "tags": {
+    "name": "Perumal Koil Street Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178364,
+  "center": {
+    "lat": 13.1535657,
+    "lon": 80.2344569
+  },
+  "tags": {
+    "name": "Ramachandra Nagar Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178365,
+  "center": {
+    "lat": 13.1527097,
+    "lon": 80.2358713
+  },
+  "tags": {
+    "name": "Kumarappapuram Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178366,
+  "center": {
+    "lat": 13.1672775,
+    "lon": 80.2270824
+  },
+  "tags": {
+    "name": "Thideer Nagar Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661178367,
+  "center": {
+    "lat": 13.1653618,
+    "lon": 80.2548943
+  },
+  "tags": {
+    "name": "Poosani Kulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178368,
+  "center": {
+    "lat": 13.1670151,
+    "lon": 80.2576543
+  },
+  "tags": {
+    "name": "Thamarai POND",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178369,
+  "center": {
+    "lat": 13.1754234,
+    "lon": 80.2517068
+  },
+  "tags": {
+    "name": "Kulakkarai Karumariamman Koil Street Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178370,
+  "center": {
+    "lat": 13.1647415,
+    "lon": 80.2640219
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Zakir Hussain Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178371,
+  "center": {
+    "lat": 13.1639711,
+    "lon": 80.2632755
+  },
+  "tags": {
+    "name": "Jalakanda Mariyamman Koil Street Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178372,
+  "center": {
+    "lat": 13.1740398,
+    "lon": 80.3028166
+  },
+  "tags": {
+    "name": "Railway Pond 3",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178373,
+  "center": {
+    "lat": 13.1866549,
+    "lon": 80.2906943
+  },
+  "tags": {
+    "name": "Sadayankuppam Tank",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 661178374,
+  "center": {
+    "lat": 13.2148946,
+    "lon": 80.2775589
+  },
+  "tags": {
+    "name": "Edayanchavadi Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178375,
+  "center": {
+    "lat": 13.1938670,
+    "lon": 80.2685655
+  },
+  "tags": {
+    "name": "Andarkuppam Burial Ground Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178376,
+  "center": {
+    "lat": 13.2027698,
+    "lon": 80.2677823
+  },
+  "tags": {
+    "name": "Natham Purampokku Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 661178377,
+  "center": {
+    "lat": 13.1953424,
+    "lon": 80.2552611
+  },
+  "tags": {
+    "name": "Kanniyamman Kovil Street Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 665521119,
+  "center": {
+    "lat": 13.2369359,
+    "lon": 80.3065955
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 665689549,
+  "center": {
+    "lat": 13.2418251,
+    "lon": 80.2651450
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666758423,
+  "center": {
+    "lat": 13.1084059,
+    "lon": 80.1907997
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666758424,
+  "center": {
+    "lat": 13.1068447,
+    "lon": 80.1892600
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666765037,
+  "center": {
+    "lat": 12.9452065,
+    "lon": 80.2149659
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666765038,
+  "center": {
+    "lat": 12.9468805,
+    "lon": 80.2140121
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666765040,
+  "center": {
+    "lat": 12.9450261,
+    "lon": 80.2134377
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 666765730,
+  "center": {
+    "lat": 12.9459928,
+    "lon": 80.2140335
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 675826935,
+  "center": {
+    "lat": 13.0518218,
+    "lon": 80.2440731
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 677255694,
+  "center": {
+    "lat": 12.9846103,
+    "lon": 80.2606385
+  },
+  "tags": {
+    "name": "temple pond",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 682046324,
+  "center": {
+    "lat": 13.0875770,
+    "lon": 80.2142743
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Tower park pond",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 685182151,
+  "center": {
+    "lat": 12.8971247,
+    "lon": 80.1133154
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 685182549,
+  "center": {
+    "lat": 12.9080255,
+    "lon": 80.1091785
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 733490385,
+  "center": {
+    "lat": 12.9055373,
+    "lon": 80.2200780
+  },
+  "tags": {
+    "name": "Wipro CDC 5 Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 733530086,
+  "center": {
+    "lat": 12.9051640,
+    "lon": 80.2218312
+  },
+  "tags": {
+    "name": "Wipro CDC 5 Pond near Learning Centre",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 733530089,
+  "center": {
+    "lat": 12.9085577,
+    "lon": 80.2256832
+  },
+  "tags": {
+    "name": "Mini pond with artificial waterfall",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 740146567,
+  "center": {
+    "lat": 12.9608006,
+    "lon": 80.0534323
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 740151030,
+  "center": {
+    "lat": 12.9613190,
+    "lon": 80.0531701
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 740151031,
+  "center": {
+    "lat": 12.9602594,
+    "lon": 80.0532836
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 754069136,
+  "center": {
+    "lat": 12.9190430,
+    "lon": 80.1834219
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 813634949,
+  "center": {
+    "lat": 13.0942274,
+    "lon": 80.1236585
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 820175629,
+  "center": {
+    "lat": 12.9670822,
+    "lon": 80.2359143
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 834887501,
+  "center": {
+    "lat": 13.1244063,
+    "lon": 80.1593474
+  },
+  "tags": {
+    "area": "yes",
+    "intermittent": "yes",
+    "leisure": "park",
+    "name": "Thangal Park",
+    "operator": "Greater Chennai Corporation",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 834888383,
+  "center": {
+    "lat": 13.1212069,
+    "lon": 80.1621201
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 836835728,
+  "center": {
+    "lat": 13.0984485,
+    "lon": 80.0585120
+  },
+  "tags": {
+    "name": "Thandurai Pond Lake",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 840519180,
+  "center": {
+    "lat": 13.1190095,
+    "lon": 80.1617729
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 840880636,
+  "center": {
+    "lat": 13.1604667,
+    "lon": 80.2706854
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880637,
+  "center": {
+    "lat": 13.1723738,
+    "lon": 80.2765356
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880638,
+  "center": {
+    "lat": 13.1757443,
+    "lon": 80.2809395
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880639,
+  "center": {
+    "lat": 13.1754526,
+    "lon": 80.2806717
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880646,
+  "center": {
+    "lat": 13.1770326,
+    "lon": 80.2810147
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880647,
+  "center": {
+    "lat": 13.1771398,
+    "lon": 80.2803925
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880648,
+  "center": {
+    "lat": 13.1770929,
+    "lon": 80.2806633
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880649,
+  "center": {
+    "lat": 13.1718971,
+    "lon": 80.2700229
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 840880650,
+  "center": {
+    "lat": 13.1719098,
+    "lon": 80.2695127
+  },
+  "tags": {
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 843255609,
+  "center": {
+    "lat": 13.0401505,
+    "lon": 80.0478880
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 843608975,
+  "center": {
+    "lat": 13.1148677,
+    "lon": 80.1644407
+  },
+  "tags": {
+    "natural": "water",
+    "water": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 847263340,
+  "center": {
+    "lat": 12.9609775,
+    "lon": 80.2134408
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 856305213,
+  "center": {
+    "lat": 12.9557406,
+    "lon": 80.1288958
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 864059072,
+  "center": {
+    "lat": 12.9556174,
+    "lon": 80.1779449
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 864059073,
+  "center": {
+    "lat": 12.9640622,
+    "lon": 80.1809784
+  },
+  "tags": {
+    "name": "Moovarasampettai Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 864059074,
+  "center": {
+    "lat": 12.9603990,
+    "lon": 80.1791945
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 864059075,
+  "center": {
+    "lat": 12.9597675,
+    "lon": 80.1789965
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 876012418,
+  "center": {
+    "lat": 12.9580180,
+    "lon": 80.2336328
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012419,
+  "center": {
+    "lat": 12.9576153,
+    "lon": 80.2335792
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012420,
+  "center": {
+    "lat": 12.9565894,
+    "lon": 80.2328972
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012421,
+  "center": {
+    "lat": 12.9565728,
+    "lon": 80.2338163
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012422,
+  "center": {
+    "lat": 12.9561353,
+    "lon": 80.2337729
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012423,
+  "center": {
+    "lat": 12.9574785,
+    "lon": 80.2345920
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012424,
+  "center": {
+    "lat": 12.9579138,
+    "lon": 80.2346412
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012427,
+  "center": {
+    "lat": 12.9563549,
+    "lon": 80.2347808
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012428,
+  "center": {
+    "lat": 12.9559886,
+    "lon": 80.2347336
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 876012429,
+  "center": {
+    "lat": 12.9555849,
+    "lon": 80.2346929
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 931667168,
+  "center": {
+    "lat": 13.1544829,
+    "lon": 80.2257973
+  },
+  "tags": {
+    "name": "Omakulam",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 932267465,
+  "center": {
+    "lat": 12.9694554,
+    "lon": 80.1857224
+  },
+  "tags": {
+    "name": "Gangaiamman Temple Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 964595234,
+  "center": {
+    "lat": 12.9929461,
+    "lon": 80.1502800
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 964595243,
+  "center": {
+    "lat": 12.9926620,
+    "lon": 80.1482806
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 964595265,
+  "center": {
+    "lat": 12.9906487,
+    "lon": 80.1486293
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 964595279,
+  "center": {
+    "lat": 12.9897538,
+    "lon": 80.1470183
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1022416288,
+  "center": {
+    "lat": 12.9045790,
+    "lon": 80.1867834
+  },
+  "tags": {
+    "name": "Sirugulam",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1051234324,
+  "center": {
+    "lat": 13.2376108,
+    "lon": 80.1717306
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1051241362,
+  "center": {
+    "lat": 13.2307419,
+    "lon": 80.1675297
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060226605,
+  "center": {
+    "lat": 13.2128972,
+    "lon": 80.1673947
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060226606,
+  "center": {
+    "lat": 13.2124238,
+    "lon": 80.1674030
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060226619,
+  "center": {
+    "lat": 13.2152617,
+    "lon": 80.1658909
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060226620,
+  "center": {
+    "lat": 13.2152607,
+    "lon": 80.1657882
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060235966,
+  "center": {
+    "lat": 13.2387809,
+    "lon": 80.3124543
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060235998,
+  "center": {
+    "lat": 13.2408409,
+    "lon": 80.3075841
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060235999,
+  "center": {
+    "lat": 13.2406816,
+    "lon": 80.3074733
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1060236000,
+  "center": {
+    "lat": 13.2409284,
+    "lon": 80.3073127
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025017,
+  "center": {
+    "lat": 13.1372127,
+    "lon": 80.2608819
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025018,
+  "center": {
+    "lat": 13.1373443,
+    "lon": 80.2603491
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025019,
+  "center": {
+    "lat": 13.1377355,
+    "lon": 80.2610745
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025020,
+  "center": {
+    "lat": 13.1378893,
+    "lon": 80.2604342
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025021,
+  "center": {
+    "lat": 13.1383652,
+    "lon": 80.2612321
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025022,
+  "center": {
+    "lat": 13.1385223,
+    "lon": 80.2606004
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025023,
+  "center": {
+    "lat": 13.1391565,
+    "lon": 80.2607598
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025024,
+  "center": {
+    "lat": 13.1396064,
+    "lon": 80.2608727
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025025,
+  "center": {
+    "lat": 13.1382952,
+    "lon": 80.2617841
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025026,
+  "center": {
+    "lat": 13.1380761,
+    "lon": 80.2620859
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025028,
+  "center": {
+    "lat": 13.1384250,
+    "lon": 80.2626821
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025035,
+  "center": {
+    "lat": 13.1374010,
+    "lon": 80.2633134
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025036,
+  "center": {
+    "lat": 13.1373033,
+    "lon": 80.2638595
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025037,
+  "center": {
+    "lat": 13.1378410,
+    "lon": 80.2640096
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025038,
+  "center": {
+    "lat": 13.1379602,
+    "lon": 80.2633623
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025039,
+  "center": {
+    "lat": 13.1385933,
+    "lon": 80.2634839
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025040,
+  "center": {
+    "lat": 13.1384819,
+    "lon": 80.2641263
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025042,
+  "center": {
+    "lat": 13.1392373,
+    "lon": 80.2635597
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025043,
+  "center": {
+    "lat": 13.1396917,
+    "lon": 80.2636410
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025044,
+  "center": {
+    "lat": 13.1395952,
+    "lon": 80.2620403
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025045,
+  "center": {
+    "lat": 13.1395332,
+    "lon": 80.2623729
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025046,
+  "center": {
+    "lat": 13.1394746,
+    "lon": 80.2626985
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025047,
+  "center": {
+    "lat": 13.1394195,
+    "lon": 80.2630135
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025059,
+  "center": {
+    "lat": 13.1377530,
+    "lon": 80.2580473
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025060,
+  "center": {
+    "lat": 13.1379934,
+    "lon": 80.2571562
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025061,
+  "center": {
+    "lat": 13.1382396,
+    "lon": 80.2577328
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025066,
+  "center": {
+    "lat": 13.1384969,
+    "lon": 80.2598272
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025067,
+  "center": {
+    "lat": 13.1393185,
+    "lon": 80.2582997
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025074,
+  "center": {
+    "lat": 13.1390813,
+    "lon": 80.2597728
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025075,
+  "center": {
+    "lat": 13.1390030,
+    "lon": 80.2600961
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025076,
+  "center": {
+    "lat": 13.1400046,
+    "lon": 80.2600225
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025077,
+  "center": {
+    "lat": 13.1399237,
+    "lon": 80.2603431
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025078,
+  "center": {
+    "lat": 13.1408657,
+    "lon": 80.2615161
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025081,
+  "center": {
+    "lat": 13.1410875,
+    "lon": 80.2596338
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025085,
+  "center": {
+    "lat": 13.1409939,
+    "lon": 80.2600681
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025091,
+  "center": {
+    "lat": 13.1400947,
+    "lon": 80.2587602
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025092,
+  "center": {
+    "lat": 13.1401985,
+    "lon": 80.2583520
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025096,
+  "center": {
+    "lat": 13.1406639,
+    "lon": 80.2585050
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025097,
+  "center": {
+    "lat": 13.1405490,
+    "lon": 80.2589206
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025098,
+  "center": {
+    "lat": 13.1410205,
+    "lon": 80.2588075
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025101,
+  "center": {
+    "lat": 13.1441619,
+    "lon": 80.2597405
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025102,
+  "center": {
+    "lat": 13.1442696,
+    "lon": 80.2592626
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025103,
+  "center": {
+    "lat": 13.1427457,
+    "lon": 80.2593087
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025104,
+  "center": {
+    "lat": 13.1428373,
+    "lon": 80.2588599
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025105,
+  "center": {
+    "lat": 13.1424895,
+    "lon": 80.2590262
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025106,
+  "center": {
+    "lat": 13.1431805,
+    "lon": 80.2594060
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025107,
+  "center": {
+    "lat": 13.1432746,
+    "lon": 80.2589596
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025111,
+  "center": {
+    "lat": 13.1427777,
+    "lon": 80.2596045
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025112,
+  "center": {
+    "lat": 13.1430302,
+    "lon": 80.2596652
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025116,
+  "center": {
+    "lat": 13.1429551,
+    "lon": 80.2601120
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025117,
+  "center": {
+    "lat": 13.1432372,
+    "lon": 80.2601737
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025118,
+  "center": {
+    "lat": 13.1431361,
+    "lon": 80.2607170
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025124,
+  "center": {
+    "lat": 13.1443277,
+    "lon": 80.2606171
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025132,
+  "center": {
+    "lat": 13.1478311,
+    "lon": 80.2607426
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025133,
+  "center": {
+    "lat": 13.1474396,
+    "lon": 80.2600330
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025134,
+  "center": {
+    "lat": 13.1480106,
+    "lon": 80.2600658
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025135,
+  "center": {
+    "lat": 13.1480381,
+    "lon": 80.2595575
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025136,
+  "center": {
+    "lat": 13.1483476,
+    "lon": 80.2592195
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025139,
+  "center": {
+    "lat": 13.1478356,
+    "lon": 80.2613525
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1062025140,
+  "center": {
+    "lat": 13.1478021,
+    "lon": 80.2619490
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1066019828,
+  "center": {
+    "lat": 13.0804592,
+    "lon": 80.2750767
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1066019829,
+  "center": {
+    "lat": 13.0818351,
+    "lon": 80.2749198
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1074547146,
+  "center": {
+    "lat": 13.1143866,
+    "lon": 80.2716133
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1075635932,
+  "center": {
+    "lat": 13.2076311,
+    "lon": 80.1632183
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1080599120,
+  "center": {
+    "lat": 13.0625375,
+    "lon": 80.2813163
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1124797343,
+  "center": {
+    "lat": 13.0732884,
+    "lon": 80.2779784
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798108,
+  "center": {
+    "lat": 12.9618888,
+    "lon": 80.2180522
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798109,
+  "center": {
+    "lat": 12.9514086,
+    "lon": 80.2168429
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798110,
+  "center": {
+    "lat": 12.9493645,
+    "lon": 80.2120847
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798111,
+  "center": {
+    "lat": 12.9605533,
+    "lon": 80.2160148
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798112,
+  "center": {
+    "lat": 12.9596022,
+    "lon": 80.2212786
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798113,
+  "center": {
+    "lat": 12.9646783,
+    "lon": 80.2300460
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798114,
+  "center": {
+    "lat": 12.9517217,
+    "lon": 80.2318652
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1124798115,
+  "center": {
+    "lat": 12.9530788,
+    "lon": 80.2315828
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1127503333,
+  "center": {
+    "lat": 13.0673860,
+    "lon": 80.2824390
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lock"
+  }
+},
+{
+  "type": "way",
+  "id": 1127503338,
+  "center": {
+    "lat": 13.0678233,
+    "lon": 80.2825312
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1128384521,
+  "center": {
+    "lat": 13.0074312,
+    "lon": 80.2175468
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1131700757,
+  "center": {
+    "lat": 13.0712672,
+    "lon": 80.2829093
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1131700807,
+  "center": {
+    "lat": 13.0712591,
+    "lon": 80.2819254
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1132419633,
+  "center": {
+    "lat": 13.0724582,
+    "lon": 80.2816560
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1132419638,
+  "center": {
+    "lat": 13.0744336,
+    "lon": 80.2813205
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1137567398,
+  "center": {
+    "lat": 12.9025784,
+    "lon": 80.1694313
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1137581556,
+  "center": {
+    "lat": 13.0645515,
+    "lon": 80.2842508
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1137581564,
+  "center": {
+    "lat": 13.0644140,
+    "lon": 80.2848000
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1154913166,
+  "center": {
+    "lat": 13.1598070,
+    "lon": 80.2824105
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923347,
+  "center": {
+    "lat": 13.1614455,
+    "lon": 80.2764796
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923348,
+  "center": {
+    "lat": 13.1614773,
+    "lon": 80.2766276
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923367,
+  "center": {
+    "lat": 13.1584455,
+    "lon": 80.2838273
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923372,
+  "center": {
+    "lat": 13.1572417,
+    "lon": 80.2834841
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923373,
+  "center": {
+    "lat": 13.1572398,
+    "lon": 80.2837493
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923374,
+  "center": {
+    "lat": 13.1575905,
+    "lon": 80.2839796
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923375,
+  "center": {
+    "lat": 13.1578391,
+    "lon": 80.2838929
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923376,
+  "center": {
+    "lat": 13.1579642,
+    "lon": 80.2840480
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1154923377,
+  "center": {
+    "lat": 13.1581284,
+    "lon": 80.2840775
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1159363407,
+  "center": {
+    "lat": 13.1667224,
+    "lon": 80.0612127
+  },
+  "tags": {
+    "name": "Vellacheri Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624836,
+  "center": {
+    "lat": 13.0654643,
+    "lon": 80.2010707
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624837,
+  "center": {
+    "lat": 13.0649664,
+    "lon": 80.2017053
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624838,
+  "center": {
+    "lat": 13.0651145,
+    "lon": 80.2014236
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624839,
+  "center": {
+    "lat": 13.0653440,
+    "lon": 80.2018326
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624850,
+  "center": {
+    "lat": 13.0641744,
+    "lon": 80.2014042
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624853,
+  "center": {
+    "lat": 13.0637237,
+    "lon": 80.2012096
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624854,
+  "center": {
+    "lat": 13.0635697,
+    "lon": 80.2007774
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624855,
+  "center": {
+    "lat": 13.0648104,
+    "lon": 80.2011427
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624856,
+  "center": {
+    "lat": 13.0644822,
+    "lon": 80.2009838
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624857,
+  "center": {
+    "lat": 13.0646700,
+    "lon": 80.2006229
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624858,
+  "center": {
+    "lat": 13.0647943,
+    "lon": 80.2002663
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624859,
+  "center": {
+    "lat": 13.0642314,
+    "lon": 80.2003175
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624860,
+  "center": {
+    "lat": 13.0636876,
+    "lon": 80.2002073
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624861,
+  "center": {
+    "lat": 13.0639208,
+    "lon": 80.1997955
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624864,
+  "center": {
+    "lat": 13.0650343,
+    "lon": 80.2007218
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624865,
+  "center": {
+    "lat": 13.0651412,
+    "lon": 80.2004378
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624866,
+  "center": {
+    "lat": 13.0647419,
+    "lon": 80.1996817
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624867,
+  "center": {
+    "lat": 13.0648872,
+    "lon": 80.1993571
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624868,
+  "center": {
+    "lat": 13.0644072,
+    "lon": 80.1991101
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624869,
+  "center": {
+    "lat": 13.0651096,
+    "lon": 80.1989283
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624870,
+  "center": {
+    "lat": 13.0646230,
+    "lon": 80.1986776
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624873,
+  "center": {
+    "lat": 13.0642986,
+    "lon": 80.1994473
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624874,
+  "center": {
+    "lat": 13.0641349,
+    "lon": 80.1985434
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624884,
+  "center": {
+    "lat": 13.0675058,
+    "lon": 80.1999110
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624885,
+  "center": {
+    "lat": 13.0675806,
+    "lon": 80.2008943
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624886,
+  "center": {
+    "lat": 13.0677898,
+    "lon": 80.2004076
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624887,
+  "center": {
+    "lat": 13.0673553,
+    "lon": 80.2002316
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624888,
+  "center": {
+    "lat": 13.0671546,
+    "lon": 80.2006775
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624889,
+  "center": {
+    "lat": 13.0666666,
+    "lon": 80.1999862
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624892,
+  "center": {
+    "lat": 13.0660811,
+    "lon": 80.1993854
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624893,
+  "center": {
+    "lat": 13.0659477,
+    "lon": 80.1996963
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624894,
+  "center": {
+    "lat": 13.0658144,
+    "lon": 80.2000075
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624896,
+  "center": {
+    "lat": 13.0667551,
+    "lon": 80.2007938
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624899,
+  "center": {
+    "lat": 13.0685928,
+    "lon": 80.2013331
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624901,
+  "center": {
+    "lat": 13.0682486,
+    "lon": 80.2011366
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624902,
+  "center": {
+    "lat": 13.0684173,
+    "lon": 80.2007651
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624904,
+  "center": {
+    "lat": 13.0680431,
+    "lon": 80.2009525
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1172624905,
+  "center": {
+    "lat": 13.0679611,
+    "lon": 80.2010733
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1188056507,
+  "center": {
+    "lat": 13.1044981,
+    "lon": 80.1967084
+  },
+  "tags": {
+    "name": "Athi Villivakkam Eri",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1202024801,
+  "center": {
+    "lat": 13.1204838,
+    "lon": 80.2722787
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1202024807,
+  "center": {
+    "lat": 13.1019881,
+    "lon": 80.2613907
+  },
+  "tags": {
+    "natural": "water",
+    "water": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1202245454,
+  "center": {
+    "lat": 13.1641058,
+    "lon": 80.2083286
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1232617265,
+  "center": {
+    "lat": 12.8529547,
+    "lon": 80.2382880
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1233330604,
+  "center": {
+    "lat": 12.8901500,
+    "lon": 80.2393357
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1235139133,
+  "center": {
+    "lat": 13.1361933,
+    "lon": 80.1331604
+  },
+  "tags": {
+    "name": "Masilamaneeswarar Temple Tank",
+    "name:ta": "மாசிலாமணீஸ்வரர் கோயில் குளம்",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1235139446,
+  "center": {
+    "lat": 13.1319554,
+    "lon": 80.1305592
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1235139518,
+  "center": {
+    "lat": 13.1229036,
+    "lon": 80.1300999
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160012,
+  "center": {
+    "lat": 13.0569378,
+    "lon": 80.0843528
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Poonamallee Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160013,
+  "center": {
+    "lat": 13.0637958,
+    "lon": 80.0789869
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160014,
+  "center": {
+    "lat": 13.0655631,
+    "lon": 80.0715678
+  },
+  "tags": {
+    "name": "Kollappancheri Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160015,
+  "center": {
+    "lat": 13.0681003,
+    "lon": 80.0745353
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160016,
+  "center": {
+    "lat": 13.0671745,
+    "lon": 80.0741620
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160017,
+  "center": {
+    "lat": 13.0692910,
+    "lon": 80.0731777
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160018,
+  "center": {
+    "lat": 13.0612532,
+    "lon": 80.0979117
+  },
+  "tags": {
+    "name": "Parivakkam Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1236160019,
+  "center": {
+    "lat": 13.0623948,
+    "lon": 80.0979856
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1236765219,
+  "center": {
+    "lat": 12.9960273,
+    "lon": 80.0903170
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1237215477,
+  "center": {
+    "lat": 12.8890786,
+    "lon": 80.2442569
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1237337316,
+  "center": {
+    "lat": 13.0150954,
+    "lon": 80.2346251
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1237405953,
+  "center": {
+    "lat": 12.9862074,
+    "lon": 80.1354167
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1237405956,
+  "center": {
+    "lat": 12.9872865,
+    "lon": 80.1414212
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1237456198,
+  "center": {
+    "lat": 13.0766706,
+    "lon": 80.1325925
+  },
+  "tags": {
+    "name": "Ayanambakkam Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1237671544,
+  "center": {
+    "lat": 13.1091948,
+    "lon": 80.1907781
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1237780636,
+  "center": {
+    "lat": 13.1163861,
+    "lon": 80.3013156
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1244062681,
+  "center": {
+    "lat": 13.1005913,
+    "lon": 80.2063563
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1249435250,
+  "center": {
+    "lat": 13.0326053,
+    "lon": 80.1829455
+  },
+  "tags": {
+    "name": "Ramapuram Eri",
+    "name:ta": "இராமாபுரம் ஏரி",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1264620569,
+  "center": {
+    "lat": 13.0972280,
+    "lon": 80.2618736
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1268945378,
+  "center": {
+    "lat": 13.0378906,
+    "lon": 80.1765266
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1270849333,
+  "center": {
+    "lat": 12.9575717,
+    "lon": 80.1987616
+  },
+  "tags": {
+    "name": "Nayakkar Kuttai",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1289064292,
+  "center": {
+    "lat": 13.1507567,
+    "lon": 80.0772736
+  },
+  "tags": {
+    "name": "CRPF Nagar lake park",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1289065268,
+  "center": {
+    "lat": 13.1518878,
+    "lon": 80.0770774
+  },
+  "tags": {
+    "name": "CRPF Nagar lake 2",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1289065315,
+  "center": {
+    "lat": 13.1535972,
+    "lon": 80.0753301
+  },
+  "tags": {
+    "name": "CRPF Nagar lake 3",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1293433222,
+  "center": {
+    "lat": 13.1417284,
+    "lon": 80.1901643
+  },
+  "tags": {
+    "name": "Puthagaram Thangal",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1306698312,
+  "center": {
+    "lat": 13.2158576,
+    "lon": 80.0975227
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1306698322,
+  "center": {
+    "lat": 13.2173687,
+    "lon": 80.0983494
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1306967685,
+  "center": {
+    "lat": 13.1192391,
+    "lon": 80.1993122
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1318082870,
+  "center": {
+    "lat": 13.2194597,
+    "lon": 80.2512398
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1318241202,
+  "center": {
+    "lat": 13.1332227,
+    "lon": 80.1913000
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1318749868,
+  "center": {
+    "lat": 13.1337119,
+    "lon": 80.1794732
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1321929235,
+  "center": {
+    "lat": 13.0498794,
+    "lon": 80.2537670
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1321929236,
+  "center": {
+    "lat": 13.0496739,
+    "lon": 80.2546607
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560972,
+  "center": {
+    "lat": 13.0559648,
+    "lon": 80.0654215
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560973,
+  "center": {
+    "lat": 13.0561433,
+    "lon": 80.0708667
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560974,
+  "center": {
+    "lat": 12.9511679,
+    "lon": 80.0781513
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560975,
+  "center": {
+    "lat": 12.9498892,
+    "lon": 80.0768785
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560976,
+  "center": {
+    "lat": 12.9522680,
+    "lon": 80.0749348
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560977,
+  "center": {
+    "lat": 12.9522137,
+    "lon": 80.0755968
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560978,
+  "center": {
+    "lat": 12.9521350,
+    "lon": 80.0743409
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560979,
+  "center": {
+    "lat": 12.9516745,
+    "lon": 80.0756170
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560980,
+  "center": {
+    "lat": 12.9517336,
+    "lon": 80.0762304
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560981,
+  "center": {
+    "lat": 12.9517336,
+    "lon": 80.0751520
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560982,
+  "center": {
+    "lat": 12.9512706,
+    "lon": 80.0759581
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560983,
+  "center": {
+    "lat": 12.9529082,
+    "lon": 80.0754326
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560984,
+  "center": {
+    "lat": 12.9531901,
+    "lon": 80.0754764
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560985,
+  "center": {
+    "lat": 12.9532678,
+    "lon": 80.0763447
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560986,
+  "center": {
+    "lat": 12.9543968,
+    "lon": 80.0773406
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560987,
+  "center": {
+    "lat": 12.9543623,
+    "lon": 80.0783594
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560988,
+  "center": {
+    "lat": 12.9531883,
+    "lon": 80.0776251
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560989,
+  "center": {
+    "lat": 12.9540628,
+    "lon": 80.0764620
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560990,
+  "center": {
+    "lat": 12.9541256,
+    "lon": 80.0756973
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344560991,
+  "center": {
+    "lat": 12.9553618,
+    "lon": 80.0762011
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1344561256,
+  "center": {
+    "lat": 13.1764686,
+    "lon": 80.0498827
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1344561377,
+  "center": {
+    "lat": 12.9572581,
+    "lon": 80.0650009
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1344685069,
+  "center": {
+    "lat": 13.2034291,
+    "lon": 80.2341011
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1360153776,
+  "center": {
+    "lat": 13.1483259,
+    "lon": 80.2427770
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1360153777,
+  "center": {
+    "lat": 13.1500147,
+    "lon": 80.2429991
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1360153778,
+  "center": {
+    "lat": 13.1484151,
+    "lon": 80.2430586
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1364549854,
+  "center": {
+    "lat": 12.9962045,
+    "lon": 80.2465986
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1373636274,
+  "center": {
+    "lat": 12.9531929,
+    "lon": 80.2342714
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1374351608,
+  "center": {
+    "lat": 12.9452045,
+    "lon": 80.2474988
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1383489973,
+  "center": {
+    "lat": 13.0265591,
+    "lon": 80.1324254
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1390445059,
+  "center": {
+    "lat": 13.0875088,
+    "lon": 80.1763420
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1391093783,
+  "center": {
+    "lat": 13.1089200,
+    "lon": 80.2757922
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1408255862,
+  "center": {
+    "lat": 13.2264487,
+    "lon": 80.3046197
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1408255876,
+  "center": {
+    "lat": 13.2187879,
+    "lon": 80.3010824
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1408255877,
+  "center": {
+    "lat": 13.2282787,
+    "lon": 80.3017114
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1408255915,
+  "center": {
+    "lat": 13.2249471,
+    "lon": 80.2993035
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1418928206,
+  "center": {
+    "lat": 13.0419281,
+    "lon": 80.1457269
+  },
+  "tags": {
+    "name": "Chettiyar Agaram Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1421179225,
+  "center": {
+    "lat": 13.1860253,
+    "lon": 80.1913054
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531921,
+  "center": {
+    "lat": 13.1025660,
+    "lon": 80.1825946
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1428328070,
+  "center": {
+    "lat": 13.0485224,
+    "lon": 80.1415746
+  },
+  "tags": {
+    "name": "Krishna temple pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1459226724,
+  "center": {
+    "lat": 12.9965432,
+    "lon": 80.2403227
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251535,
+  "center": {
+    "lat": 13.0061372,
+    "lon": 80.2174464
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251536,
+  "center": {
+    "lat": 13.0041506,
+    "lon": 80.2180781
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251537,
+  "center": {
+    "lat": 13.0025317,
+    "lon": 80.2149252
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251538,
+  "center": {
+    "lat": 12.9989042,
+    "lon": 80.2249221
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251539,
+  "center": {
+    "lat": 13.0038791,
+    "lon": 80.2293787
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1459251545,
+  "center": {
+    "lat": 13.0068538,
+    "lon": 80.2307853
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1474984804,
+  "center": {
+    "lat": 12.9174898,
+    "lon": 80.2241396
+  },
+  "tags": {
+    "name": "Elcot Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1513462688,
+  "center": {
+    "lat": 13.0268570,
+    "lon": 80.0458934
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1513462689,
+  "center": {
+    "lat": 13.0270722,
+    "lon": 80.0468602
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1513462690,
+  "center": {
+    "lat": 13.0267401,
+    "lon": 80.0467181
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1513463506,
+  "center": {
+    "lat": 13.1234627,
+    "lon": 80.0852829
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1513464198,
+  "center": {
+    "lat": 13.1891685,
+    "lon": 80.0915880
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1534298017,
+  "center": {
+    "lat": 13.1398865,
+    "lon": 80.1831555
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1534298018,
+  "center": {
+    "lat": 13.1346291,
+    "lon": 80.1836796
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1535900597,
+  "center": {
+    "lat": 13.1358956,
+    "lon": 80.0443987
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1540265526,
+  "center": {
+    "lat": 13.1220152,
+    "lon": 80.1190768
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1540268687,
+  "center": {
+    "lat": 13.1294116,
+    "lon": 80.1270236
+  },
+  "tags": {
+    "name": "Vaishnavi Temple Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1540720679,
+  "center": {
+    "lat": 13.1255654,
+    "lon": 80.0878499
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1540720680,
+  "center": {
+    "lat": 13.1243179,
+    "lon": 80.0842890
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1540976879,
+  "center": {
+    "lat": 13.1508826,
+    "lon": 80.2424970
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1543286693,
+  "center": {
+    "lat": 13.0027468,
+    "lon": 80.2179711
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1544042990,
+  "center": {
+    "lat": 12.9273011,
+    "lon": 80.2506232
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658240,
+  "center": {
+    "lat": 12.9573599,
+    "lon": 80.2311888
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658241,
+  "center": {
+    "lat": 12.9574068,
+    "lon": 80.2315428
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658242,
+  "center": {
+    "lat": 12.9570839,
+    "lon": 80.2308057
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658243,
+  "center": {
+    "lat": 12.9568581,
+    "lon": 80.2309013
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658245,
+  "center": {
+    "lat": 12.9578133,
+    "lon": 80.2355974
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1545658246,
+  "center": {
+    "lat": 12.9574795,
+    "lon": 80.2320451
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1548870918,
+  "center": {
+    "lat": 12.9212619,
+    "lon": 80.1491448
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1551717158,
+  "center": {
+    "lat": 13.0538314,
+    "lon": 80.2778933
+  },
+  "tags": {
+    "alt_name": "Kairavini Pushkarani",
+    "name": "Parthasarathy Temple Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1552622051,
+  "center": {
+    "lat": 13.0414604,
+    "lon": 80.1781295
+  },
+  "tags": {
+    "name": "Shiva Temple Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1553299857,
+  "center": {
+    "lat": 13.1230828,
+    "lon": 80.1673222
+  },
+  "tags": {
+    "name": "Menambedu lake",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1558574782,
+  "center": {
+    "lat": 13.1008190,
+    "lon": 80.1525604
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1558574796,
+  "center": {
+    "lat": 13.0825606,
+    "lon": 80.1487874
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1569206464,
+  "center": {
+    "lat": 13.1293850,
+    "lon": 80.0425947
+  },
+  "tags": {
+    "name": "Nadukuthagai Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1569519354,
+  "center": {
+    "lat": 12.9337678,
+    "lon": 80.1968592
+  },
+  "tags": {
+    "name": "Pallikaranai Anai Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 27943,
+  "center": {
+    "lat": 13.0151378,
+    "lon": 80.2204631
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2336606,
+  "center": {
+    "lat": 13.1112371,
+    "lon": 80.2685196
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 2336642,
+  "center": {
+    "lat": 13.2299987,
+    "lon": 80.2623244
+  },
+  "tags": {
+    "name": "Ennore Creek",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river",
+    "wikidata": "Q5379239",
+    "wikipedia": "en:Ennore Creek"
+  }
+},
+{
+  "type": "relation",
+  "id": 6201190,
+  "center": {
+    "lat": 12.9443549,
+    "lon": 80.1892881
+  },
+  "tags": {
+    "name": "Kovilambakkam Lake",
+    "name:ta": "கோவிலம்பாக்கம் ஏரி",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 9149085,
+  "center": {
+    "lat": 13.0752302,
+    "lon": 80.2424894
+  },
+  "tags": {
+    "name": "Chetpet Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q5094189",
+    "wikipedia": "en:Chetput Lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 11180365,
+  "center": {
+    "lat": 13.1065080,
+    "lon": 80.1045946
+  },
+  "tags": {
+    "alt_name": "Paruthipattu Lake",
+    "name": "Avadi Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q60775679",
+    "wikipedia": "en:Paruthipattu Lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 11915438,
+  "center": {
+    "lat": 12.9460910,
+    "lon": 80.2021922
+  },
+  "tags": {
+    "name": "Narayanapuram Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 12669711,
+  "center": {
+    "lat": 13.0709012,
+    "lon": 80.2342085
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 13620966,
+  "center": {
+    "lat": 13.2426504,
+    "lon": 80.0337890
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 13671410,
+  "center": {
+    "lat": 12.9502418,
+    "lon": 80.1781994
+  },
+  "tags": {
+    "name": "Keelkatalai Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 14312113,
+  "center": {
+    "lat": 12.9144865,
+    "lon": 80.0757354
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 14321157,
+  "center": {
+    "lat": 13.1268934,
+    "lon": 80.0528404
+  },
+  "tags": {
+    "name": "Chelliamman Temple Pond",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 16916505,
+  "center": {
+    "lat": 12.9590443,
+    "lon": 80.1515170
+  },
+  "tags": {
+    "alt_name": "Periya Aeri",
+    "name": "Pallavaram Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 17473164,
+  "center": {
+    "lat": 13.1152223,
+    "lon": 80.0874148
+  },
+  "tags": {
+    "name": "Vilinjiyambakkam Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 17923297,
+  "center": {
+    "lat": 13.2165015,
+    "lon": 80.0988818
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 17972561,
+  "center": {
+    "lat": 12.9094081,
+    "lon": 80.1654183
+  },
+  "tags": {
+    "name": "Madambakkam Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 19273821,
+  "center": {
+    "lat": 13.2271841,
+    "lon": 80.3017058
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19969911,
+  "center": {
+    "lat": 12.9965908,
+    "lon": 80.2402560
+  },
+  "tags": {
+    "name": "IIT Lake",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 19970187,
+  "center": {
+    "lat": 13.0064561,
+    "lon": 80.2160832
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

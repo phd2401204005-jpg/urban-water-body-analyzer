@@ -37,8 +37,9 @@ def create_app(config_object=Config) -> Flask:
     from app.api.data import bp as data_bp
     from app.api.downloads import bp as dl_bp
     from app.api.meta import bp as meta_bp
+    from app.api.reports import bp as reports_bp
 
-    for bp in (meta_bp, auth_bp, data_bp, dl_bp, admin_bp):
+    for bp in (meta_bp, auth_bp, data_bp, dl_bp, admin_bp, reports_bp):
         app.register_blueprint(bp, url_prefix="/api")
 
     from app.cli import register_cli

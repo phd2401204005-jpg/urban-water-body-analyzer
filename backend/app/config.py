@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import sys
 from datetime import timedelta
 from pathlib import Path
 
@@ -36,6 +37,14 @@ class Config:
     RELEASE_VERSION = os.environ.get("RELEASE_VERSION", "v1.0")
     STORAGE_DIR = _path("STORAGE_DIR", "./storage")
     PARAMETERS_FILE = _path("PARAMETERS_FILE", "../shared/parameters.json")
+
+    # City reports (Word): built by reports/generate_city.py in a separate process
+    REPORTS_DIR = _path("REPORTS_DIR", "./storage/reports")
+    REPORTS_SCRIPT = _path("REPORTS_SCRIPT", "../reports/generate_city.py")
+    REPORTS_PYTHON = os.environ.get("REPORTS_PYTHON", sys.executable)
+    REPORTS_CACHE_DIR = _path("REPORTS_CACHE_DIR", "../reports/cache")
+    REPORTS_ROLE = os.environ.get("REPORTS_ROLE", "iit").strip().lower()   # general, iit or admin
+    REPORTS_TIMEOUT_S = int(os.environ.get("REPORTS_TIMEOUT_S", str(6 * 3600)))
 
     TITILER_PUBLIC_URL = os.environ.get("TITILER_PUBLIC_URL", "/titiler").rstrip("/")
     TITILER_DATA_ROOT = os.environ.get("TITILER_DATA_ROOT", "/data/processed").rstrip("/")

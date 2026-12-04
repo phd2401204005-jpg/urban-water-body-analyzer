@@ -46,3 +46,8 @@ deploy/
 data/raw/
 docker-compose.yml
 netlify.toml
+
+# reports: code, template and name caches go to Render; built reports and map tiles stay here
+reports/Indore/
+reports/cache/tiles/
+/*.docx

@@ -30,6 +30,7 @@ uwba/
   pipeline/                   python -m wbpipe ...
   backend/                    flask --app wsgi ...
   frontend/                   npm run dev
+  reports/                    Word reports of a city: python reports/generate_city.py --city indore --out <folder>
   docker-compose.yml          TiTiler (optional, map pixel layers)
   deploy/                     Nginx and systemd examples
   docs/                       SETUP, PIPELINE, API, DEPLOYMENT
@@ -66,7 +67,7 @@ cd ../frontend && npm install && npm run dev         # http://localhost:5173
 |---|---|
 | Visitor (not signed in) | Home, Cities list, Methods, About, see the download catalog |
 | Any Google account | Maps, charts, rankings, search (when `REQUIRE_LOGIN_TO_VIEW=true`) |
-| Verified email on `IIT_DOMAINS` | Everything above + all release files + custom exports |
+| Verified email on `IIT_DOMAINS` | Everything above + all release files + custom exports + city Word reports (Reports page) |
 | Admin | Users, roles, access requests, download log, rename / add water bodies |
 
 All checks are done in Flask. Hiding a button in React is only for convenience.

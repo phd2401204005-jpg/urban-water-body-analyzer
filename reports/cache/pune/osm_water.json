@@ -1,0 +1,3018 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T04:06:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 22824920,
+  "center": {
+    "lat": 18.4162914,
+    "lon": 73.7224810
+  },
+  "tags": {
+    "alt_name": "Lake Fife",
+    "name": "Khadakwasla Reservoir",
+    "name:mr": "खडकवासला जलाशय",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 28217633,
+  "center": {
+    "lat": 18.5848095,
+    "lon": 73.9014113
+  },
+  "tags": {
+    "name": "Suicide Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 53273788,
+  "center": {
+    "lat": 18.5293373,
+    "lon": 73.8419378
+  },
+  "tags": {
+    "name": "Lakaki Talav",
+    "name:mr": "लकाकी तलाव",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 54937943,
+  "center": {
+    "lat": 18.4536001,
+    "lon": 73.8616240
+  },
+  "tags": {
+    "intermittent": "no",
+    "leisure": "park",
+    "name": "Katraj Lake",
+    "name:mr": "कात्रज तलाव",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 54938001,
+  "center": {
+    "lat": 18.4361154,
+    "lon": 73.8423029
+  },
+  "tags": {
+    "alt_name": "Ambegaon Lake",
+    "alt_name:en": "Ambegaon Lake",
+    "alt_name:mr": "आंबेगाव तलाव",
+    "name": "Jambhulwadi Lake",
+    "name:mr": "जांभुळवाडी तलाव",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 61717203,
+  "center": {
+    "lat": 18.5214121,
+    "lon": 73.8479990
+  },
+  "tags": {
+    "access": "permissive",
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 91690071,
+  "center": {
+    "lat": 18.4953412,
+    "lon": 73.7354536
+  },
+  "tags": {
+    "name": "Manas Lake",
+    "name:mr": "मानस तलाव",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 92000607,
+  "center": {
+    "lat": 18.5463637,
+    "lon": 73.7814287
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 92000608,
+  "center": {
+    "lat": 18.5462949,
+    "lon": 73.7820089
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 121898484,
+  "center": {
+    "lat": 18.5473168,
+    "lon": 73.8683772
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 125530807,
+  "center": {
+    "lat": 18.4335898,
+    "lon": 73.9500181
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "13"
+  }
+},
+{
+  "type": "way",
+  "id": 125530814,
+  "center": {
+    "lat": 18.4286777,
+    "lon": 73.9153966
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "13"
+  }
+},
+{
+  "type": "way",
+  "id": 125530848,
+  "center": {
+    "lat": 18.4260261,
+    "lon": 73.8874125
+  },
+  "tags": {
+    "name": "Sai Angan Lake",
+    "natural": "water",
+    "source:position": "Bing Imagery",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "13"
+  }
+},
+{
+  "type": "way",
+  "id": 136893535,
+  "center": {
+    "lat": 18.5770890,
+    "lon": 73.8823460
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Vishrantwadi Lake",
+    "name:mr": "विश्रांतवाडी तलाव",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 136893577,
+  "center": {
+    "lat": 18.6071841,
+    "lon": 73.8477588
+  },
+  "tags": {
+    "name": "CME Lake",
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "16",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 193155610,
+  "center": {
+    "lat": 18.5024927,
+    "lon": 73.9062553
+  },
+  "tags": {
+    "boat": "private",
+    "name": "SRPF Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 206254992,
+  "center": {
+    "lat": 18.5611917,
+    "lon": 73.8678005
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206254994,
+  "center": {
+    "lat": 18.4901563,
+    "lon": 73.8294869
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206254995,
+  "center": {
+    "lat": 18.5043943,
+    "lon": 73.8378469
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206254996,
+  "center": {
+    "lat": 18.5719820,
+    "lon": 73.7852797
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206254997,
+  "center": {
+    "lat": 18.4789665,
+    "lon": 73.8168668
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206254999,
+  "center": {
+    "lat": 18.4520065,
+    "lon": 73.7707539
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255001,
+  "center": {
+    "lat": 18.5424827,
+    "lon": 73.8579474
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255002,
+  "center": {
+    "lat": 18.5416220,
+    "lon": 73.8950258
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Mula-Mutha River",
+    "name:mr": "मुळा-मुठा नदी",
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255004,
+  "center": {
+    "lat": 18.5771804,
+    "lon": 73.8437838
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255005,
+  "center": {
+    "lat": 18.5839120,
+    "lon": 73.7669376
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255006,
+  "center": {
+    "lat": 18.5172292,
+    "lon": 73.8483317
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255008,
+  "center": {
+    "lat": 18.5687809,
+    "lon": 73.8114005
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 206255009,
+  "center": {
+    "lat": 18.5347412,
+    "lon": 73.9717494
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 207872445,
+  "center": {
+    "lat": 18.5024504,
+    "lon": 73.8515227
+  },
+  "tags": {
+    "name": "Peshve Udyan Lake",
+    "name:mr": "पेशवे उद्यान तलाव",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 207899979,
+  "center": {
+    "lat": 18.5008677,
+    "lon": 73.8535840
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 210605038,
+  "center": {
+    "lat": 18.4751602,
+    "lon": 73.8543061
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 216506296,
+  "center": {
+    "lat": 18.5213852,
+    "lon": 73.8741900
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411001",
+    "addr:street:name": "Wellesly Road",
+    "name": "Macchi Garden Talav",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 217519992,
+  "center": {
+    "lat": 18.4267739,
+    "lon": 73.9809025
+  },
+  "tags": {
+    "natural": "water",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 218229460,
+  "center": {
+    "lat": 18.5024298,
+    "lon": 73.8123516
+  },
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 223515621,
+  "center": {
+    "lat": 18.4333968,
+    "lon": 73.8851208
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 224727405,
+  "center": {
+    "lat": 18.5185585,
+    "lon": 73.9350788
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 229970439,
+  "center": {
+    "lat": 18.5597972,
+    "lon": 73.8336394
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 239962334,
+  "center": {
+    "lat": 18.5739459,
+    "lon": 73.7590298
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 245762424,
+  "center": {
+    "lat": 18.5808186,
+    "lon": 73.8231968
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 246580210,
+  "center": {
+    "lat": 18.5865179,
+    "lon": 73.8275369
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 246998816,
+  "center": {
+    "lat": 18.5938314,
+    "lon": 73.8232265
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 258091786,
+  "center": {
+    "lat": 18.5860249,
+    "lon": 73.9018296
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 259729629,
+  "center": {
+    "lat": 18.6005367,
+    "lon": 73.8200561
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 259729631,
+  "center": {
+    "lat": 18.6044492,
+    "lon": 73.8173220
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 266510980,
+  "center": {
+    "lat": 18.6409705,
+    "lon": 73.9790720
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 279403665,
+  "center": {
+    "lat": 18.4912373,
+    "lon": 73.8510618
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 282054961,
+  "center": {
+    "lat": 18.5250912,
+    "lon": 73.8547494
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 282102112,
+  "center": {
+    "lat": 18.5195452,
+    "lon": 73.8683152
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 332137455,
+  "center": {
+    "lat": 18.6149354,
+    "lon": 73.7970064
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 332138443,
+  "center": {
+    "lat": 18.6226373,
+    "lon": 73.7877204
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 332138445,
+  "center": {
+    "lat": 18.6204988,
+    "lon": 73.7813463
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 332139619,
+  "center": {
+    "lat": 18.6262952,
+    "lon": 73.7719174
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 332139623,
+  "center": {
+    "lat": 18.6324477,
+    "lon": 73.7595859
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 359927980,
+  "center": {
+    "lat": 18.5385520,
+    "lon": 73.8535600
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 360671864,
+  "center": {
+    "lat": 18.4720980,
+    "lon": 73.8295781
+  },
+  "tags": {
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 360671865,
+  "center": {
+    "lat": 18.4717609,
+    "lon": 73.8300647
+  },
+  "tags": {
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 361306710,
+  "center": {
+    "lat": 18.5530392,
+    "lon": 73.9015614
+  },
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 365487753,
+  "center": {
+    "lat": 18.5036301,
+    "lon": 73.8342853
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 365487754,
+  "center": {
+    "lat": 18.5041029,
+    "lon": 73.8345219
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 365487755,
+  "center": {
+    "lat": 18.5036561,
+    "lon": 73.8345585
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 365487756,
+  "center": {
+    "lat": 18.5040496,
+    "lon": 73.8343260
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 365487757,
+  "center": {
+    "lat": 18.5039420,
+    "lon": 73.8347487
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 374439659,
+  "center": {
+    "lat": 18.5887697,
+    "lon": 73.8006673
+  },
+  "tags": {
+    "name": "Planet Millennium Swimming Pool",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 444459410,
+  "center": {
+    "lat": 18.5255916,
+    "lon": 73.7431710
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 462070468,
+  "center": {
+    "lat": 18.4829264,
+    "lon": 73.8184021
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 462070470,
+  "center": {
+    "lat": 18.4802833,
+    "lon": 73.8140609
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 462070471,
+  "center": {
+    "lat": 18.4828433,
+    "lon": 73.8206995
+  },
+  "tags": {
+    "landuse": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 462489198,
+  "center": {
+    "lat": 18.5579333,
+    "lon": 73.8988880
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 465517855,
+  "center": {
+    "lat": 18.5474322,
+    "lon": 73.9163710
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 469647651,
+  "center": {
+    "lat": 18.5159650,
+    "lon": 73.9265598
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 469810015,
+  "center": {
+    "lat": 18.5179465,
+    "lon": 73.9426556
+  },
+  "tags": {
+    "name": "amanora lake",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 470714581,
+  "center": {
+    "lat": 18.5147083,
+    "lon": 73.9308280
+  },
+  "tags": {
+    "name": "O2 zone",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 470716723,
+  "center": {
+    "lat": 18.5131436,
+    "lon": 73.9306330
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 483307725,
+  "center": {
+    "lat": 18.5540176,
+    "lon": 73.8816252
+  },
+  "tags": {
+    "golf": "lateral_water_hazard",
+    "name": "Poona Golf club Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 502438541,
+  "center": {
+    "lat": 18.6078980,
+    "lon": 73.8349192
+  },
+  "tags": {
+    "name": "International Rowing Channel",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 540969352,
+  "center": {
+    "lat": 18.5976118,
+    "lon": 73.7920905
+  },
+  "tags": {
+    "natural": "water",
+    "water": "Deepmala"
+  }
+},
+{
+  "type": "way",
+  "id": 556021036,
+  "center": {
+    "lat": 18.5466990,
+    "lon": 73.9118912
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 651687147,
+  "center": {
+    "lat": 18.6313564,
+    "lon": 73.9595883
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 653244340,
+  "center": {
+    "lat": 18.6085586,
+    "lon": 73.9072765
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 736834159,
+  "center": {
+    "lat": 18.4192424,
+    "lon": 73.9149295
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 736834161,
+  "center": {
+    "lat": 18.4240694,
+    "lon": 73.8991355
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 736834162,
+  "center": {
+    "lat": 18.4239346,
+    "lon": 73.9003639
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 736834163,
+  "center": {
+    "lat": 18.4227411,
+    "lon": 73.8997389
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 740703696,
+  "center": {
+    "lat": 18.4219454,
+    "lon": 73.9375818
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 740703697,
+  "center": {
+    "lat": 18.4218843,
+    "lon": 73.9330917
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 742761088,
+  "center": {
+    "lat": 18.5769052,
+    "lon": 73.7387954
+  },
+  "tags": {
+    "golf": "water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 742761089,
+  "center": {
+    "lat": 18.5759901,
+    "lon": 73.7416939
+  },
+  "tags": {
+    "golf": "water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 742761090,
+  "center": {
+    "lat": 18.5762337,
+    "lon": 73.7385052
+  },
+  "tags": {
+    "golf": "water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 765880777,
+  "center": {
+    "lat": 18.5203528,
+    "lon": 73.9259000
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 765880778,
+  "center": {
+    "lat": 18.5201746,
+    "lon": 73.9249080
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 772155076,
+  "center": {
+    "lat": 18.6058084,
+    "lon": 73.9408402
+  },
+  "tags": {
+    "name": "Harantale",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 772156908,
+  "center": {
+    "lat": 18.6014609,
+    "lon": 73.8819465
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 772156909,
+  "center": {
+    "lat": 18.5989752,
+    "lon": 73.8816590
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 835312062,
+  "center": {
+    "lat": 18.5415331,
+    "lon": 73.8204564
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 892480367,
+  "center": {
+    "lat": 18.5540616,
+    "lon": 73.8892734
+  },
+  "tags": {
+    "golf": "water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 892813013,
+  "center": {
+    "lat": 18.5563315,
+    "lon": 73.8861883
+  },
+  "tags": {
+    "golf": "lateral_water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 892813014,
+  "center": {
+    "lat": 18.5567424,
+    "lon": 73.8864042
+  },
+  "tags": {
+    "golf": "lateral_water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 892827540,
+  "center": {
+    "lat": 18.5578550,
+    "lon": 73.8886388
+  },
+  "tags": {
+    "golf": "lateral_water_hazard",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 934156127,
+  "center": {
+    "lat": 18.5017604,
+    "lon": 73.9238300
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 971353603,
+  "center": {
+    "lat": 18.5860905,
+    "lon": 73.8662862
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 981035036,
+  "center": {
+    "lat": 18.5404426,
+    "lon": 73.9334871
+  },
+  "tags": {
+    "natural": "water",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 994857494,
+  "center": {
+    "lat": 18.4873830,
+    "lon": 73.8121240
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1020251926,
+  "center": {
+    "lat": 18.6064650,
+    "lon": 73.8758662
+  },
+  "tags": {
+    "name": "Rainwater Harvesting",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1027364184,
+  "center": {
+    "lat": 18.4928842,
+    "lon": 73.7593114
+  },
+  "tags": {
+    "name": "CP Chondhe Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1033227567,
+  "center": {
+    "lat": 18.6058939,
+    "lon": 73.9577979
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1033227571,
+  "center": {
+    "lat": 18.6064402,
+    "lon": 73.9588055
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1033227576,
+  "center": {
+    "lat": 18.6062662,
+    "lon": 73.9578230
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1033227578,
+  "center": {
+    "lat": 18.6059350,
+    "lon": 73.9583830
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1033227579,
+  "center": {
+    "lat": 18.6069472,
+    "lon": 73.9578030
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1061593396,
+  "center": {
+    "lat": 18.4714625,
+    "lon": 73.8315398
+  },
+  "tags": {
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1061593397,
+  "center": {
+    "lat": 18.4708661,
+    "lon": 73.8313428
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1066700434,
+  "center": {
+    "lat": 18.5129728,
+    "lon": 73.9415270
+  },
+  "tags": {
+    "name": "swimming pool",
+    "natural": "water",
+    "water": "pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1096231402,
+  "center": {
+    "lat": 18.6073391,
+    "lon": 73.7429849
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1097488401,
+  "center": {
+    "lat": 18.5290944,
+    "lon": 73.8170913
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1097488402,
+  "center": {
+    "lat": 18.5297841,
+    "lon": 73.8181237
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1097488403,
+  "center": {
+    "lat": 18.5292485,
+    "lon": 73.8180745
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1111841588,
+  "center": {
+    "lat": 18.5497170,
+    "lon": 73.8298485
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Hathi Jheel",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1117304435,
+  "center": {
+    "lat": 18.5661820,
+    "lon": 73.9709122
+  },
+  "tags": {
+    "fishing": "yes",
+    "name": "AGRI POND",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308317,
+  "center": {
+    "lat": 18.5866795,
+    "lon": 73.9757882
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308318,
+  "center": {
+    "lat": 18.5869821,
+    "lon": 73.9740277
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308319,
+  "center": {
+    "lat": 18.5901720,
+    "lon": 73.9738229
+  },
+  "tags": {
+    "name": "Water Body",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308320,
+  "center": {
+    "lat": 18.5917698,
+    "lon": 73.9725596
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308321,
+  "center": {
+    "lat": 18.5924030,
+    "lon": 73.9723820
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308322,
+  "center": {
+    "lat": 18.5928854,
+    "lon": 73.9730428
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308323,
+  "center": {
+    "lat": 18.5936689,
+    "lon": 73.9737083
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308324,
+  "center": {
+    "lat": 18.5929695,
+    "lon": 73.9748221
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308325,
+  "center": {
+    "lat": 18.5947290,
+    "lon": 73.9751304
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308326,
+  "center": {
+    "lat": 18.5986112,
+    "lon": 73.9761738
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308327,
+  "center": {
+    "lat": 18.6019662,
+    "lon": 73.9762018
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308328,
+  "center": {
+    "lat": 18.6053575,
+    "lon": 73.9782958
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308329,
+  "center": {
+    "lat": 18.6084017,
+    "lon": 73.9795543
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308332,
+  "center": {
+    "lat": 18.6110501,
+    "lon": 73.9839263
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1117308339,
+  "center": {
+    "lat": 18.5883283,
+    "lon": 73.9738052
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1126616681,
+  "center": {
+    "lat": 18.5381960,
+    "lon": 73.8532924
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1126616682,
+  "center": {
+    "lat": 18.5380464,
+    "lon": 73.8535258
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1126616683,
+  "center": {
+    "lat": 18.5378517,
+    "lon": 73.8535317
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1126616684,
+  "center": {
+    "lat": 18.5378794,
+    "lon": 73.8532870
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1134544228,
+  "center": {
+    "lat": 18.5818354,
+    "lon": 73.9456643
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1134544229,
+  "center": {
+    "lat": 18.5704757,
+    "lon": 73.9446069
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1145105975,
+  "center": {
+    "lat": 18.5192276,
+    "lon": 73.8553957
+  },
+  "tags": {
+    "min_height": "0.7",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1145105976,
+  "center": {
+    "lat": 18.5195593,
+    "lon": 73.8558015
+  },
+  "tags": {
+    "min_height": "0.5",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1145105977,
+  "center": {
+    "lat": 18.5195705,
+    "lon": 73.8553352
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1145105978,
+  "center": {
+    "lat": 18.5189864,
+    "lon": 73.8556133
+  },
+  "tags": {
+    "min_height": "0.5",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1161999340,
+  "center": {
+    "lat": 18.6258422,
+    "lon": 73.8553913
+  },
+  "tags": {
+    "name": "PCMC Water Tank",
+    "natural": "water",
+    "source": "local knowledge",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1165370051,
+  "center": {
+    "lat": 18.5184897,
+    "lon": 73.7804028
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1250688610,
+  "center": {
+    "lat": 18.6163395,
+    "lon": 73.7786778
+  },
+  "tags": {
+    "name": "Swimming Pool",
+    "natural": "water",
+    "water": "pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1278426878,
+  "center": {
+    "lat": 18.4736905,
+    "lon": 73.9705837
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1278426902,
+  "center": {
+    "lat": 18.4811737,
+    "lon": 73.9620420
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1278426907,
+  "center": {
+    "lat": 18.4838926,
+    "lon": 73.9602894
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1278426908,
+  "center": {
+    "lat": 18.4836886,
+    "lon": 73.9607922
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1278428147,
+  "center": {
+    "lat": 18.4869603,
+    "lon": 73.9661409
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1280127016,
+  "center": {
+    "lat": 18.5852936,
+    "lon": 73.9648062
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1283552415,
+  "center": {
+    "lat": 18.5774829,
+    "lon": 73.8269243
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1284784483,
+  "center": {
+    "lat": 18.5712393,
+    "lon": 73.8470492
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1288090452,
+  "center": {
+    "lat": 18.5538543,
+    "lon": 73.8986271
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1291639800,
+  "center": {
+    "lat": 18.5543312,
+    "lon": 73.8754557
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1300890203,
+  "center": {
+    "lat": 18.6228392,
+    "lon": 73.7581754
+  },
+  "tags": {
+    "name": "silver jym swimming pool",
+    "natural": "water",
+    "water": "pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1312578424,
+  "center": {
+    "lat": 18.4833742,
+    "lon": 73.8378967
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1333191193,
+  "center": {
+    "lat": 18.4471608,
+    "lon": 73.9249559
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1333192060,
+  "center": {
+    "lat": 18.4474042,
+    "lon": 73.9239924
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1333192212,
+  "center": {
+    "lat": 18.4473147,
+    "lon": 73.9243776
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1334546411,
+  "center": {
+    "lat": 18.4221114,
+    "lon": 73.8872973
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370246281,
+  "center": {
+    "lat": 18.6121951,
+    "lon": 73.8323994
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370247452,
+  "center": {
+    "lat": 18.6127689,
+    "lon": 73.9400366
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370247777,
+  "center": {
+    "lat": 18.6229121,
+    "lon": 73.9446257
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370247886,
+  "center": {
+    "lat": 18.6231962,
+    "lon": 73.9439149
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370247987,
+  "center": {
+    "lat": 18.6297570,
+    "lon": 73.8713508
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248183,
+  "center": {
+    "lat": 18.5811959,
+    "lon": 73.9774556
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248209,
+  "center": {
+    "lat": 18.5991851,
+    "lon": 73.9618768
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248425,
+  "center": {
+    "lat": 18.6033776,
+    "lon": 73.9763575
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248426,
+  "center": {
+    "lat": 18.6030716,
+    "lon": 73.9814808
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248427,
+  "center": {
+    "lat": 18.6015886,
+    "lon": 73.9780488
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248428,
+  "center": {
+    "lat": 18.6061931,
+    "lon": 73.9777960
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248429,
+  "center": {
+    "lat": 18.6061794,
+    "lon": 73.9780734
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248430,
+  "center": {
+    "lat": 18.6064997,
+    "lon": 73.9781999
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370248431,
+  "center": {
+    "lat": 18.6055392,
+    "lon": 73.9765176
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249020,
+  "center": {
+    "lat": 18.6153403,
+    "lon": 73.8432563
+  },
+  "tags": {
+    "natural": "water",
+    "water": "canal"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249121,
+  "center": {
+    "lat": 18.5979918,
+    "lon": 73.9816722
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249122,
+  "center": {
+    "lat": 18.5974795,
+    "lon": 73.9807488
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249123,
+  "center": {
+    "lat": 18.5964112,
+    "lon": 73.9807991
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249124,
+  "center": {
+    "lat": 18.5937926,
+    "lon": 73.9811522
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249125,
+  "center": {
+    "lat": 18.5950142,
+    "lon": 73.9809962
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249172,
+  "center": {
+    "lat": 18.5753939,
+    "lon": 73.9422720
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249173,
+  "center": {
+    "lat": 18.5759306,
+    "lon": 73.9413760
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1370249642,
+  "center": {
+    "lat": 18.5750450,
+    "lon": 73.9409534
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 1370250130,
+  "center": {
+    "lat": 18.6121802,
+    "lon": 73.8330330
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1370250131,
+  "center": {
+    "lat": 18.6118804,
+    "lon": 73.8327353
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1379144885,
+  "center": {
+    "lat": 18.6288500,
+    "lon": 73.9365539
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1379146632,
+  "center": {
+    "lat": 18.6073960,
+    "lon": 73.9339180
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1384308340,
+  "center": {
+    "lat": 18.5506679,
+    "lon": 73.8038389
+  },
+  "tags": {
+    "access": "no",
+    "intermittent": "no",
+    "location": "indoor",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1384582644,
+  "center": {
+    "lat": 18.6125106,
+    "lon": 73.8510430
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1432747078,
+  "center": {
+    "lat": 18.5319564,
+    "lon": 73.8152167
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1432747079,
+  "center": {
+    "lat": 18.5314572,
+    "lon": 73.8156848
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1444705972,
+  "center": {
+    "lat": 18.6218932,
+    "lon": 73.9096640
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1463068788,
+  "center": {
+    "lat": 18.6035432,
+    "lon": 73.8432102
+  },
+  "tags": {
+    "name": "CME Middle Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1463068789,
+  "center": {
+    "lat": 18.6020527,
+    "lon": 73.8402375
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226462,
+  "center": {
+    "lat": 18.5649740,
+    "lon": 73.7909078
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226463,
+  "center": {
+    "lat": 18.5647554,
+    "lon": 73.7902883
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226465,
+  "center": {
+    "lat": 18.5654305,
+    "lon": 73.7906364
+  },
+  "tags": {
+    "man_made": "oxidation_ditch",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226466,
+  "center": {
+    "lat": 18.5649671,
+    "lon": 73.7905267
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226477,
+  "center": {
+    "lat": 18.5659179,
+    "lon": 73.7907620
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1492226478,
+  "center": {
+    "lat": 18.5660918,
+    "lon": 73.7908080
+  },
+  "tags": {
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1514375165,
+  "center": {
+    "lat": 18.5436401,
+    "lon": 73.9485639
+  },
+  "tags": {
+    "natural": "water",
+    "water": "fishpond"
+  }
+},
+{
+  "type": "way",
+  "id": 1514451848,
+  "center": {
+    "lat": 18.5502658,
+    "lon": 73.8299075
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1525213613,
+  "center": {
+    "lat": 18.5642550,
+    "lon": 73.7472600
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1528125539,
+  "center": {
+    "lat": 18.5280013,
+    "lon": 73.7419800
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1528125567,
+  "center": {
+    "lat": 18.5277313,
+    "lon": 73.7381956
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1528125574,
+  "center": {
+    "lat": 18.5275466,
+    "lon": 73.7396285
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1528125638,
+  "center": {
+    "lat": 18.5274238,
+    "lon": 73.7403626
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1528125709,
+  "center": {
+    "lat": 18.5260093,
+    "lon": 73.7391972
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293786,
+  "center": {
+    "lat": 18.5325755,
+    "lon": 73.8683226
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293787,
+  "center": {
+    "lat": 18.5326381,
+    "lon": 73.8688311
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293788,
+  "center": {
+    "lat": 18.5331153,
+    "lon": 73.8687714
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293789,
+  "center": {
+    "lat": 18.5330675,
+    "lon": 73.8682742
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293790,
+  "center": {
+    "lat": 18.5332805,
+    "lon": 73.8692314
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293791,
+  "center": {
+    "lat": 18.5329506,
+    "lon": 73.8692758
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293792,
+  "center": {
+    "lat": 18.5329608,
+    "lon": 73.8698893
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532293793,
+  "center": {
+    "lat": 18.5335004,
+    "lon": 73.8697898
+  },
+  "tags": {
+    "man_made": "clarifier",
+    "natural": "water",
+    "water": "wastewater"
+  }
+},
+{
+  "type": "way",
+  "id": 1532726226,
+  "center": {
+    "lat": 18.6107820,
+    "lon": 73.7550576
+  },
+  "tags": {
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713751,
+  "center": {
+    "lat": 18.5910808,
+    "lon": 73.8835768
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713800,
+  "center": {
+    "lat": 18.6002730,
+    "lon": 73.8769808
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713801,
+  "center": {
+    "lat": 18.6119594,
+    "lon": 73.8737694
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713810,
+  "center": {
+    "lat": 18.6077566,
+    "lon": 73.8797350
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713811,
+  "center": {
+    "lat": 18.6029346,
+    "lon": 73.8874261
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1533713812,
+  "center": {
+    "lat": 18.6003998,
+    "lon": 73.8880681
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1548800659,
+  "center": {
+    "lat": 18.4992845,
+    "lon": 73.8480894
+  },
+  "tags": {
+    "dangerous": "do not enter",
+    "intermittent": "yes",
+    "name": "water tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 1851329,
+  "center": {
+    "lat": 18.4442960,
+    "lon": 73.8626075
+  },
+  "tags": {
+    "name": "Katraj Lake",
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "16",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 2771637,
+  "center": {
+    "lat": 18.5800141,
+    "lon": 73.8630015
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2771638,
+  "center": {
+    "lat": 18.5741564,
+    "lon": 73.7435773
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2771639,
+  "center": {
+    "lat": 18.4677533,
+    "lon": 73.7944775
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2771640,
+  "center": {
+    "lat": 18.5364023,
+    "lon": 73.8671526
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2771641,
+  "center": {
+    "lat": 18.5720982,
+    "lon": 73.8731393
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 2794610,
+  "center": {
+    "lat": 18.5321099,
+    "lon": 73.7842466
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Pashan Lake",
+    "name:mr": "पाषाण तलाव",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q7141964"
+  }
+},
+{
+  "type": "relation",
+  "id": 2795353,
+  "center": {
+    "lat": 18.5008663,
+    "lon": 73.8529472
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2890064,
+  "center": {
+    "lat": 18.4912095,
+    "lon": 73.8373873
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3231388,
+  "center": {
+    "lat": 18.5760048,
+    "lon": 73.8257589
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 3236680,
+  "center": {
+    "lat": 18.5770980,
+    "lon": 73.7585763
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3730558,
+  "center": {
+    "lat": 18.6042598,
+    "lon": 73.8109710
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 4662273,
+  "center": {
+    "lat": 18.6065210,
+    "lon": 73.7978885
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 4662292,
+  "center": {
+    "lat": 18.6236665,
+    "lon": 73.7944487
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 7699238,
+  "center": {
+    "lat": 18.4926925,
+    "lon": 73.8368605
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 15476976,
+  "center": {
+    "lat": 18.5193591,
+    "lon": 73.8550767
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 15681131,
+  "center": {
+    "lat": 18.5869547,
+    "lon": 73.9800228
+  },
+  "tags": {
+    "name": "Wagholi Pond",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 15768767,
+  "center": {
+    "lat": 18.5270010,
+    "lon": 73.8584063
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+},
+{
+  "type": "relation",
+  "id": 15831319,
+  "center": {
+    "lat": 18.6028076,
+    "lon": 73.8049882
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "river"
+  }
+}
+
+  ]
+}

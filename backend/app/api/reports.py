@@ -1,0 +1,167 @@
+"""City reports: start building, follow the progress, download the Word files.
+
+  GET  /api/reports                          every city with its report status
+  GET  /api/reports/<city_id>                status, progress and the list of files
+  POST /api/reports/<city_id>                build (or rebuild) all reports of the city
+  GET  /api/reports/<city_id>/files/<name>   one .docx
+  GET  /api/reports/<city_id>/zip            all the reports of the city in one ZIP
+"""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+from flask import Blueprint, abort, current_app, jsonify, request, send_file
+
+from app.ext import data, limiter, report_jobs
+from functools import wraps
+
+from app.security import current_user, has_role, view_required
+from app.storage import append_jsonl, now_iso
+
+bp = Blueprint("reports", __name__)
+SAFE_ID = re.compile(r"^[a-z0-9_\-]+$")
+SAFE_FILE = re.compile(r"^[A-Za-z0-9_.\-]+\.docx$")
+# about how long one report takes, for the time estimate on the page
+SECONDS_PER_REPORT = 9
+
+
+def _role() -> str:
+    return current_app.config["REPORTS_ROLE"]
+
+
+def reports_role_required(fn):
+    """Building and downloading reports needs the role in REPORTS_ROLE (default: iit)."""
+    @wraps(fn)
+    def wrapper(*a, **kw):
+        u = current_user()
+        if u is None:
+            abort(401, description="Please sign in.")
+        if not has_role(u, _role()):
+            abort(403, description="City reports are limited to users with an authorised IIT email address."
+                  if _role() == "iit" else "City reports are limited to administrators.")
+        return fn(*a, **kw)
+    return wrapper
+
+
+def _mtime(p: Path) -> float:
+    try:
+        return p.stat().st_mtime
+    except OSError:
+        return 0.0
+
+
+def _data_version(city_id: str) -> float:
+    """Changes when the pipeline output or a curated name of the city changes."""
+    d = data().dir
+    folder = d / "cities" / city_id
+    return max(_mtime(folder / f) for f in ("water_bodies.geojson", "wb_period_stats.parquet",
+                                             "wb_period_stats.csv", "city_period_stats.csv")) \
+        if folder.exists() else 0.0
+
+
+def _city_or_404(city_id: str):
+    if not SAFE_ID.match(city_id) or city_id not in data().cities():
+        abort(404, description="Unknown city")
+    cd = data().city(city_id)
+    n = len(cd.wbs) if cd else 0
+    return data().cities()[city_id]["properties"], n
+
+
+def _summary(city_id: str, props: dict, n: int) -> dict:
+    st = report_jobs().status(city_id)
+    files, zp = report_jobs().files(city_id)
+    dv = _data_version(city_id)
+    ready = st.get("state") == "done" and bool(files)
+    return {
+        "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
+        "n_water_bodies": n,
+        "n_reports_expected": n + (1 if n >= 2 else 0),
+        "estimate_seconds": (n + (1 if n >= 2 else 0)) * SECONDS_PER_REPORT + 20,
+        "status": st.get("state", "none"),
+        "stage": st.get("stage"), "done": st.get("done", 0), "total": st.get("total", 0),
+        "message": st.get("message"), "queue_position": st.get("queue_position"),
+        "requested_at": st.get("requested_at"), "started_at": st.get("started_at"),
+        "finished_at": st.get("finished_at"), "seconds": st.get("seconds"), "failed": st.get("failed", []),
+        "n_files": len(files), "has_zip": zp is not None,
+        "outdated": bool(ready and st.get("data_version") and dv > float(st["data_version"]) + 1),
+    }
+
+
+def _log(item: str, kind: str) -> None:
+    u = current_user()
+    append_jsonl(current_app.config["STORAGE_DIR"] / "download_log.jsonl", {
+        "time": now_iso(), "user_id": u["id"] if u else None, "email": u["email"] if u else None,
+        "item": item[:500], "kind": kind, "ip": request.remote_addr})
+
+
+@bp.get("/reports")
+@view_required
+def list_reports():
+    with_files = set(data().city_ids_with_files())
+    items = []
+    for cid, c in data().cities().items():
+        cd = data().city(cid) if cid in with_files else None
+        n = len(cd.wbs) if cd else 0
+        items.append(_summary(cid, c["properties"], n))
+    items.sort(key=lambda x: x["city_name"] or "")
+    u = current_user()
+    return jsonify(items=items, can_generate=has_role(u, _role()), can_download=has_role(u, _role()),
+                   role_needed=_role())
+
+
+@bp.get("/reports/<city_id>")
+@view_required
+def city_report(city_id):
+    props, n = _city_or_404(city_id)
+    out = _summary(city_id, props, n)
+    files, _ = report_jobs().files(city_id)
+    u = current_user()
+    out.update(files=files, can_generate=has_role(u, _role()), can_download=has_role(u, _role()),
+               role_needed=_role())
+    return jsonify(out)
+
+
+@bp.post("/reports/<city_id>")
+@reports_role_required
+@limiter.limit("20 per hour")
+def start_reports(city_id):
+    props, n = _city_or_404(city_id)
+    if n == 0:
+        abort(400, description=f"{props.get('name')} has no mapped water bodies, so there is nothing to report.")
+    u = current_user()
+    try:
+        report_jobs().start(city_id, u["email"] if u else None, _data_version(city_id))
+    except RuntimeError as e:
+        abort(409, description=str(e))
+    _log(f"reports:{city_id}", "report_build")
+    out = _summary(city_id, props, n)
+    out.update(files=[], can_generate=True, can_download=True, role_needed=_role())
+    return jsonify(out), 202
+
+
+@bp.get("/reports/<city_id>/files/<name>")
+@reports_role_required
+@limiter.limit("300 per hour")
+def report_file(city_id, name):
+    _city_or_404(city_id)
+    if not SAFE_FILE.match(name):
+        abort(400)
+    f = report_jobs().find_file(city_id, name)
+    if f is None:
+        abort(404, description="Report not found. Build the reports of this city first.")
+    _log(f"report:{city_id}/{name}", "report_file")
+    return send_file(f, as_attachment=True, download_name=f.name,
+                     mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+
+
+@bp.get("/reports/<city_id>/zip")
+@reports_role_required
+@limiter.limit("60 per hour")
+def report_zip(city_id):
+    _city_or_404(city_id)
+    _, zp = report_jobs().files(city_id)
+    if zp is None:
+        abort(404, description="No reports yet. Build the reports of this city first.")
+    _log(f"reports_zip:{city_id}", "report_zip")
+    return send_file(zp, as_attachment=True, download_name=zp.name, mimetype="application/zip")

@@ -1,0 +1,34 @@
+{
+ "tsz6qxm0e": {
+  "neighbourhood": "Railway Colony",
+  "city": "Agra",
+  "county": "Agra",
+  "state_district": "Agra",
+  "state": "Uttar Pradesh",
+  "ISO3166-2-lvl4": "IN-UP",
+  "postcode": "280001",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsz6rxh6e": {
+  "suburb": "Agra Cantonment",
+  "city": "Agra",
+  "county": "Agra",
+  "state_district": "Agra",
+  "state": "Uttar Pradesh",
+  "ISO3166-2-lvl4": "IN-UP",
+  "postcode": "282004",
+  "country": "India",
+  "country_code": "in"
+ },
+ "tsz6qhcmb": {
+  "city": "Agra",
+  "county": "Agra",
+  "state_district": "Agra",
+  "state": "Uttar Pradesh",
+  "ISO3166-2-lvl4": "IN-UP",
+  "postcode": "282010",
+  "country": "India",
+  "country_code": "in"
+ }
+}

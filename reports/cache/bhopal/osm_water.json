@@ -1,0 +1,694 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T13:40:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 28672430,
+  "center": {
+    "lat": 23.2485028,
+    "lon": 77.4056347
+  },
+  "tags": {
+    "addr:city": "Bhopal",
+    "name": "Lower Lake",
+    "name:hi": "छोटा तालाब",
+    "natural": "water",
+    "water": "lake",
+    "wikidata": "Q6693559",
+    "wikipedia": "en:Lower Lake (Bhopal)"
+  }
+},
+{
+  "type": "way",
+  "id": 28672561,
+  "center": {
+    "lat": 23.2067041,
+    "lon": 77.4215340
+  },
+  "tags": {
+    "name": "Shahpura Lake",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 28690459,
+  "center": {
+    "lat": 23.2746356,
+    "lon": 77.3907175
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 28826931,
+  "center": {
+    "lat": 23.2715530,
+    "lon": 77.4895306
+  },
+  "tags": {
+    "name": "Hataikheda Dam",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 29145996,
+  "center": {
+    "lat": 23.2254328,
+    "lon": 77.4210766
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 31289629,
+  "center": {
+    "lat": 23.2062257,
+    "lon": 77.3809514
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 31289637,
+  "center": {
+    "lat": 23.2048952,
+    "lon": 77.3826798
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 31289640,
+  "center": {
+    "lat": 23.2035863,
+    "lon": 77.3843671
+  },
+  "tags": {
+    "created_by": "Potlatch 0.10f",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 131173735,
+  "center": {
+    "lat": 23.2045576,
+    "lon": 77.4253159
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "16"
+  }
+},
+{
+  "type": "way",
+  "id": 238506833,
+  "center": {
+    "lat": 23.2252461,
+    "lon": 77.3675014
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798599,
+  "center": {
+    "lat": 23.2224845,
+    "lon": 77.3664803
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798600,
+  "center": {
+    "lat": 23.2195722,
+    "lon": 77.3826788
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798602,
+  "center": {
+    "lat": 23.2197409,
+    "lon": 77.3656280
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798604,
+  "center": {
+    "lat": 23.2203530,
+    "lon": 77.3676904
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798605,
+  "center": {
+    "lat": 23.2154821,
+    "lon": 77.3852147
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798606,
+  "center": {
+    "lat": 23.2184717,
+    "lon": 77.3830160
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798607,
+  "center": {
+    "lat": 23.2216854,
+    "lon": 77.3658037
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798609,
+  "center": {
+    "lat": 23.2164496,
+    "lon": 77.3806876
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798611,
+  "center": {
+    "lat": 23.2170814,
+    "lon": 77.3807648
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798612,
+  "center": {
+    "lat": 23.2196310,
+    "lon": 77.3676928
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798613,
+  "center": {
+    "lat": 23.2167600,
+    "lon": 77.3807946
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798615,
+  "center": {
+    "lat": 23.2222917,
+    "lon": 77.3645749
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798616,
+  "center": {
+    "lat": 23.2172052,
+    "lon": 77.3838492
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798618,
+  "center": {
+    "lat": 23.2208724,
+    "lon": 77.3664200
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798619,
+  "center": {
+    "lat": 23.2165765,
+    "lon": 77.3843473
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798620,
+  "center": {
+    "lat": 23.2220220,
+    "lon": 77.3649023
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 238798621,
+  "center": {
+    "lat": 23.2213803,
+    "lon": 77.3648404
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 257035896,
+  "center": {
+    "lat": 23.2629748,
+    "lon": 77.3929445
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 293560338,
+  "center": {
+    "lat": 23.2853229,
+    "lon": 77.4122471
+  },
+  "tags": {
+    "abandoned:owner": "United Carbide India Limited",
+    "name": "Solar evaporation pond",
+    "natural": "water",
+    "note": "Where the Union carbide pesticide plant pumped it's liquid wastes. Quite possibly more dangerous in the long term then the gas disaster.",
+    "owner": "State of Madyha Pradesh",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 355982829,
+  "center": {
+    "lat": 23.2435792,
+    "lon": 77.4715561
+  },
+  "tags": {
+    "name": "Sarangpani Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 360267596,
+  "center": {
+    "lat": 23.2106134,
+    "lon": 77.4006165
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 360334141,
+  "center": {
+    "lat": 23.2313392,
+    "lon": 77.4603673
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 360348419,
+  "center": {
+    "lat": 23.2259707,
+    "lon": 77.4574244
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 363114874,
+  "center": {
+    "lat": 23.2120057,
+    "lon": 77.4215584
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 374427199,
+  "center": {
+    "lat": 23.2161148,
+    "lon": 77.4117441
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 375034316,
+  "center": {
+    "lat": 23.2371784,
+    "lon": 77.4199209
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 379316994,
+  "center": {
+    "lat": 23.2246865,
+    "lon": 77.4501872
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 380556231,
+  "center": {
+    "lat": 23.2027034,
+    "lon": 77.3858719
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 413516458,
+  "center": {
+    "lat": 23.2853427,
+    "lon": 77.4554991
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 413516469,
+  "center": {
+    "lat": 23.2856662,
+    "lon": 77.4576624
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 414120155,
+  "center": {
+    "lat": 23.2445955,
+    "lon": 77.4544214
+  },
+  "tags": {
+    "area": "yes",
+    "water": "tower"
+  }
+},
+{
+  "type": "way",
+  "id": 414158600,
+  "center": {
+    "lat": 23.2506100,
+    "lon": 77.4244816
+  },
+  "tags": {
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 424206983,
+  "center": {
+    "lat": 23.2783340,
+    "lon": 77.4130817
+  },
+  "tags": {
+    "name": "Disposal pit",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 430081876,
+  "center": {
+    "lat": 23.2034632,
+    "lon": 77.4493995
+  },
+  "tags": {
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 468731589,
+  "center": {
+    "lat": 23.2382194,
+    "lon": 77.4092589
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595589532,
+  "center": {
+    "lat": 23.2825202,
+    "lon": 77.4071879
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595589539,
+  "center": {
+    "lat": 23.2811709,
+    "lon": 77.4074021
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 595598852,
+  "center": {
+    "lat": 23.2814075,
+    "lon": 77.4080654
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 739629136,
+  "center": {
+    "lat": 23.1956965,
+    "lon": 77.4189728
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 831662320,
+  "center": {
+    "lat": 23.2649914,
+    "lon": 77.3960444
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 831662321,
+  "center": {
+    "lat": 23.2652723,
+    "lon": 77.3947046
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 831662322,
+  "center": {
+    "lat": 23.2650381,
+    "lon": 77.3919788
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1451969239,
+  "center": {
+    "lat": 23.2061073,
+    "lon": 77.4289989
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1451969241,
+  "center": {
+    "lat": 23.2043950,
+    "lon": 77.4264044
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "relation",
+  "id": 1868190,
+  "center": {
+    "lat": 23.1979752,
+    "lon": 77.3903291
+  },
+  "tags": {
+    "name": "Kaliasot Lake",
+    "name:hi": "कलियासोत झील",
+    "natural": "water",
+    "source:position": "Bing Imagery 2013",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "relation",
+  "id": 5364637,
+  "center": {
+    "lat": 23.2311097,
+    "lon": 77.4610315
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 5414768,
+  "center": {
+    "lat": 23.2400064,
+    "lon": 77.3319504
+  },
+  "tags": {
+    "alt_name": "Bada Talao",
+    "boat": "designated",
+    "int_name": "Bhopal Lake",
+    "name": "Upper Lake",
+    "name:hi": "भोजताल -बड़ा तलाब",
+    "name:kn": "ದೊಡ್ಡ ಕೆರೆ",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+}
+
+  ]
+}
