@@ -102,6 +102,14 @@ UNIT_TEXT = {"chla": "mg/m³", "turbidity": "NTU", "tsm": "g/m³", "cdom": "mg/L
              "cyano": "thousand cells/mL", "secchi": "m", "tsi": "", "wtemp": "°C"}
 
 
+def spearman(a, b):
+    """Spearman rank correlation without scipy (pandas' method="spearman" imports scipy)."""
+    d = pd.concat([pd.Series(a), pd.Series(b)], axis=1).dropna()
+    if len(d) < 2:
+        return np.nan
+    return d.iloc[:, 0].rank().corr(d.iloc[:, 1].rank())
+
+
 def SU(b, flat=False, name=None, unit=None):
     """Short indicator name with its unit, for table headers: the unit goes on a second line."""
     name = name or SHORT[b]
@@ -1565,7 +1573,7 @@ def build(wb: WB, out_path, workdir):
     rho = {}
     if wb.n_wq >= 8:
         for b in BANDS:
-            rho[b] = q.open_ha.corr(q[b], method="spearman")
+            rho[b] = spearman(q.open_ha, q[b])
     counts = {}
     for k, b in enumerate(BANDS, 1):
         W.h2(f"6.{k} {LONG[b]}")

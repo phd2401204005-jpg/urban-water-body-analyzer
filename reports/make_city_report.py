@@ -96,7 +96,7 @@ def metrics(wbs):
                  cover=((u.green_ha + u.weed_ha) / wb.ext * 100).mean(),
                  drybed=(u.dry_ha / wb.ext * 100).mean(),
                  early=early, late=late, change=late - early,
-                 trend=pd.Series(yr.index, dtype=float).corr(pd.Series(yr.values), method="spearman")
+                 trend=mr.spearman(pd.Series(yr.index, dtype=float), pd.Series(yr.values))
                  if len(yr) >= 4 else np.nan,
                  eligible=wb.n_wq >= MIN_WQ)
         for b in BANDS:
@@ -108,9 +108,9 @@ def metrics(wbs):
             r[b + "_poorpct"] = vc.get("Poor", 0) / len(q) * 100 if len(q) else np.nan
         r["poor_index"] = np.mean([r[b + "_poorpct"] for b in Q_BANDS]) if len(q) else np.nan
         if len(q) >= 8:
-            r["rho_turb"] = q.open_ha.corr(q.turbidity, method="spearman")
-            r["rho_cyano"] = q.open_ha.corr(q.cyano, method="spearman")
-            r["rho_chla"] = q.open_ha.corr(q.chla, method="spearman")
+            r["rho_turb"] = mr.spearman(q.open_ha, q.turbidity)
+            r["rho_cyano"] = mr.spearman(q.open_ha, q.cyano)
+            r["rho_chla"] = mr.spearman(q.open_ha, q.chla)
         else:
             r["rho_turb"] = r["rho_cyano"] = r["rho_chla"] = np.nan
         rows.append(r)
@@ -340,7 +340,7 @@ class CityCharts:
         ax.set_xlabel("Mean water share of the maximum extent (%)", fontsize=8)
         ax.set_ylabel("Share of indicator-months rated Poor (%)", fontsize=8)
         ax.tick_params(labelsize=7)
-        rho = M.water_mean.corr(M.poor_index, method="spearman")
+        rho = mr.spearman(M.water_mean, M.poor_index)
         ax.text(0.98, 0.95, f"ρ={rho:.2f}", transform=ax.transAxes, ha="right", fontsize=8)
         fig.text(0.5, -0.01, "Each circle is one water body (number shown); circle size grows with the maximum extent.",
                  ha="center", fontsize=7.5)
