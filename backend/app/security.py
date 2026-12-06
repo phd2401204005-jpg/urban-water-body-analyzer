@@ -44,7 +44,19 @@ def compute_auto_role(email: str, hd: str | None, email_verified: bool) -> str:
 def current_user() -> dict | None:
     if "user" in g:
         return g.user
-    u = users().get(session.get("uid"))
+    # Identify the user by the email in the signed session cookie, not by the numeric id: ids are
+    # handed out again if users.json is lost, which would sign one person in as another.
+    email = session.get("email")
+    u = users().by_email(email) if email else None
+    if u is None and email:
+        # users.json was lost (server restarted on an ephemeral disk): rebuild the record from the
+        # Google profile that was verified at sign-in.
+        p = session.get("profile") or {}
+        verified = bool(p.get("email_verified"))
+        u = users().upsert(email, name=p.get("name"), picture=p.get("picture"), hd=p.get("hd"),
+                           email_verified=verified, auto_role=compute_auto_role(email, p.get("hd"), verified))
+    if u is not None and session.get("uid") != u["id"]:
+        session["uid"] = u["id"]
     if u is not None and u.get("is_blocked"):
         session.clear()
         u = None

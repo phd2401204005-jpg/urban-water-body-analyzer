@@ -16,6 +16,10 @@ _google_req = google_requests.Request()
 def _start_session(user: dict) -> None:
     session.clear()
     session["uid"] = user["id"]
+    # The signed cookie also carries the verified Google profile, so the user can be restored if the
+    # server's user list is lost (Render's free disk is wiped on every restart). See current_user().
+    session["email"] = user["email"]
+    session["profile"] = {k: user.get(k) for k in ("name", "picture", "hd", "email_verified")}
     session.permanent = True
 
 
