@@ -8,7 +8,9 @@
 """
 from __future__ import annotations
 
+import os
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 from flask import Blueprint, abort, current_app, jsonify, request, send_file
@@ -22,8 +24,38 @@ from app.storage import append_jsonl, now_iso
 bp = Blueprint("reports", __name__)
 SAFE_ID = re.compile(r"^[a-z0-9_\-]+$")
 SAFE_FILE = re.compile(r"^[A-Za-z0-9_.\-]+\.docx$")
-# about how long one report takes, for the time estimate on the page
-SECONDS_PER_REPORT = 9
+# about how long one report takes, for the time estimate on the page, until a real run has been timed
+# on this server (9 s is a desktop computer; a small cloud instance is many times slower)
+SECONDS_PER_REPORT = float(os.environ.get("REPORTS_SECONDS_PER_REPORT", "9"))
+# seconds per report measured on this server, from the latest run that got anywhere
+_measured = {"per_report": None}
+
+
+def _elapsed(iso: str | None) -> float | None:
+    if not iso:
+        return None
+    try:
+        return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).total_seconds()
+    except ValueError:
+        return None
+
+
+def _seconds_per_report(st: dict) -> float:
+    """Seconds one report takes, from the run in progress when possible.
+
+    The page shows (reports left) x (estimate_seconds / reports expected), so returning the real
+    speed here makes its countdown right without changing the page."""
+    done, total = st.get("done") or 0, st.get("total") or 0
+    if st.get("state") == "running":
+        el = _elapsed(st.get("started_at"))
+        if el is not None and done >= 1:
+            _measured["per_report"] = el / done
+            return el / done
+        if el is not None:  # nothing finished yet: it takes at least as long as it has run so far
+            return max(_measured["per_report"] or SECONDS_PER_REPORT, el)
+    elif st.get("state") == "done" and st.get("seconds") and total:
+        _measured["per_report"] = float(st["seconds"]) / total
+    return _measured["per_report"] or SECONDS_PER_REPORT
 
 
 def _role() -> str:
@@ -77,7 +109,8 @@ def _summary(city_id: str, props: dict, n: int) -> dict:
         "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
         "n_water_bodies": n,
         "n_reports_expected": n + (1 if n >= 2 else 0),
-        "estimate_seconds": (n + (1 if n >= 2 else 0)) * SECONDS_PER_REPORT + 20,
+        "estimate_seconds": round((n + (1 if n >= 2 else 0)) * _seconds_per_report(st)
+                                  + (20 if st.get("state") != "running" else 0)),
         "status": st.get("state", "none"),
         "stage": st.get("stage"), "done": st.get("done", 0), "total": st.get("total", 0),
         "message": st.get("message"), "queue_position": st.get("queue_position"),
