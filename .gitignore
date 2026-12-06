@@ -51,3 +51,6 @@ netlify.toml
 reports/Indore/
 reports/cache/tiles/
 /*.docx
+
+# reports built on this computer for Cloudflare R2 (reports/build_all.py)
+reports/built/

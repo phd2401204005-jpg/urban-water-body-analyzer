@@ -45,6 +45,12 @@ class Config:
     REPORTS_CACHE_DIR = _path("REPORTS_CACHE_DIR", "../reports/cache")
     REPORTS_ROLE = os.environ.get("REPORTS_ROLE", "iit").strip().lower()   # general, iit or admin
     REPORTS_TIMEOUT_S = int(os.environ.get("REPORTS_TIMEOUT_S", str(6 * 3600)))
+    # Reports built on a desktop computer and stored in Cloudflare R2 (reports/build_all.py, publish_r2.py)
+    REPORTS_MANIFEST = _path("REPORTS_MANIFEST", "../reports/published/manifest.json")
+    R2_ACCOUNT_ID = os.environ.get("R2_ACCOUNT_ID", "")
+    R2_ACCESS_KEY_ID = os.environ.get("R2_ACCESS_KEY_ID", "")
+    R2_SECRET_ACCESS_KEY = os.environ.get("R2_SECRET_ACCESS_KEY", "")
+    R2_BUCKET = os.environ.get("R2_BUCKET", "")
 
     TITILER_PUBLIC_URL = os.environ.get("TITILER_PUBLIC_URL", "/titiler").rstrip("/")
     TITILER_DATA_ROOT = os.environ.get("TITILER_DATA_ROOT", "/data/processed").rstrip("/")

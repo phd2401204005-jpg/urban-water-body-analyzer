@@ -191,9 +191,7 @@ def area_map(wbs, bounds, W, H, path, boundary=None, label=True, highlight=None,
     ax.set_xlim(0, W)
     ax.set_ylim(H, 0)
     ax.axis("off")
-    fig.savefig(path, dpi=100)
-    plt.close(fig)
-    return path
+    return mr.save_photo(fig, path)
 
 
 def densest_cluster(wbs, radius_km=2.5):
@@ -488,14 +486,13 @@ def build(wbs, city_name, cprops, out_path, work):
     aspect = (bx[3] - bx[1]) * 111.32 / ((bx[2] - bx[0]) * 111.32 * math.cos(math.radians((bx[1] + bx[3]) / 2)))
     Wd = 1000
     Hd = int(min(1400, max(600, Wd * aspect)))
-    area_map(wbs, bx, Wd, Hd, ch.p("c_map"), boundary=boundary, highlight=cbx if zoom else None,
-             fs=9 if n <= 60 else 7)
-    W.figure(ch.p("c_map"), 5.4, fc(f"The {n} water bodies of {city_name} (numbered as on the platform; the yellow dashed "
+    c_map = area_map(wbs, bx, Wd, Hd, ch.p("c_map"), boundary=boundary, highlight=cbx if zoom else None,
+                     fs=9 if n <= 60 else 7)
+    W.figure(c_map, 5.4, fc(f"The {n} water bodies of {city_name} (numbered as on the platform; the yellow dashed "
                                     f"line is the Smart City boundary"
                                     + (f" and the white box is enlarged in Figure {figno[0] + 2})" if zoom else ")")))
     if zoom:
-        area_map(cl, cbx, 1000, 640, ch.p("c_map_zoom"), label=True, fs=10)
-        W.figure(ch.p("c_map_zoom"), 5.4, fc(f"Enlarged view of the area with the most water bodies "
+        W.figure(area_map(cl, cbx, 1000, 640, ch.p("c_map_zoom"), label=True, fs=10), 5.4, fc(f"Enlarged view of the area with the most water bodies "
                                              f"(water bodies {lst(sorted(w.no for w in cl))})"))
 
     # ----- 3

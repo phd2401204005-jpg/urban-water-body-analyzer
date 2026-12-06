@@ -500,7 +500,7 @@ YEAR_COLORS = ["#1d4ed8", "#d97706", "#16a34a", "#b91c1c", "#7c3aed", "#0891b2",
 plt.rcParams.update({
     "font.family": "serif", "font.serif": ["DejaVu Serif"], "font.size": 9,
     "axes.spines.top": False, "axes.spines.right": False, "axes.titlesize": 10,
-    "axes.titlelocation": "left", "legend.frameon": False, "savefig.dpi": 200,
+    "axes.titlelocation": "left", "legend.frameon": False, "savefig.dpi": int(os.environ.get("REPORT_DPI", "200")),
     "axes.unicode_minus": False,
 })
 
@@ -857,9 +857,15 @@ def satellite_map(wb: WB, path):
     ax.set_xlim(0, W)
     ax.set_ylim(H, 0)
     ax.axis("off")
-    fig.savefig(path, dpi=100)
+    return save_photo(fig, path)
+
+
+def save_photo(fig, path):
+    """Save a satellite map as JPEG (a PNG of imagery is about 1 MB; this is about 0.15 MB). Returns its path."""
+    jpg = os.path.splitext(path)[0] + ".jpg"
+    fig.savefig(jpg, dpi=100, format="jpg", pil_kwargs={"quality": 85, "optimize": True})
     plt.close(fig)
-    return path
+    return jpg
 
 
 # ---------------------------------------------------------------- docx writer
@@ -1132,8 +1138,7 @@ def build(wb: WB, out_path, workdir):
                f"of water in it depends a great deal on the monsoon and on how fast the water is lost afterwards "
                f"through evaporation, seepage and use. The satellite record is a useful way of seeing this, because "
                f"it shows every month, including the months in which nobody visits the {L}.")
-    satellite_map(wb, ch.p("fig01_map"))
-    W.figure(ch.p("fig01_map"), 3.75,
+    W.figure(satellite_map(wb, ch.p("fig01_map")), 3.75,
              fig_caption(f"{N} (outlined in red) on satellite imagery. Source: Urban Water Body Analyzer"))
 
     # ----- 2. Study area

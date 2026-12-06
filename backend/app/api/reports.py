@@ -13,9 +13,9 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from flask import Blueprint, abort, current_app, jsonify, request, send_file
+from flask import Blueprint, abort, current_app, jsonify, redirect, request, send_file
 
-from app.ext import data, limiter, report_jobs
+from app.ext import data, limiter, published, report_jobs
 from functools import wraps
 
 from app.security import current_user, has_role, view_required
@@ -100,9 +100,40 @@ def _city_or_404(city_id: str):
     return data().cities()[city_id]["properties"], n
 
 
+def _ts(iso: str | None) -> float:
+    try:
+        return datetime.fromisoformat(iso).timestamp() if iso else 0.0
+    except ValueError:
+        return 0.0
+
+
+def _published_for(city_id: str, st: dict, local_files: list) -> dict | None:
+    """The city's reports in R2, unless a build on this server is under way or is newer."""
+    pub = published().city(city_id) if published().enabled else None
+    if pub is None or st.get("state") in ("running", "queued"):
+        return None
+    if local_files and st.get("state") == "done" and _ts(st.get("finished_at")) > _ts(pub.get("built_at")):
+        return None
+    return pub
+
+
 def _summary(city_id: str, props: dict, n: int) -> dict:
     st = report_jobs().status(city_id)
     files, zp = report_jobs().files(city_id)
+    pub = _published_for(city_id, st, files)
+    if pub is not None:
+        nf, total = len(pub["files"]), pub.get("total") or len(pub["files"])
+        failed = pub.get("failed", [])
+        msg = f"{nf} of {total} reports built" + (f"; failed: {'; '.join(failed)}" if failed else "")
+        return {
+            "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
+            "n_water_bodies": n, "n_reports_expected": n + (1 if n >= 2 else 0),
+            "estimate_seconds": round((n + (1 if n >= 2 else 0)) * _seconds_per_report(st) + 20),
+            "status": "done", "stage": "done", "done": total, "total": total, "message": msg,
+            "queue_position": None, "requested_at": pub.get("built_at"), "started_at": pub.get("built_at"),
+            "finished_at": pub.get("built_at"), "seconds": pub.get("seconds"), "failed": failed,
+            "n_files": nf, "has_zip": bool(pub.get("zip")), "outdated": False, "published": True,
+        }
     dv = _data_version(city_id)
     ready = st.get("state") == "done" and bool(files)
     return {
@@ -148,7 +179,7 @@ def list_reports():
 def city_report(city_id):
     props, n = _city_or_404(city_id)
     out = _summary(city_id, props, n)
-    files, _ = report_jobs().files(city_id)
+    files = published().files(city_id) if out.get("published") else report_jobs().files(city_id)[0]
     u = current_user()
     out.update(files=files, can_generate=has_role(u, _role()), can_download=has_role(u, _role()),
                role_needed=_role())
@@ -180,6 +211,11 @@ def report_file(city_id, name):
     _city_or_404(city_id)
     if not SAFE_FILE.match(name):
         abort(400)
+    if _published_for(city_id, report_jobs().status(city_id), report_jobs().files(city_id)[0]):
+        url = published().url(city_id, name)
+        if url:
+            _log(f"report:{city_id}/{name}", "report_file")
+            return redirect(url, code=302)
     f = report_jobs().find_file(city_id, name)
     if f is None:
         abort(404, description="Report not found. Build the reports of this city first.")
@@ -193,7 +229,12 @@ def report_file(city_id, name):
 @limiter.limit("60 per hour")
 def report_zip(city_id):
     _city_or_404(city_id)
-    _, zp = report_jobs().files(city_id)
+    files, zp = report_jobs().files(city_id)
+    if _published_for(city_id, report_jobs().status(city_id), files):
+        url = published().url(city_id)
+        if url:
+            _log(f"reports_zip:{city_id}", "report_zip")
+            return redirect(url, code=302)
     if zp is None:
         abort(404, description="No reports yet. Build the reports of this city first.")
     _log(f"reports_zip:{city_id}", "report_zip")

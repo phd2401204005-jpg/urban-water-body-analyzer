@@ -5,6 +5,7 @@ from flask import current_app, session
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 
+from app.published import PublishedReports
 from app.reports import ReportJobs
 from app.storage import RequestStore, UserStore
 from app.store import DataStore
@@ -25,6 +26,9 @@ def init_stores(app) -> None:
     c = app.config
     app.extensions["uwba_reports"] = ReportJobs(c["REPORTS_DIR"], c["REPORTS_SCRIPT"], c["REPORTS_PYTHON"],
                                                 c["DATA_DIR"], c["REPORTS_CACHE_DIR"], c["REPORTS_TIMEOUT_S"])
+    app.extensions["uwba_published"] = PublishedReports(c["REPORTS_MANIFEST"], c["R2_ACCOUNT_ID"],
+                                                        c["R2_ACCESS_KEY_ID"], c["R2_SECRET_ACCESS_KEY"],
+                                                        c["R2_BUCKET"])
 
 
 def data() -> DataStore:
@@ -37,6 +41,10 @@ def users() -> UserStore:
 
 def report_jobs() -> ReportJobs:
     return current_app.extensions["uwba_reports"]
+
+
+def published() -> PublishedReports:
+    return current_app.extensions["uwba_published"]
 
 
 def requests_store() -> RequestStore:

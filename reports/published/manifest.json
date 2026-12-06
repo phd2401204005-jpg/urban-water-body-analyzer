@@ -1,0 +1,43 @@
+{
+ "cities": {
+  "agra": {
+   "city_name": "Agra",
+   "built_at": "2026-12-06T14:30:49+0530",
+   "seconds": 30,
+   "total": 4,
+   "failed": [],
+   "files": [
+    {
+     "name": "00_Agra_All_Water_Bodies_Comparison_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/00_Agra_All_Water_Bodies_Comparison_Report.docx",
+     "size_bytes": 576056,
+     "kind": "comparison"
+    },
+    {
+     "name": "WB-01_Water_Body_near_Railway_Colony_WB_1_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/WB-01_Water_Body_near_Railway_Colony_WB_1_Report.docx",
+     "size_bytes": 1941170,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-02_Water_Body_near_Agra_Cantonment_WB_2_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/WB-02_Water_Body_near_Agra_Cantonment_WB_2_Report.docx",
+     "size_bytes": 1918285,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-03_Water_Body_3_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/WB-03_Water_Body_3_Report.docx",
+     "size_bytes": 1858151,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Agra_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/Agra_reports.zip",
+    "size_bytes": 6255950
+   }
+  }
+ },
+ "updated_at": "2026-12-06T14:38:27+0530"
+}
