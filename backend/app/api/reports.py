@@ -193,6 +193,14 @@ def start_reports(city_id):
     props, n = _city_or_404(city_id)
     if n == 0:
         abort(400, description=f"{props.get('name')} has no mapped water bodies, so there is nothing to report.")
+    if published().enabled and not current_app.config["REPORTS_SERVER_BUILD"]:
+        # Reports are built on the project computer and published (reports/build_all.py). Building here is
+        # many times slower and is lost whenever the server restarts, so it is not started.
+        if published().city(city_id):
+            abort(409, description=f"The reports of {props.get('name')} are already built. Use the download "
+                                   f"buttons below.")
+        abort(409, description=f"The reports of {props.get('name')} are being prepared and will appear on this "
+                               f"page soon. Please check back later.")
     u = current_user()
     try:
         report_jobs().start(city_id, u["email"] if u else None, _data_version(city_id))
