@@ -37,7 +37,413 @@
     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agra/Agra_reports.zip",
     "size_bytes": 6255950
    }
+  },
+  "agartala": {
+   "city_name": "Agartala",
+   "built_at": "2026-12-06T14:34:42+0530",
+   "seconds": 229,
+   "total": 11,
+   "failed": [],
+   "files": [
+    {
+     "name": "00_Agartala_All_Water_Bodies_Comparison_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/00_Agartala_All_Water_Bodies_Comparison_Report.docx",
+     "size_bytes": 1051757,
+     "kind": "comparison"
+    },
+    {
+     "name": "WB-01_College_Tilla_Lake_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-01_College_Tilla_Lake_Report.docx",
+     "size_bytes": 1791666,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-02_Kalibari_Lake_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-02_Kalibari_Lake_Report.docx",
+     "size_bytes": 1735492,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-03_Jagannath_Lake_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-03_Jagannath_Lake_Report.docx",
+     "size_bytes": 1758439,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-04_Water_Body_near_Badharghat_WB_4_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-04_Water_Body_near_Badharghat_WB_4_Report.docx",
+     "size_bytes": 1738794,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-05_Water_Body_near_Badharghat_WB_5_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-05_Water_Body_near_Badharghat_WB_5_Report.docx",
+     "size_bytes": 1815020,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-06_Water_Body_6_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-06_Water_Body_6_Report.docx",
+     "size_bytes": 1794026,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-07_Water_Body_near_Badharghat_WB_7_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-07_Water_Body_near_Badharghat_WB_7_Report.docx",
+     "size_bytes": 1788906,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-08_Water_Body_near_Radha_Nagar_WB_8_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-08_Water_Body_near_Radha_Nagar_WB_8_Report.docx",
+     "size_bytes": 1796755,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-09_Water_Body_near_Abhay_Nagar_WB_9_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-09_Water_Body_near_Abhay_Nagar_WB_9_Report.docx",
+     "size_bytes": 1807135,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-10_Water_Body_near_Badharghat_WB_10_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/WB-10_Water_Body_near_Badharghat_WB_10_Report.docx",
+     "size_bytes": 1810899,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Agartala_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-agartala/Agartala_reports.zip",
+    "size_bytes": 18754939
+   }
+  },
+  "ahmedabad": {
+   "city_name": "Ahmedabad",
+   "built_at": "2026-12-07T09:22:02+0530",
+   "seconds": 67640,
+   "total": 36,
+   "failed": [],
+   "files": [
+    {
+     "name": "00_Ahmedabad_All_Water_Bodies_Comparison_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/00_Ahmedabad_All_Water_Bodies_Comparison_Report.docx",
+     "size_bytes": 1989337,
+     "kind": "comparison"
+    },
+    {
+     "name": "WB-01_Water_Body_near_Madhupura_WB_1_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-01_Water_Body_near_Madhupura_WB_1_Report.docx",
+     "size_bytes": 1950098,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-02_Water_Body_near_DaniLimda_WB_2_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-02_Water_Body_near_DaniLimda_WB_2_Report.docx",
+     "size_bytes": 1737720,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-03_Water_Body_near_Rambag_WB_3_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-03_Water_Body_near_Rambag_WB_3_Report.docx",
+     "size_bytes": 1871911,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-04_Water_Body_near_Shastri_Nagar_WB_4_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-04_Water_Body_near_Shastri_Nagar_WB_4_Report.docx",
+     "size_bytes": 1876693,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-05_Water_Body_near_Makarba_WB_5_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-05_Water_Body_near_Makarba_WB_5_Report.docx",
+     "size_bytes": 2088257,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-06_Water_Body_near_DaniLimda_WB_6_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-06_Water_Body_near_DaniLimda_WB_6_Report.docx",
+     "size_bytes": 1817793,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-07_Water_Body_near_Bhat_WB_7_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-07_Water_Body_near_Bhat_WB_7_Report.docx",
+     "size_bytes": 1693810,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-08_Water_Body_near_Isanpur_WB_8_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-08_Water_Body_near_Isanpur_WB_8_Report.docx",
+     "size_bytes": 1645683,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-09_Water_Body_near_Shah_E_Alam_Roza_WB_9_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-09_Water_Body_near_Shah_E_Alam_Roza_WB_9_Report.docx",
+     "size_bytes": 1748891,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-10_Water_Body_near_Piplaj_WB_10_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-10_Water_Body_near_Piplaj_WB_10_Report.docx",
+     "size_bytes": 1787948,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-11_Water_Body_near_Makarba_WB_11_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-11_Water_Body_near_Makarba_WB_11_Report.docx",
+     "size_bytes": 1407733,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-12_Water_Body_near_Nava_Naroda_WB_12_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-12_Water_Body_near_Nava_Naroda_WB_12_Report.docx",
+     "size_bytes": 1819900,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-13_Water_Body_near_Ramol_Jantanagar_WB_13_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-13_Water_Body_near_Ramol_Jantanagar_WB_13_Report.docx",
+     "size_bytes": 1897680,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-14_Water_Body_near_Isanpur_WB_14_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-14_Water_Body_near_Isanpur_WB_14_Report.docx",
+     "size_bytes": 1845787,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-15_Water_Body_15_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-15_Water_Body_15_Report.docx",
+     "size_bytes": 1908051,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-16_Water_Body_near_Ghuma_WB_16_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-16_Water_Body_near_Ghuma_WB_16_Report.docx",
+     "size_bytes": 1963241,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-17_Water_Body_near_Piplaj_WB_17_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-17_Water_Body_near_Piplaj_WB_17_Report.docx",
+     "size_bytes": 1806956,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-18_Water_Body_near_Gota_WB_18_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-18_Water_Body_near_Gota_WB_18_Report.docx",
+     "size_bytes": 1981523,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-19_Water_Body_near_Makarba_WB_19_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-19_Water_Body_near_Makarba_WB_19_Report.docx",
+     "size_bytes": 1825830,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-20_Water_Body_near_Ghuma_WB_20_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-20_Water_Body_near_Ghuma_WB_20_Report.docx",
+     "size_bytes": 1874800,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-21_Water_Body_near_Makarba_WB_21_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-21_Water_Body_near_Makarba_WB_21_Report.docx",
+     "size_bytes": 1783041,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-22_Water_Body_22_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-22_Water_Body_22_Report.docx",
+     "size_bytes": 1876185,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-23_Water_Body_near_Makarba_WB_23_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-23_Water_Body_near_Makarba_WB_23_Report.docx",
+     "size_bytes": 1955293,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-24_Water_Body_near_Thaltej_WB_24_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-24_Water_Body_near_Thaltej_WB_24_Report.docx",
+     "size_bytes": 1890089,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-25_Water_Body_near_Makarba_WB_25_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-25_Water_Body_near_Makarba_WB_25_Report.docx",
+     "size_bytes": 1686841,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-26_Water_Body_near_Narol_gam_WB_26_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-26_Water_Body_near_Narol_gam_WB_26_Report.docx",
+     "size_bytes": 1886261,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-27_Water_Body_near_Gota_WB_27_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-27_Water_Body_near_Gota_WB_27_Report.docx",
+     "size_bytes": 1988860,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-28_Water_Body_near_Vastral_WB_28_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-28_Water_Body_near_Vastral_WB_28_Report.docx",
+     "size_bytes": 1908907,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-29_Water_Body_near_Vastrapur_WB_29_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-29_Water_Body_near_Vastrapur_WB_29_Report.docx",
+     "size_bytes": 1720897,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-30_Water_Body_near_Piplaj_WB_30_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-30_Water_Body_near_Piplaj_WB_30_Report.docx",
+     "size_bytes": 1728431,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-31_Water_Body_31_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-31_Water_Body_31_Report.docx",
+     "size_bytes": 1882439,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-32_Water_Body_near_New_Ranip_WB_32_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-32_Water_Body_near_New_Ranip_WB_32_Report.docx",
+     "size_bytes": 1664238,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-33_Water_Body_33_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-33_Water_Body_33_Report.docx",
+     "size_bytes": 1842096,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-34_Water_Body_near_Ramol_Jantanagar_WB_34_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-34_Water_Body_near_Ramol_Jantanagar_WB_34_Report.docx",
+     "size_bytes": 1594911,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-35_Water_Body_near_Bhat_WB_35_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/WB-35_Water_Body_near_Bhat_WB_35_Report.docx",
+     "size_bytes": 1780398,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Ahmedabad_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ahmedabad/Ahmedabad_reports.zip",
+    "size_bytes": 65274679
+   }
+  },
+  "ajmer": {
+   "city_name": "Ajmer",
+   "built_at": "2026-12-07T14:31:04+0530",
+   "seconds": 26,
+   "total": 3,
+   "failed": [],
+   "files": [
+    {
+     "name": "00_Ajmer_All_Water_Bodies_Comparison_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ajmer/00_Ajmer_All_Water_Bodies_Comparison_Report.docx",
+     "size_bytes": 715681,
+     "kind": "comparison"
+    },
+    {
+     "name": "WB-01_Ana_Sagar_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ajmer/WB-01_Ana_Sagar_Report.docx",
+     "size_bytes": 1908167,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-02_Water_Body_2_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ajmer/WB-02_Water_Body_2_Report.docx",
+     "size_bytes": 1809710,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Ajmer_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-ajmer/Ajmer_reports.zip",
+    "size_bytes": 4407774
+   }
+  },
+  "aligarh": {
+   "city_name": "Aligarh",
+   "built_at": "2026-12-07T09:23:58+0530",
+   "seconds": 84,
+   "total": 5,
+   "failed": [],
+   "files": [
+    {
+     "name": "00_Aligarh_All_Water_Bodies_Comparison_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/00_Aligarh_All_Water_Bodies_Comparison_Report.docx",
+     "size_bytes": 820898,
+     "kind": "comparison"
+    },
+    {
+     "name": "WB-01_Water_Body_1_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/WB-01_Water_Body_1_Report.docx",
+     "size_bytes": 1627022,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-02_Water_Body_2_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/WB-02_Water_Body_2_Report.docx",
+     "size_bytes": 1680527,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-03_Water_Body_3_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/WB-03_Water_Body_3_Report.docx",
+     "size_bytes": 1699398,
+     "kind": "waterbody"
+    },
+    {
+     "name": "WB-04_Water_Body_near_Chirauliya_WB_4_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/WB-04_Water_Body_near_Chirauliya_WB_4_Report.docx",
+     "size_bytes": 1745379,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Aligarh_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-aligarh/Aligarh_reports.zip",
+    "size_bytes": 7517496
+   }
+  },
+  "amaravathi": {
+   "city_name": "Amaravathi",
+   "built_at": "2026-12-07T14:30:52+0530",
+   "seconds": 14,
+   "total": 1,
+   "failed": [],
+   "files": [
+    {
+     "name": "WB-01_Water_Body_near_Dharanikota_WB_1_Report.docx",
+     "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-amaravathi/WB-01_Water_Body_near_Dharanikota_WB_1_Report.docx",
+     "size_bytes": 1865061,
+     "kind": "waterbody"
+    }
+   ],
+   "zip": {
+    "name": "Amaravathi_reports.zip",
+    "url": "https://github.com/phd2401204005-jpg/urban-water-body-analyzer/releases/download/reports-amaravathi/Amaravathi_reports.zip",
+    "size_bytes": 1853206
+   }
   }
  },
- "updated_at": "2026-12-06T14:38:27+0530"
+ "updated_at": "2026-12-07T14:32:48+0530"
 }
