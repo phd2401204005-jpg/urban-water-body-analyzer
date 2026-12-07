@@ -141,6 +141,7 @@ def area_map(wbs, bounds, W, H, path, boundary=None, label=True, highlight=None,
     hpx = wpx * H / W
     x0, y0, x1, y1 = cx - wpx / 2, cy - hpx / 2, cx + wpx / 2, cy + hpx / 2
     tx0, ty0, tx1, ty1 = int(x0 // 256), int(y0 // 256), int(x1 // 256), int(y1 // 256)
+    mr.prefetch_tiles(z, tx0, ty0, tx1, ty1)
     mos = {}
     for layer in ("img", "lbl"):
         im = Image.new("RGBA", ((tx1 - tx0 + 1) * 256, (ty1 - ty0 + 1) * 256))

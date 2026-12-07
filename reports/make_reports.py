@@ -310,7 +310,7 @@ def osm_names(features, city="indore"):
         s = min(g.bounds[1] for g in geoms) - 0.01
         e = max(g.bounds[2] for g in geoms) + 0.01
         n = max(g.bounds[3] for g in geoms) + 0.01
-        q = (f'[out:json][timeout:180];(way["natural"="water"]({s},{w},{n},{e});'
+        q = (f'[out:json][timeout:60];(way["natural"="water"]({s},{w},{n},{e});'
              f'relation["natural"="water"]({s},{w},{n},{e});way["landuse"="reservoir"]({s},{w},{n},{e});'
              f'relation["landuse"="reservoir"]({s},{w},{n},{e});way["water"]({s},{w},{n},{e});'
              f'relation["water"]({s},{w},{n},{e}););out center tags;')
@@ -319,7 +319,7 @@ def osm_names(features, city="indore"):
                                      data=urllib.parse.urlencode({"data": q}).encode(),
                                      headers={"User-Agent": "uwba-report-builder"})
         try:
-            raw = urllib.request.urlopen(req, timeout=200).read()
+            raw = urllib.request.urlopen(req, timeout=75).read()
             json.loads(raw)["elements"]
         except Exception as e:  # no names from OSM this time; the next run tries again
             print(f"OpenStreetMap names not available ({e}); using localities only", flush=True)
@@ -798,9 +798,21 @@ def tile(layer, z, x, y):
                 time.sleep(2 + 3 * attempt)
         else:
             raise RuntimeError(f"could not download map tile {url}")
-        with open(path, "wb") as fh:
+        tmp = f"{path}.{os.getpid()}.part"   # several builds can run at once: never leave half a tile
+        with open(tmp, "wb") as fh:
             fh.write(data)
+        os.replace(tmp, path)
     return Image.open(path).convert("RGBA")
+
+
+def prefetch_tiles(z, tx0, ty0, tx1, ty1, layers=("img", "lbl")):
+    """Download the tiles of a map 8 at a time (one after another, a big map waited minutes)."""
+    from concurrent.futures import ThreadPoolExecutor
+    jobs = [(layer, z, tx, ty) for layer in layers for tx in range(tx0, tx1 + 1) for ty in range(ty0, ty1 + 1)
+            if not os.path.exists(os.path.join(CACHE, "tiles", layer, str(z), str(tx), f"{ty}.png"))]
+    if jobs:
+        with ThreadPoolExecutor(8) as ex:
+            list(ex.map(lambda j: tile(*j), jobs))
 
 
 def lonlat_px(lon, lat, z):
@@ -824,6 +836,7 @@ def satellite_map(wb: WB, path):
     hpx = wpx * H / W
     x0, y0, x1, y1 = cx - wpx / 2, cy - hpx / 2, cx + wpx / 2, cy + hpx / 2
     tx0, ty0, tx1, ty1 = int(x0 // 256), int(y0 // 256), int(x1 // 256), int(y1 // 256)
+    prefetch_tiles(z, tx0, ty0, tx1, ty1)
     mos = {}
     for layer in ("img", "lbl"):
         im = Image.new("RGBA", ((tx1 - tx0 + 1) * 256, (ty1 - ty0 + 1) * 256))
