@@ -48,6 +48,8 @@ class Config:
     # Build reports on this server when asked. Off by default once reports are published from the
     # project computer (reports/published/manifest.json exists): see app/published.py.
     REPORTS_SERVER_BUILD = _bool("REPORTS_SERVER_BUILD", False)
+    # GitHub repository whose releases (reports-<city_id>) hold the published reports
+    REPORTS_GITHUB_REPO = os.environ.get("REPORTS_GITHUB_REPO", "phd2401204005-jpg/urban-water-body-analyzer")
     # Reports built on a desktop computer and stored in Cloudflare R2 (reports/build_all.py, publish_r2.py)
     REPORTS_MANIFEST = _path("REPORTS_MANIFEST", "../reports/published/manifest.json")
     R2_ACCOUNT_ID = os.environ.get("R2_ACCOUNT_ID", "")

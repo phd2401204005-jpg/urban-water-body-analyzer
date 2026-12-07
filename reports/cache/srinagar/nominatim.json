@@ -1,0 +1,45 @@
+{
+ "twj4p6wmr": {
+  "suburb": "Nishat",
+  "city": "Srinagar",
+  "state_district": "Srinagar",
+  "state": "Jammu and Kashmir",
+  "ISO3166-2-lvl4": "IN-JK",
+  "postcode": "191121",
+  "country": "India",
+  "country_code": "in"
+ },
+ "twj1ydjkd": {
+  "suburb": "Rajbagh",
+  "city": "Srinagar",
+  "state_district": "Srinagar",
+  "state": "Jammu and Kashmir",
+  "ISO3166-2-lvl4": "IN-JK",
+  "postcode": "190008",
+  "country": "India",
+  "country_code": "in"
+ },
+ "twj4jy68p": {
+  "neighbourhood": "Said pora",
+  "suburb": "Zunimar",
+  "city": "Srinagar",
+  "county": "گاندربل تحصیل",
+  "state_district": "Ganderbal",
+  "state": "Jammu and Kashmir",
+  "ISO3166-2-lvl4": "IN-JK",
+  "postcode": "190011",
+  "country": "India",
+  "country_code": "in"
+ },
+ "twj4nfc0y": {
+  "quarter": "Baghwanpora",
+  "suburb": "Lal Bazar",
+  "city": "Srinagar",
+  "state_district": "Srinagar",
+  "state": "Jammu and Kashmir",
+  "ISO3166-2-lvl4": "IN-JK",
+  "postcode": "190023",
+  "country": "India",
+  "country_code": "in"
+ }
+}

@@ -1,0 +1,357 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T08:56:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 38718944,
+  "center": {
+    "lat": 27.1523028,
+    "lon": 77.9895766
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 38718964,
+  "center": {
+    "lat": 27.1536685,
+    "lon": 77.9880231
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 131354432,
+  "center": {
+    "lat": 27.1638888,
+    "lon": 77.9958272
+  },
+  "tags": {
+    "natural": "water",
+    "source:position": "Bing Imagery 2011",
+    "source:tracer": "scanaerial",
+    "source:zoomlevel": "16"
+  }
+},
+{
+  "type": "way",
+  "id": 304972560,
+  "center": {
+    "lat": 27.1447050,
+    "lon": 78.0167701
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 307530810,
+  "center": {
+    "lat": 27.1362879,
+    "lon": 78.0016824
+  },
+  "tags": {
+    "name": "FIROZ KHAN TAAL",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 307531708,
+  "center": {
+    "lat": 27.1379002,
+    "lon": 78.0028409
+  },
+  "tags": {
+    "name": "TAALFIROZ KHAN POND",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 345993092,
+  "center": {
+    "lat": 27.1429175,
+    "lon": 77.9502509
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 345994527,
+  "center": {
+    "lat": 27.1408707,
+    "lon": 77.9578948
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 345994532,
+  "center": {
+    "lat": 27.1412342,
+    "lon": 77.9597974
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 345998240,
+  "center": {
+    "lat": 27.1353712,
+    "lon": 77.9541446
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346253731,
+  "center": {
+    "lat": 27.1316383,
+    "lon": 77.9794261
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255283,
+  "center": {
+    "lat": 27.1414926,
+    "lon": 77.9756568
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255285,
+  "center": {
+    "lat": 27.1415848,
+    "lon": 77.9735905
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255286,
+  "center": {
+    "lat": 27.1460636,
+    "lon": 77.9782565
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255287,
+  "center": {
+    "lat": 27.1419101,
+    "lon": 77.9650878
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255288,
+  "center": {
+    "lat": 27.1453086,
+    "lon": 77.9726815
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346255289,
+  "center": {
+    "lat": 27.1406230,
+    "lon": 77.9773876
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346295317,
+  "center": {
+    "lat": 27.1564521,
+    "lon": 78.0032869
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346305273,
+  "center": {
+    "lat": 27.1406587,
+    "lon": 78.0121265
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346808415,
+  "center": {
+    "lat": 27.1547803,
+    "lon": 77.9866184
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346808416,
+  "center": {
+    "lat": 27.1501774,
+    "lon": 77.9879840
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346809859,
+  "center": {
+    "lat": 27.1428648,
+    "lon": 77.9912110
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346809860,
+  "center": {
+    "lat": 27.1462654,
+    "lon": 77.9852655
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 346827348,
+  "center": {
+    "lat": 27.1367125,
+    "lon": 77.9982481
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346827351,
+  "center": {
+    "lat": 27.1373045,
+    "lon": 78.0001266
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346827357,
+  "center": {
+    "lat": 27.1376482,
+    "lon": 77.9978217
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346833221,
+  "center": {
+    "lat": 27.1309082,
+    "lon": 78.0152170
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 346833737,
+  "center": {
+    "lat": 27.1351065,
+    "lon": 78.0068340
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1552717969,
+  "center": {
+    "lat": 27.1532592,
+    "lon": 78.0309119
+  },
+  "tags": {
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1572053999,
+  "center": {
+    "lat": 27.1410186,
+    "lon": 77.9886897
+  },
+  "tags": {
+    "natural": "water"
+  }
+}
+
+  ]
+}

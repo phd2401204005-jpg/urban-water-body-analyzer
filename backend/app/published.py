@@ -13,9 +13,12 @@ import hashlib
 import hmac
 import json
 import threading
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
+
+import requests
 
 
 def _q(s: str, safe: str = "-_.~") -> str:
@@ -53,13 +56,101 @@ def presign_get(account_id: str, access_key: str, secret_key: str, bucket: str, 
     return f"https://{host}{path}?{query}&X-Amz-Signature={sig}"
 
 
+def _ts(iso: str | None) -> float:
+    try:
+        return datetime.fromisoformat(iso).timestamp() if iso else 0.0
+    except ValueError:
+        return 0.0
+
+
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
 class PublishedReports:
-    def __init__(self, manifest: Path, account_id: str, access_key: str, secret_key: str, bucket: str):
+    """Committed manifest + newer builds found in the GitHub releases + build requests for GitHub Actions.
+
+    Generate on the reports page records a request (requests.json). The workflow
+    .github/workflows/city-reports.yml asks for the requests every few minutes (GET /api/reports/requests),
+    builds those cities and uploads them to the release reports-<city_id>, with a manifest.json. This
+    class reads that manifest, so a new build shows up without a redeploy.
+    """
+    REQUEST_TIMEOUT_S = 3 * 3600  # a request not built by then is reported as failed
+
+    def __init__(self, manifest: Path, account_id: str, access_key: str, secret_key: str, bucket: str,
+                 storage: Path | None = None, github_repo: str = ""):
         self.manifest = manifest
         self.creds = (account_id, access_key, secret_key, bucket)
-        self._lock = threading.Lock()
+        self.repo = github_repo
+        self._lock = threading.RLock()  # refresh() calls city() while holding it
         self._mtime = None
         self._cities: dict = {}
+        self._req_path = (storage / "report_requests.json") if storage else None
+        self._overlay_path = (storage / "report_overlay.json") if storage else None
+        self._requests: dict = self._read(self._req_path)
+        self._overlay: dict = self._read(self._overlay_path)
+        self._checked: dict[str, float] = {}
+
+    @staticmethod
+    def _read(p: Path | None) -> dict:
+        try:
+            return json.loads(p.read_text(encoding="utf-8")) if p and p.exists() else {}
+        except (OSError, ValueError):
+            return {}
+
+    @staticmethod
+    def _write(p: Path | None, data: dict) -> None:
+        if not p:
+            return
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(p)
+
+    # ---------------- build requests (GitHub Actions)
+    def request(self, city_id: str, by: str | None) -> dict:
+        with self._lock:
+            self._requests[city_id] = {"requested_at": _now_iso(), "requested_by": by}
+            self._write(self._req_path, self._requests)
+            self._checked.pop(city_id, None)
+            return self._requests[city_id]
+
+    def pending(self, city_id: str) -> dict | None:
+        return self._requests.get(city_id)
+
+    def all_pending(self) -> dict:
+        return dict(self._requests)
+
+    def expired(self, req: dict) -> bool:
+        return time.time() - _ts(req.get("requested_at")) > self.REQUEST_TIMEOUT_S
+
+    def refresh(self, city_id: str, every_s: float) -> None:
+        """Look for a newer build in the city's GitHub release (at most once every every_s seconds)."""
+        if not self.repo:
+            return
+        now = time.time()
+        if now - self._checked.get(city_id, 0) < every_s:
+            return
+        self._checked[city_id] = now
+        url = f"https://github.com/{self.repo}/releases/download/reports-{city_id}/manifest.json"
+        try:
+            r = requests.get(url, timeout=10)
+            if r.status_code != 200:
+                return
+            remote = r.json()
+        except (requests.RequestException, ValueError):
+            return
+        if not remote.get("files"):
+            return
+        with self._lock:
+            cur = self.city(city_id)
+            if cur is None or _ts(remote.get("built_at")) > _ts(cur.get("built_at")):
+                self._overlay[city_id] = remote
+                self._write(self._overlay_path, self._overlay)
+            req = self._requests.get(city_id)
+            if req and _ts(remote.get("built_at")) >= _ts(req["requested_at"]):
+                del self._requests[city_id]
+                self._write(self._req_path, self._requests)
 
     @property
     def enabled(self) -> bool:
@@ -76,7 +167,10 @@ class PublishedReports:
             return self._cities
 
     def city(self, city_id: str) -> dict | None:
-        return self._load().get(city_id)
+        a, b = self._load().get(city_id), self._overlay.get(city_id)
+        if a and b:
+            return b if _ts(b.get("built_at")) > _ts(a.get("built_at")) else a
+        return a or b
 
     def files(self, city_id: str) -> list[dict]:
         c = self.city(city_id)

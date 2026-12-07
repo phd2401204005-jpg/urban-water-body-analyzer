@@ -28,7 +28,8 @@ def init_stores(app) -> None:
                                                 c["DATA_DIR"], c["REPORTS_CACHE_DIR"], c["REPORTS_TIMEOUT_S"])
     app.extensions["uwba_published"] = PublishedReports(c["REPORTS_MANIFEST"], c["R2_ACCOUNT_ID"],
                                                         c["R2_ACCESS_KEY_ID"], c["R2_SECRET_ACCESS_KEY"],
-                                                        c["R2_BUCKET"])
+                                                        c["R2_BUCKET"], storage=c["STORAGE_DIR"],
+                                                        github_repo=c["REPORTS_GITHUB_REPO"])
 
 
 def data() -> DataStore:

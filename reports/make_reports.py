@@ -369,20 +369,24 @@ def localities(features, city="indore", city_name="Indore"):
     else:
         data = {}
     changed = False
+    fails = 0
     for f in features:
         p = f["properties"]
         if p["wb_uid"] in data:
             continue
+        if fails >= 3:  # the service is not answering: build without these names rather than wait
+            break
         url = (f"https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat={p['centroid_lat']}"
                f"&lon={p['centroid_lon']}&zoom=16&addressdetails=1&accept-language=en")
         try:
             r = json.loads(urllib.request.urlopen(urllib.request.Request(
-                url, headers={"User-Agent": "uwba-report-builder/1.0"}), timeout=60).read())
+                url, headers={"User-Agent": "uwba-report-builder/1.0"}), timeout=20).read())
             data[p["wb_uid"]] = r.get("address", {})
             changed = True
+            fails = 0
             time.sleep(1.2)
         except Exception:  # not cached, so the next run asks again
-            pass
+            fails += 1
     if changed:
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)

@@ -1,0 +1,102 @@
+# Builds the Word reports of the cities requested on the website's Reports page and publishes them
+# to the GitHub release reports-<city_id>, where the backend finds them (backend/app/published.py).
+# Runs every 5 minutes; a run with no requests ends after a few seconds. Can also be started by hand
+# (Actions > City reports > Run workflow) with a list of city ids.
+name: City reports
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "City ids separated by spaces (empty: the requests from the website)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: city-reports
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      BACKEND: https://urban-water-body-analyzer.onrender.com
+    steps:
+      - name: Find the requested cities
+        id: req
+        env:
+          INPUT_CITIES: ${{ inputs.cities }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, urllib.request
+          from datetime import datetime
+
+          def get(url, timeout):
+              with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "uwba-actions"}),
+                                          timeout=timeout) as r:
+                  return json.loads(r.read())
+
+          def ts(s):
+              try:
+                  return datetime.fromisoformat(s).timestamp()
+              except Exception:
+                  return 0.0
+
+          cities = os.environ.get("INPUT_CITIES", "").split()
+          if not cities:
+              try:  # the free server may be asleep: give it time to wake up
+                  reqs = get(os.environ["BACKEND"] + "/api/reports/requests", 150)["cities"]
+              except Exception as e:
+                  print(f"::warning::could not read the requests: {e}", file=__import__("sys").stderr)
+                  reqs = []
+              for r in reqs:
+                  c = r["city_id"]
+                  try:  # already built since the request (an earlier run): skip
+                      m = get(f"https://github.com/{os.environ['REPO']}/releases/download/reports-{c}/manifest.json", 30)
+                      if ts(m.get("built_at")) >= ts(r["requested_at"]):
+                          continue
+                  except Exception:
+                      pass
+                  cities.append(c)
+          print("cities=" + " ".join(c for c in cities if c.replace("-", "").replace("_", "").isalnum()))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.req.outputs.cities != ''
+
+      - uses: actions/setup-python@v5
+        if: steps.req.outputs.cities != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install
+        if: steps.req.outputs.cities != ''
+        run: pip install -r backend/requirements.txt
+
+      - name: Map tiles from earlier runs
+        if: steps.req.outputs.cities != ''
+        uses: actions/cache@v4
+        with:
+          path: reports/cache/tiles
+          key: tiles-${{ github.run_id }}
+          restore-keys: tiles-
+
+      - name: Build
+        if: steps.req.outputs.cities != ''
+        run: python -u reports/build_all.py --force --workers 4 --city ${{ steps.req.outputs.cities }}
+
+      - name: Publish
+        if: steps.req.outputs.cities != ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -u reports/publish_github.py ${{ steps.req.outputs.cities }}

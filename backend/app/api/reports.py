@@ -117,7 +117,42 @@ def _published_for(city_id: str, st: dict, local_files: list) -> dict | None:
     return pub
 
 
-def _summary(city_id: str, props: dict, n: int) -> dict:
+def _github_builds() -> bool:
+    """Reports are built by GitHub Actions on request, not on this (slow, restarting) server."""
+    return published().enabled and not current_app.config["REPORTS_SERVER_BUILD"]
+
+
+def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
+    """look: also check the city's GitHub release for a newer build (single-city requests)."""
+    expected = n + (1 if n >= 2 else 0)
+    if _github_builds():
+        req = published().pending(city_id)
+        if look or req:
+            published().refresh(city_id, every_s=15 if req else 300)
+            req = published().pending(city_id)
+        if req and not published().expired(req):
+            el = max(0.0, _elapsed(req["requested_at"]) or 0.0)
+            return {
+                "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
+                "n_water_bodies": n, "n_reports_expected": expected,
+                # the page shows (reports left) x estimate / expected: here that is the time left
+                "estimate_seconds": round(max(60.0, 12 * 60 - el)),
+                "status": "running", "stage": "github", "done": 0, "total": expected,
+                "message": "Building on GitHub. The reports are usually ready 5 to 15 minutes after the request.",
+                "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
+                "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
+                "outdated": False,
+            }
+        if req and not published().city(city_id):
+            return {
+                "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
+                "n_water_bodies": n, "n_reports_expected": expected, "estimate_seconds": 12 * 60,
+                "status": "failed", "stage": "failed", "done": 0, "total": expected,
+                "message": "The build on GitHub did not finish. Please generate the reports again.",
+                "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
+                "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
+                "outdated": False,
+            }
     st = report_jobs().status(city_id)
     files, zp = report_jobs().files(city_id)
     pub = _published_for(city_id, st, files)
@@ -174,11 +209,20 @@ def list_reports():
                    role_needed=_role())
 
 
+@bp.get("/reports/requests")
+@limiter.limit("120 per hour")
+def build_requests():
+    """Cities waiting to be built, for the GitHub Actions workflow (only city ids and times)."""
+    pend = published().all_pending() if _github_builds() else {}
+    return jsonify(cities=[{"city_id": c, "requested_at": r["requested_at"]} for c, r in sorted(pend.items())
+                           if not published().expired(r)])
+
+
 @bp.get("/reports/<city_id>")
 @view_required
 def city_report(city_id):
     props, n = _city_or_404(city_id)
-    out = _summary(city_id, props, n)
+    out = _summary(city_id, props, n, look=True)
     files = published().files(city_id) if out.get("published") else report_jobs().files(city_id)[0]
     u = current_user()
     out.update(files=files, can_generate=has_role(u, _role()), can_download=has_role(u, _role()),
@@ -193,15 +237,18 @@ def start_reports(city_id):
     props, n = _city_or_404(city_id)
     if n == 0:
         abort(400, description=f"{props.get('name')} has no mapped water bodies, so there is nothing to report.")
-    if published().enabled and not current_app.config["REPORTS_SERVER_BUILD"]:
-        # Reports are built on the project computer and published (reports/build_all.py). Building here is
-        # many times slower and is lost whenever the server restarts, so it is not started.
-        if published().city(city_id):
-            abort(409, description=f"The reports of {props.get('name')} are already built. Use the download "
-                                   f"buttons below.")
-        abort(409, description=f"The reports of {props.get('name')} are being prepared and will appear on this "
-                               f"page soon. Please check back later.")
     u = current_user()
+    if _github_builds():
+        # Built by GitHub Actions (.github/workflows/city-reports.yml), which picks up the request within
+        # a few minutes. Building here is many times slower and is lost whenever the server restarts.
+        req = published().pending(city_id)
+        if req and not published().expired(req):
+            abort(409, description="The reports of this city are already being built.")
+        published().request(city_id, u["email"] if u else None)
+        _log(f"reports:{city_id}", "report_build")
+        out = _summary(city_id, props, n)
+        out.update(files=[], can_generate=True, can_download=True, role_needed=_role())
+        return jsonify(out), 202
     try:
         report_jobs().start(city_id, u["email"] if u else None, _data_version(city_id))
     except RuntimeError as e:

@@ -94,10 +94,11 @@ class GitHub:
                 return out
             page += 1
 
-    def upload(self, rel: dict, existing: dict, path: str, name: str, ctype: str) -> tuple[str, bool]:
+    def upload(self, rel: dict, existing: dict, path: str, name: str, ctype: str,
+               force: bool = False) -> tuple[str, bool]:
         size = os.path.getsize(path)
         a = existing.get(name)
-        if a and a["size"] == size and a["state"] == "uploaded":
+        if a and not force and a["size"] == size and a["state"] == "uploaded":
             return a["browser_download_url"], False
         if a:
             self.call("DELETE", f"{API}/repos/{self.repo}/releases/assets/{a['id']}")
@@ -149,14 +150,21 @@ def main():
         zurl, up = gh.upload(rel, existing, zpath, zname, "application/zip")
         sent += os.path.getsize(zpath) if up else 0
         keep.add(zname)
-        for name, a in existing.items():  # reports of an earlier build that no longer exist
-            if name not in keep:
-                gh.call("DELETE", f"{API}/repos/{gh.repo}/releases/assets/{a['id']}")
-        manifest["cities"][city] = {
+        entry = {
             "city_name": res.get("city_name"), "built_at": res["built_at"], "seconds": res["seconds"],
             "total": res.get("total"), "failed": res.get("failed", []), "files": files,
             "zip": {"name": zname, "url": zurl, "size_bytes": os.path.getsize(zpath)},
         }
+        # the release's own manifest: the backend reads it to see a new build without a redeploy
+        mpath = os.path.join(BUILT, city, "manifest.json")
+        with open(mpath, "w", encoding="utf-8") as fh:
+            json.dump(entry, fh, indent=1, ensure_ascii=False)
+        gh.upload(rel, existing, mpath, "manifest.json", "application/json", force=True)
+        keep.add("manifest.json")
+        for name, a in existing.items():  # reports of an earlier build that no longer exist
+            if name not in keep:
+                gh.call("DELETE", f"{API}/repos/{gh.repo}/releases/assets/{a['id']}")
+        manifest["cities"][city] = entry
         manifest["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
         os.makedirs(os.path.dirname(MANIFEST), exist_ok=True)
         with open(MANIFEST, "w", encoding="utf-8") as fh:  # saved after every city, so a stop loses nothing
