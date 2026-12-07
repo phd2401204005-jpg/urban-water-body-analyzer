@@ -64,40 +64,52 @@ def wanted(tries: dict) -> list[str]:
     return out
 
 
+def oidc_token() -> str | None:
+    """A token signed by GitHub that proves to the website this is the repository's report workflow."""
+    url, tok = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"), os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
+    if not url or not tok:
+        return None
+    req = urllib.request.Request(url + "&audience=uwba-reports", headers={"Authorization": f"Bearer {tok}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())["value"]
+
+
 class Progress:
-    """Posts each city's progress as progress.json in its release, where the website reads it."""
+    """Tells the website how each build is going (POST /api/reports/worker/<city>)."""
 
     def __init__(self):
-        self.gh = None
-        if TOKEN and REPO:
-            sys.path.insert(0, HERE)
-            from publish_github import GitHub
-            self.gh = GitHub(REPO, TOKEN)
         self.started: dict[str, str] = {}
         self.sent: dict[str, float] = {}
 
-    def post(self, city: str, done: int, total: int, message: str, force: bool = False) -> None:
-        if not self.gh or (not force and time.time() - self.sent.get(city, 0) < 10):
+    def post(self, city: str, state: str, done: int = 0, total: int = 0, message: str = "",
+             entry: dict | None = None, force: bool = False) -> None:
+        if not force and time.time() - self.sent.get(city, 0) < 8:
             return
         self.sent[city] = time.time()
-        try:
-            rel = self.gh.release(city, f"Reports: {city}")
-            path = os.path.join(BUILT, f"{city}.progress.json")
-            os.makedirs(BUILT, exist_ok=True)
-            with open(path, "w", encoding="utf-8") as fh:
-                json.dump({"started_at": self.started[city], "done": done, "total": total, "message": message,
-                           "updated_at": datetime.now().astimezone().isoformat(timespec="seconds")}, fh)
-            self.gh.upload(rel, self.gh.assets(rel), path, "progress.json", "application/json", force=True)
-        except Exception as e:  # progress is only for the page: never stop a build for it
-            print(f"progress not posted: {e}", flush=True)
+        body = {"state": state, "done": done, "total": total, "message": message,
+                "started_at": self.started.get(city), "entry": entry}
+        for attempt in range(3 if force else 1):
+            try:
+                tok = oidc_token()
+                if not tok:
+                    return
+                req = urllib.request.Request(f"{BACKEND}/api/reports/worker/{city}", data=json.dumps(body).encode(),
+                                             method="POST", headers={"Authorization": f"Bearer {tok}",
+                                                                     "Content-Type": "application/json",
+                                                                     "X-Requested-With": "XMLHttpRequest",
+                                                                     "User-Agent": "uwba-report-worker"})
+                urllib.request.urlopen(req, timeout=60).read()
+                return
+            except Exception as e:  # the status is only for the page: never stop a build for it
+                print(f"status not sent ({state}): {e}", flush=True)
+                time.sleep(5)
 
 
 def build(cities: list[str], prog: Progress) -> None:
     print(f"building {' '.join(cities)}", flush=True)
-    now = datetime.now().astimezone().isoformat(timespec="seconds")
     for c in cities:
-        prog.started[c] = now
-        prog.post(c, 0, 0, "Starting", force=True)
+        prog.started[c] = datetime.now().astimezone().isoformat(timespec="seconds")
+        prog.post(c, "running", 0, 0, "Starting", force=True)
     # one city at a time, its reports 4 at a time (a runner has 4 processors)
     for c in cities:
         proc = subprocess.Popen([sys.executable, "-u", os.path.join(HERE, "build_all.py"), "--force", "--workers", "1",
@@ -107,11 +119,36 @@ def build(cities: list[str], prog: Progress) -> None:
             print(line, end="", flush=True)
             m = re.match(r"\s*\[([\w-]+)\] (\d+)/(\d+) (.*)", line)
             if m and m.group(1) == c:
-                prog.post(c, int(m.group(2)), int(m.group(3)), m.group(4).strip())
+                prog.post(c, "running", int(m.group(2)), int(m.group(3)), m.group(4).strip())
         proc.wait()
-    built = [c for c in cities if os.path.exists(os.path.join(BUILT, c, "result.json"))]
-    if built:  # publishing replaces the release's files, progress.json included
-        subprocess.run([sys.executable, "-u", os.path.join(HERE, "publish_github.py"), *built])
+        if not os.path.exists(os.path.join(BUILT, c, "result.json")):
+            prog.post(c, "failed", message="The reports could not be built. Please generate them again.", force=True)
+            continue
+        prog.post(c, "running", 0, 0, "Uploading the reports", force=True)
+        subprocess.run([sys.executable, "-u", os.path.join(HERE, "publish_github.py"), c])
+        try:  # the city's manifest, written by publish_github.py: the files and their links
+            with open(os.path.join(BUILT, c, "manifest.json"), encoding="utf-8") as fh:
+                prog.post(c, "done", entry=json.load(fh), force=True)
+        except OSError:
+            prog.post(c, "failed", message="The reports could not be uploaded. Please generate them again.",
+                      force=True)
+
+
+def get_tiles() -> None:
+    """Map tiles saved on the project computer (release reports-tiles), so the maps need no downloads."""
+    url = f"https://github.com/{REPO}/releases/download/reports-tiles/tiles.zip"
+    dest = os.path.join(HERE, "cache")
+    try:
+        import zipfile
+        path = os.path.join(BUILT, "tiles.zip")
+        os.makedirs(BUILT, exist_ok=True)
+        urllib.request.urlretrieve(url, path)
+        with zipfile.ZipFile(path) as z:
+            z.extractall(dest)
+        os.remove(path)
+        print("map tiles ready", flush=True)
+    except Exception as e:
+        print(f"no map tiles bundle ({e}); tiles are downloaded as needed", flush=True)
 
 
 def code_changed() -> bool:
@@ -127,6 +164,7 @@ def main():
     ap.add_argument("cities", nargs="*")
     a = ap.parse_args()
     end = time.time() + a.minutes * 60
+    get_tiles()
     prog = Progress()
     if a.cities:
         build(a.cities, prog)

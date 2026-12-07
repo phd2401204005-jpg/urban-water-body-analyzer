@@ -131,42 +131,35 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
     """look: also check the city's GitHub release for a newer build (single-city requests)."""
     expected = n + (1 if n >= 2 else 0)
     if _github_builds():
-        req = published().pending(city_id)
-        if look or req:
-            published().refresh(city_id, every_s=15 if req else 300)
-            req = published().pending(city_id)
-        if req and not published().expired(req):
-            el = max(0.0, _elapsed(req["requested_at"]) or 0.0)
-            pr = published().progress(city_id)
-            done = int(pr.get("done") or 0) if pr else 0
-            if pr and done >= 1:  # real speed of this build
-                per = max(1.0, (_elapsed(pr.get("started_at")) or 0.0) / done)
-                estimate = per * expected  # the page shows (reports left) x estimate / expected
+        if look:  # a build published while this server was down or restarting
+            published().refresh(city_id, every_s=300)
+        req, lv = published().pending(city_id), published().live(city_id)
+        base = {"city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
+                "n_water_bodies": n, "n_reports_expected": expected, "queue_position": None,
+                "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
+                "outdated": False}
+        if lv and lv["state"] == "running":  # the worker is building it (it reports every few seconds)
+            done = min(lv["done"], expected)
+            if done >= 1:  # the page shows (reports left) x estimate / expected: use the real speed
+                estimate = max(1.0, (_elapsed(lv["started_at"]) or 0.0) / done) * expected
             else:
-                estimate = max(30.0, _github_estimate(expected) - el)
-            msg = "Waiting to start" if not pr else ("Building the reports" if not done
-                                                     else f"Building the reports: {pr.get('message', '')}")
-            return {
-                "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
-                "n_water_bodies": n, "n_reports_expected": expected,
-                "estimate_seconds": round(estimate),
-                "status": "running", "stage": "github", "done": done, "total": expected,
-                "message": msg,
-                "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
-                "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
-                "outdated": False,
-            }
-        if req and not published().city(city_id):
-            return {
-                "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
-                "n_water_bodies": n, "n_reports_expected": expected,
-                "estimate_seconds": round(_github_estimate(expected)),
-                "status": "failed", "stage": "failed", "done": 0, "total": expected,
-                "message": "The reports could not be built. Please generate them again.",
-                "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
-                "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
-                "outdated": False,
-            }
+                estimate = _github_estimate(expected)
+            return {**base, "estimate_seconds": round(estimate), "status": "running", "stage": "building",
+                    "done": done, "total": expected,
+                    "message": f"Building the reports: {lv['message']}" if done else "Building the reports",
+                    "requested_at": (req or {}).get("requested_at", lv["started_at"]),
+                    "started_at": lv["started_at"]}
+        if req and not published().expired(req):  # asked for, the worker has not started yet
+            el = max(0.0, _elapsed(req["requested_at"]) or 0.0)
+            return {**base, "estimate_seconds": round(max(30.0, _github_estimate(expected) - el)),
+                    "status": "running", "stage": "waiting", "done": 0, "total": expected,
+                    "message": "Waiting to start", "requested_at": req["requested_at"],
+                    "started_at": req["requested_at"]}
+        if lv and lv["state"] == "failed":
+            return {**base, "estimate_seconds": round(_github_estimate(expected)), "status": "failed",
+                    "stage": "failed", "done": 0, "total": expected,
+                    "message": lv.get("message") or "The reports could not be built. Please generate them again.",
+                    "requested_at": lv["started_at"], "started_at": lv["started_at"]}
     st = report_jobs().status(city_id)
     files, zp = report_jobs().files(city_id)
     pub = _published_for(city_id, st, files)
@@ -226,6 +219,20 @@ def list_reports():
                    role_needed=_role())
 
 
+@bp.post("/reports/worker/<city_id>")
+@limiter.limit("600 per hour")
+def worker_report(city_id):
+    """Progress and results from the report worker (GitHub Actions), signed by GitHub."""
+    from app.worker_auth import verify_worker
+    _city_or_404(city_id)
+    try:
+        verify_worker(request.headers.get("Authorization"), current_app.config["REPORTS_GITHUB_REPO"])
+    except ValueError as e:
+        abort(401, description=str(e))
+    published().worker_update(city_id, request.get_json(silent=True) or {})
+    return jsonify(ok=True)
+
+
 @bp.get("/reports/requests")
 @limiter.limit("120 per hour")
 def build_requests():
@@ -258,8 +265,8 @@ def start_reports(city_id):
     if _github_builds():
         # Built by GitHub Actions (.github/workflows/city-reports.yml), which picks up the request within
         # a few minutes. Building here is many times slower and is lost whenever the server restarts.
-        req = published().pending(city_id)
-        if req and not published().expired(req):
+        req, lv = published().pending(city_id), published().live(city_id)
+        if (req and not published().expired(req)) or (lv and lv["state"] == "running"):
             abort(409, description="The reports of this city are already being built.")
         published().request(city_id, u["email"] if u else None)
         _log(f"reports:{city_id}", "report_build")

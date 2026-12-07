@@ -90,7 +90,8 @@ class PublishedReports:
         self._requests: dict = self._read(self._req_path)
         self._overlay: dict = self._read(self._overlay_path)
         self._checked: dict[str, float] = {}
-        self._progress: dict[str, dict] = {}
+        self._live_path = (storage / "report_live.json") if storage else None
+        self._live: dict = self._read(self._live_path)  # what the worker last told us, per city
 
     @staticmethod
     def _read(p: Path | None) -> dict:
@@ -119,12 +120,45 @@ class PublishedReports:
     def pending(self, city_id: str) -> dict | None:
         return self._requests.get(city_id)
 
-    def progress(self, city_id: str) -> dict | None:
-        """The worker's progress for the current request, if it has started on it."""
-        req, pr = self._requests.get(city_id), self._progress.get(city_id)
-        if req and pr and _ts(pr.get("started_at")) >= _ts(req["requested_at"]) - 5:
-            return pr
-        return None
+    LIVE_STALE_S = 180  # no word from the worker for this long: the build stopped
+
+    def worker_update(self, city_id: str, body: dict) -> None:
+        """The worker's report (POST /api/reports/worker/<city>): running, done (with the files) or failed."""
+        state = body.get("state")
+        with self._lock:
+            if state == "done" and body.get("entry", {}).get("files"):
+                self._overlay[city_id] = body["entry"]
+                self._write(self._overlay_path, self._overlay)
+                self._live.pop(city_id, None)
+                req = self._requests.get(city_id)
+                if req and _ts(body["entry"].get("built_at")) >= _ts(req["requested_at"]) - 60:
+                    del self._requests[city_id]
+                    self._write(self._req_path, self._requests)
+            else:
+                self._live[city_id] = {
+                    "state": "failed" if state == "failed" else "running",
+                    "started_at": body.get("started_at") or _now_iso(), "updated_at": _now_iso(),
+                    "done": int(body.get("done") or 0), "total": int(body.get("total") or 0),
+                    "message": str(body.get("message") or "")[:300],
+                }
+                if state == "failed":
+                    self._requests.pop(city_id, None)
+                    self._write(self._req_path, self._requests)
+            self._write(self._live_path, self._live)
+
+    def live(self, city_id: str) -> dict | None:
+        """The worker's status of a build of this city, if one is running or just failed."""
+        lv = self._live.get(city_id)
+        if not lv:
+            return None
+        if lv["state"] == "running" and time.time() - _ts(lv["updated_at"]) > self.LIVE_STALE_S:
+            return {**lv, "state": "failed", "message": "The build stopped. Please generate the reports again."}
+        if lv["state"] == "failed" and time.time() - _ts(lv["updated_at"]) > 6 * 3600:
+            return None
+        cur = self.city(city_id)
+        if cur and _ts(cur.get("built_at")) >= _ts(lv["started_at"]):
+            return None  # a newer build has been published since
+        return lv
 
     def all_pending(self) -> dict:
         return dict(self._requests)
@@ -141,13 +175,6 @@ class PublishedReports:
             return
         self._checked[city_id] = now
         base = f"https://github.com/{self.repo}/releases/download/reports-{city_id}"
-        if city_id in self._requests:  # being built: how far the worker has got
-            try:
-                r = requests.get(f"{base}/progress.json", timeout=10)
-                if r.status_code == 200:
-                    self._progress[city_id] = r.json()
-            except (requests.RequestException, ValueError):
-                pass
         url = f"{base}/manifest.json"
         try:
             r = requests.get(url, timeout=10)

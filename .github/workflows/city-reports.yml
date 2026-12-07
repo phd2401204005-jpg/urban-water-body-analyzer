@@ -18,6 +18,7 @@ on:
 permissions:
   contents: write   # upload to releases
   actions: write    # start the next worker
+  id-token: write   # a GitHub-signed token that proves to the website the status comes from here
 
 concurrency:
   group: city-reports
