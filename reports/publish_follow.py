@@ -59,6 +59,9 @@ def push(n: int) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--push-every", type=int, default=15)
+    ap.add_argument("--no-push", action="store_true",
+                    help="do not commit the manifest: the backend reads each release's manifest.json itself, "
+                         "and every push restarts the server")
     a = ap.parse_args()
     since_push = 0
     while True:
@@ -70,7 +73,7 @@ def main():
                 since_push += 1
             else:
                 print(f"{c}: publishing failed, will retry", flush=True)
-        if since_push >= a.push_every or (finished and since_push):
+        if not a.no_push and (since_push >= a.push_every or (finished and since_push)):
             push(len(published()))
             since_push = 0
         if finished and not pending():

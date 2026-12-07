@@ -166,6 +166,21 @@ class PublishedReports:
                 self._mtime = m
             return self._cities
 
+    def refresh_all(self, city_ids: list[str], every_s: float = 600) -> None:
+        """Look for new builds of every city, in the background (at most one sweep at a time)."""
+        if not self.repo or getattr(self, "_sweeping", False):
+            return
+
+        def sweep():
+            try:
+                for c in city_ids:
+                    self.refresh(c, every_s)
+            finally:
+                self._sweeping = False
+
+        self._sweeping = True
+        threading.Thread(target=sweep, name="report-sweep", daemon=True).start()
+
     def city(self, city_id: str) -> dict | None:
         a, b = self._load().get(city_id), self._overlay.get(city_id)
         if a and b:

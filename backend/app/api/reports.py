@@ -117,6 +117,11 @@ def _published_for(city_id: str, st: dict, local_files: list) -> dict | None:
     return pub
 
 
+def _github_estimate(n_reports: int) -> float:
+    """Seconds from request to ready on the GitHub worker: pick-up, start, about 12 s a report, upload."""
+    return 60 + 12 * n_reports
+
+
 def _github_builds() -> bool:
     """Reports are built by GitHub Actions on request, not on this (slow, restarting) server."""
     return published().enabled and not current_app.config["REPORTS_SERVER_BUILD"]
@@ -136,7 +141,7 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
                 "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
                 "n_water_bodies": n, "n_reports_expected": expected,
                 # the page shows (reports left) x estimate / expected: here that is the time left
-                "estimate_seconds": round(max(60.0, 12 * 60 - el)),
+                "estimate_seconds": round(max(30.0, _github_estimate(expected) - el)),
                 "status": "running", "stage": "github", "done": 0, "total": expected,
                 "message": "Building the reports",
                 "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
@@ -146,7 +151,8 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
         if req and not published().city(city_id):
             return {
                 "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
-                "n_water_bodies": n, "n_reports_expected": expected, "estimate_seconds": 12 * 60,
+                "n_water_bodies": n, "n_reports_expected": expected,
+                "estimate_seconds": round(_github_estimate(expected)),
                 "status": "failed", "stage": "failed", "done": 0, "total": expected,
                 "message": "The reports could not be built. Please generate them again.",
                 "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
@@ -163,7 +169,8 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
         return {
             "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
             "n_water_bodies": n, "n_reports_expected": n + (1 if n >= 2 else 0),
-            "estimate_seconds": round((n + (1 if n >= 2 else 0)) * _seconds_per_report(st) + 20),
+            "estimate_seconds": round(_github_estimate(expected) if _github_builds()
+                                      else expected * _seconds_per_report(st) + 20),
             "status": "done", "stage": "done", "done": total, "total": total, "message": msg,
             "queue_position": None, "requested_at": pub.get("built_at"), "started_at": pub.get("built_at"),
             "finished_at": pub.get("built_at"), "seconds": pub.get("seconds"), "failed": failed,
@@ -175,8 +182,8 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
         "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
         "n_water_bodies": n,
         "n_reports_expected": n + (1 if n >= 2 else 0),
-        "estimate_seconds": round((n + (1 if n >= 2 else 0)) * _seconds_per_report(st)
-                                  + (20 if st.get("state") != "running" else 0)),
+        "estimate_seconds": round(_github_estimate(expected) if _github_builds()
+                                  else expected * _seconds_per_report(st) + (20 if st.get("state") != "running" else 0)),
         "status": st.get("state", "none"),
         "stage": st.get("stage"), "done": st.get("done", 0), "total": st.get("total", 0),
         "message": st.get("message"), "queue_position": st.get("queue_position"),
@@ -198,6 +205,8 @@ def _log(item: str, kind: str) -> None:
 @view_required
 def list_reports():
     with_files = set(data().city_ids_with_files())
+    if _github_builds():  # pick up cities published since the last deploy
+        published().refresh_all(sorted(with_files))
     items = []
     for cid, c in data().cities().items():
         cd = data().city(cid) if cid in with_files else None
