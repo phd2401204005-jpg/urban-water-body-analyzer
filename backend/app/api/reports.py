@@ -238,8 +238,10 @@ def worker_report(city_id):
 def build_requests():
     """Cities waiting to be built, for the GitHub Actions workflow (only city ids and times)."""
     pend = published().all_pending() if _github_builds() else {}
+    building = sorted(c for c in published().live_cities() if (published().live(c) or {}).get("state") == "running")
     return jsonify(cities=[{"city_id": c, "requested_at": r["requested_at"]} for c, r in sorted(pend.items())
-                           if not published().expired(r)])
+                           if not published().expired(r)],
+                   building=building)
 
 
 @bp.get("/reports/<city_id>")

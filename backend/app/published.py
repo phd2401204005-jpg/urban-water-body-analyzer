@@ -146,6 +146,9 @@ class PublishedReports:
                     self._write(self._req_path, self._requests)
             self._write(self._live_path, self._live)
 
+    def live_cities(self) -> list[str]:
+        return list(self._live)
+
     def live(self, city_id: str) -> dict | None:
         """The worker's status of a build of this city, if one is running or just failed."""
         lv = self._live.get(city_id)
