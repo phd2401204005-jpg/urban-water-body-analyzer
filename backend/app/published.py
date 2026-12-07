@@ -90,6 +90,7 @@ class PublishedReports:
         self._requests: dict = self._read(self._req_path)
         self._overlay: dict = self._read(self._overlay_path)
         self._checked: dict[str, float] = {}
+        self._progress: dict[str, dict] = {}
 
     @staticmethod
     def _read(p: Path | None) -> dict:
@@ -118,6 +119,13 @@ class PublishedReports:
     def pending(self, city_id: str) -> dict | None:
         return self._requests.get(city_id)
 
+    def progress(self, city_id: str) -> dict | None:
+        """The worker's progress for the current request, if it has started on it."""
+        req, pr = self._requests.get(city_id), self._progress.get(city_id)
+        if req and pr and _ts(pr.get("started_at")) >= _ts(req["requested_at"]) - 5:
+            return pr
+        return None
+
     def all_pending(self) -> dict:
         return dict(self._requests)
 
@@ -132,7 +140,15 @@ class PublishedReports:
         if now - self._checked.get(city_id, 0) < every_s:
             return
         self._checked[city_id] = now
-        url = f"https://github.com/{self.repo}/releases/download/reports-{city_id}/manifest.json"
+        base = f"https://github.com/{self.repo}/releases/download/reports-{city_id}"
+        if city_id in self._requests:  # being built: how far the worker has got
+            try:
+                r = requests.get(f"{base}/progress.json", timeout=10)
+                if r.status_code == 200:
+                    self._progress[city_id] = r.json()
+            except (requests.RequestException, ValueError):
+                pass
+        url = f"{base}/manifest.json"
         try:
             r = requests.get(url, timeout=10)
             if r.status_code != 200:

@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -63,12 +64,53 @@ def wanted(tries: dict) -> list[str]:
     return out
 
 
-def build(cities: list[str]) -> None:
+class Progress:
+    """Posts each city's progress as progress.json in its release, where the website reads it."""
+
+    def __init__(self):
+        self.gh = None
+        if TOKEN and REPO:
+            sys.path.insert(0, HERE)
+            from publish_github import GitHub
+            self.gh = GitHub(REPO, TOKEN)
+        self.started: dict[str, str] = {}
+        self.sent: dict[str, float] = {}
+
+    def post(self, city: str, done: int, total: int, message: str, force: bool = False) -> None:
+        if not self.gh or (not force and time.time() - self.sent.get(city, 0) < 10):
+            return
+        self.sent[city] = time.time()
+        try:
+            rel = self.gh.release(city, f"Reports: {city}")
+            path = os.path.join(BUILT, f"{city}.progress.json")
+            os.makedirs(BUILT, exist_ok=True)
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump({"started_at": self.started[city], "done": done, "total": total, "message": message,
+                           "updated_at": datetime.now().astimezone().isoformat(timespec="seconds")}, fh)
+            self.gh.upload(rel, self.gh.assets(rel), path, "progress.json", "application/json", force=True)
+        except Exception as e:  # progress is only for the page: never stop a build for it
+            print(f"progress not posted: {e}", flush=True)
+
+
+def build(cities: list[str], prog: Progress) -> None:
     print(f"building {' '.join(cities)}", flush=True)
-    subprocess.run([sys.executable, "-u", os.path.join(HERE, "build_all.py"), "--force", "--workers", "4",
-                    "--city", *cities])
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
+    for c in cities:
+        prog.started[c] = now
+        prog.post(c, 0, 0, "Starting", force=True)
+    # one city at a time, its reports 4 at a time (a runner has 4 processors)
+    for c in cities:
+        proc = subprocess.Popen([sys.executable, "-u", os.path.join(HERE, "build_all.py"), "--force", "--workers", "1",
+                                 "--jobs", "4", "--city", c], stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                text=True, encoding="utf-8", errors="replace")
+        for line in proc.stdout:
+            print(line, end="", flush=True)
+            m = re.match(r"\s*\[([\w-]+)\] (\d+)/(\d+) (.*)", line)
+            if m and m.group(1) == c:
+                prog.post(c, int(m.group(2)), int(m.group(3)), m.group(4).strip())
+        proc.wait()
     built = [c for c in cities if os.path.exists(os.path.join(BUILT, c, "result.json"))]
-    if built:
+    if built:  # publishing replaces the release's files, progress.json included
         subprocess.run([sys.executable, "-u", os.path.join(HERE, "publish_github.py"), *built])
 
 
@@ -85,14 +127,15 @@ def main():
     ap.add_argument("cities", nargs="*")
     a = ap.parse_args()
     end = time.time() + a.minutes * 60
+    prog = Progress()
     if a.cities:
-        build(a.cities)
+        build(a.cities, prog)
     tries: dict = {}
     last_code_check = time.time()
     while time.time() < end:
         todo = wanted(tries)
         if todo:
-            build(todo)
+            build(todo, prog)
             continue
         if time.time() - last_code_check > 300:
             last_code_check = time.time()

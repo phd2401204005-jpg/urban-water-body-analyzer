@@ -32,10 +32,29 @@ def progress(stage, done, total, message, **extra):
           flush=True)
 
 
+_WBS = None  # the water bodies, loaded once in each worker process
+
+
+def _init_worker(city):
+    global _WBS
+    _WBS = {wb.no: wb for wb in mr.build_wbs(city)[0]}
+
+
+def _build_no(no, out_dir):
+    wb = _WBS[no]
+    try:
+        mr.build_one(wb, out_dir)
+        return no, None
+    except Exception as e:
+        traceback.print_exc()
+        return no, f"WB-{wb.no}: {e}"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--city", required=True)
     ap.add_argument("--out", required=True, help="output root folder")
+    ap.add_argument("--jobs", type=int, default=1, help="reports built at the same time")
     a = ap.parse_args()
 
     t0 = time.time()
@@ -52,14 +71,27 @@ def main():
 
     failed = []
     done = 0
-    for wb in wbs:
-        progress("waterbody", done, total, f"WB-{wb.no} {wb.name}")
-        try:
-            mr.build_one(wb, out_dir)
-        except Exception as e:  # keep going with the other water bodies
-            failed.append(f"WB-{wb.no}: {e}")
-            traceback.print_exc()
-        done += 1
+    if a.jobs > 1 and len(wbs) > 1:
+        from concurrent.futures import ProcessPoolExecutor, as_completed
+        names = {wb.no: wb.name for wb in wbs}
+        progress("waterbody", done, total, f"Building {len(wbs)} water body reports, {a.jobs} at a time")
+        with ProcessPoolExecutor(a.jobs, initializer=_init_worker, initargs=(a.city,)) as ex:
+            futs = [ex.submit(_build_no, wb.no, out_dir) for wb in wbs]
+            for f in as_completed(futs):
+                no, err = f.result()
+                if err:  # keep going with the other water bodies
+                    failed.append(err)
+                done += 1
+                progress("waterbody", done, total, f"WB-{no} {names[no]}")
+    else:
+        for wb in wbs:
+            progress("waterbody", done, total, f"WB-{wb.no} {wb.name}")
+            try:
+                mr.build_one(wb, out_dir)
+            except Exception as e:  # keep going with the other water bodies
+                failed.append(f"WB-{wb.no}: {e}")
+                traceback.print_exc()
+            done += 1
     if len(wbs) >= 2:
         progress("comparison", done, total, f"Comparison report of all {len(wbs)} water bodies")
         try:

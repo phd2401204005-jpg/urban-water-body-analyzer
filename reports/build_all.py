@@ -52,7 +52,7 @@ def keep_awake() -> None:
         ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)
 
 
-def build(city: str) -> dict:
+def build(city: str, jobs: int = 1) -> dict:
     env = {**os.environ, "REPORT_DPI": os.environ.get("REPORT_DPI", "150"),
            # one thread per build: several builds share the processor
            "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
@@ -60,7 +60,8 @@ def build(city: str) -> dict:
     os.makedirs(out, exist_ok=True)
     t0 = time.time()
     last, log = {}, []
-    proc = subprocess.Popen([sys.executable, "-u", os.path.join(HERE, "generate_city.py"), "--city", city, "--out", out],
+    proc = subprocess.Popen([sys.executable, "-u", os.path.join(HERE, "generate_city.py"), "--city", city, "--out", out,
+                             "--jobs", str(jobs)],
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", env=env,
                             errors="replace")
     for line in proc.stdout:
@@ -85,6 +86,7 @@ def main():
     ap.add_argument("--force", action="store_true", help="rebuild cities that are already built")
     ap.add_argument("--workers", type=int, default=min(6, max(1, (os.cpu_count() or 2) // 2)),
                     help="cities built at the same time")
+    ap.add_argument("--jobs", type=int, default=1, help="reports of one city built at the same time")
     a = ap.parse_args()
     keep_awake()
     cities = a.city or all_cities()
@@ -96,7 +98,7 @@ def main():
 
     def one(city):
         print(f"{city}: building", flush=True)
-        res = build(city)
+        res = build(city, a.jobs)
         if res["zip"]:  # a city with no water bodies gives no zip: not recorded, so it is tried again
             with open(os.path.join(OUT, city, "result.json"), "w", encoding="utf-8") as fh:
                 json.dump(res, fh, indent=1)

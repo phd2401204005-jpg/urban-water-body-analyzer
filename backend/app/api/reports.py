@@ -118,8 +118,8 @@ def _published_for(city_id: str, st: dict, local_files: list) -> dict | None:
 
 
 def _github_estimate(n_reports: int) -> float:
-    """Seconds from request to ready on the GitHub worker: pick-up, start, about 12 s a report, upload."""
-    return 60 + 12 * n_reports
+    """Seconds from request to ready on the worker: pick-up and start, about 12 s a report 4 at a time, upload."""
+    return 60 + 3.5 * n_reports
 
 
 def _github_builds() -> bool:
@@ -137,13 +137,21 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
             req = published().pending(city_id)
         if req and not published().expired(req):
             el = max(0.0, _elapsed(req["requested_at"]) or 0.0)
+            pr = published().progress(city_id)
+            done = int(pr.get("done") or 0) if pr else 0
+            if pr and done >= 1:  # real speed of this build
+                per = max(1.0, (_elapsed(pr.get("started_at")) or 0.0) / done)
+                estimate = per * expected  # the page shows (reports left) x estimate / expected
+            else:
+                estimate = max(30.0, _github_estimate(expected) - el)
+            msg = "Waiting to start" if not pr else ("Building the reports" if not done
+                                                     else f"Building the reports: {pr.get('message', '')}")
             return {
                 "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
                 "n_water_bodies": n, "n_reports_expected": expected,
-                # the page shows (reports left) x estimate / expected: here that is the time left
-                "estimate_seconds": round(max(30.0, _github_estimate(expected) - el)),
-                "status": "running", "stage": "github", "done": 0, "total": expected,
-                "message": "Building the reports",
+                "estimate_seconds": round(estimate),
+                "status": "running", "stage": "github", "done": done, "total": expected,
+                "message": msg,
                 "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
                 "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
                 "outdated": False,
