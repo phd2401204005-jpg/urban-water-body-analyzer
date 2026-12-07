@@ -62,7 +62,7 @@ jobs:
           key: tiles-${{ github.run_id }}
 
       - name: Start the next worker
-        if: always()
+        if: ${{ !cancelled() }}   # a worker cancelled by hand does not restart itself
         run: |
           curl -sf -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/city-reports.yml/dispatches" \
