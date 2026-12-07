@@ -138,7 +138,7 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
                 # the page shows (reports left) x estimate / expected: here that is the time left
                 "estimate_seconds": round(max(60.0, 12 * 60 - el)),
                 "status": "running", "stage": "github", "done": 0, "total": expected,
-                "message": "Building on GitHub. The reports are usually ready 5 to 15 minutes after the request.",
+                "message": "Building the reports",
                 "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
                 "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
                 "outdated": False,
@@ -148,7 +148,7 @@ def _summary(city_id: str, props: dict, n: int, look: bool = False) -> dict:
                 "city_id": city_id, "city_name": props.get("name"), "state_name": props.get("state"),
                 "n_water_bodies": n, "n_reports_expected": expected, "estimate_seconds": 12 * 60,
                 "status": "failed", "stage": "failed", "done": 0, "total": expected,
-                "message": "The build on GitHub did not finish. Please generate the reports again.",
+                "message": "The reports could not be built. Please generate them again.",
                 "queue_position": None, "requested_at": req["requested_at"], "started_at": req["requested_at"],
                 "finished_at": None, "seconds": None, "failed": [], "n_files": 0, "has_zip": False,
                 "outdated": False,
